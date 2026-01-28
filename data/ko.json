@@ -1,0 +1,7462 @@
+[
+  {
+    "link": "https://www.google.com/maps/place/35.8713,128.6018",
+    "name": "Daegu",
+    "name_lang": "대구광역시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3497007,127.3849016",
+    "name": "Daejeon",
+    "name_lang": "대전광역시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4201556,127.1262092",
+    "name": "Seongnam",
+    "name_lang": "성남시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5634886,128.7260798",
+    "name": "Andong",
+    "name_lang": "안동시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8556705,129.2248811",
+    "name": "Gyeongju",
+    "name_lang": "경주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.7903335,126.3847547",
+    "name": "Mokpo",
+    "name_lang": "목포시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.227956,128.6818586",
+    "name": "Changwon",
+    "name_lang": "창원시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3217152,126.8308604",
+    "name": "Ansan",
+    "name_lang": "안산시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2633325,127.0287472",
+    "name": "Suwon",
+    "name_lang": "수원시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6421169,127.4891742",
+    "name": "Cheongju",
+    "name_lang": "청주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1499376,127.0774625",
+    "name": "Osan",
+    "name_lang": "오산시",
+    "alt_name": "Osan-si"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1799528,129.0752365",
+    "name": "Busan",
+    "name_lang": "부산광역시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1594647,126.8515034",
+    "name": "Gwangju",
+    "name_lang": "광주광역시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6581862,126.8319452",
+    "name": "Goyang",
+    "name_lang": "고양시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8237631,127.1472805",
+    "name": "Jeonju",
+    "name_lang": "전주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0189315,129.3429384",
+    "name": "Pohang",
+    "name_lang": "포항시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2310947,128.8908228",
+    "name": "Gimhae",
+    "name_lang": "김해시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7380747,127.0339665",
+    "name": "Uijeongbu",
+    "name_lang": "의정부시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1803459,128.1079953",
+    "name": "Jinju",
+    "name_lang": "진주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1195513,128.3444692",
+    "name": "Gumi",
+    "name_lang": "구미시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9479291,126.9578025",
+    "name": "Iksan",
+    "name_lang": "익산시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.4998289,126.5313902",
+    "name": "Jeju",
+    "name_lang": "제주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.7546257,127.659859",
+    "name": "Yeosu",
+    "name_lang": "여수시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9505457,127.4872992",
+    "name": "Suncheon",
+    "name_lang": "순천시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9679984,126.7369036",
+    "name": "Gunsan",
+    "name_lang": "군산시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3615229,126.9349025",
+    "name": "Gunpo",
+    "name_lang": "군포시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8810569,127.7297641",
+    "name": "Chuncheon",
+    "name_lang": "춘천시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.825122,128.741329",
+    "name": "Gyeongsan",
+    "name_lang": "경산시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.3349979,129.0370582",
+    "name": "Yangsan",
+    "name_lang": "양산시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.8804677,128.621207",
+    "name": "Geoje",
+    "name_lang": "거제시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.007773,127.279971",
+    "name": "Anseong",
+    "name_lang": "안성시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2808823,127.4429132",
+    "name": "Icheon",
+    "name_lang": "이천시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3449082,126.9689861",
+    "name": "Uiwang",
+    "name_lang": "의왕시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.784499,126.450317",
+    "name": "Seosan",
+    "name_lang": "서산시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1868154,127.0987538",
+    "name": "Nonsan",
+    "name_lang": "논산시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9406452,127.6959512",
+    "name": "Gwangyang",
+    "name_lang": "광양시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5697678,126.8559787",
+    "name": "Jeongeup",
+    "name_lang": "정읍시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.854254,128.433205",
+    "name": "Tongyeong",
+    "name_lang": "통영시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4104478,128.1590614",
+    "name": "Sangju",
+    "name_lang": "상주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.33401,126.613165",
+    "name": "Boryeong",
+    "name_lang": "보령시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.803815,126.880557",
+    "name": "Gimje",
+    "name_lang": "김제시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.805685,128.624054",
+    "name": "Yeongju",
+    "name_lang": "영주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.503839,128.7466992",
+    "name": "Miryang",
+    "name_lang": "밀양시",
+    "alt_name": "Milyang"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.003468,128.064562",
+    "name": "Sacheon",
+    "name_lang": "사천시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5858541,128.1870612",
+    "name": "Mungyeong",
+    "name_lang": "문경시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0158859,126.7108313",
+    "name": "Naju",
+    "name_lang": "나주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.4163118,127.3903713",
+    "name": "Namwon",
+    "name_lang": "남원시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4799999,127.289",
+    "name": "Sejong",
+    "name_lang": "세종특별자치시",
+    "alt_name": "Sejong Special Autonomous City"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.25517,128.02636",
+    "name": "Myeongseok-myeon",
+    "name_lang": "명석면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.45473,128.15483",
+    "name": "Ssangbaek-myeon",
+    "name_lang": "쌍백면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.45421,128.03581",
+    "name": "Gahoe",
+    "name_lang": "가회면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.40243,128.00903",
+    "name": "Sindeung-myeon",
+    "name_lang": "신등면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.35091,128.06161",
+    "name": "Saengbiryang-myeon",
+    "name_lang": "생비량면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.30519,128.11268",
+    "name": "Micheon-myeon",
+    "name_lang": "미천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.41164,128.11343",
+    "name": "Samga-myeon",
+    "name_lang": "삼가면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.36713,128.13893",
+    "name": "Daeui",
+    "name_lang": "대의면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.26375,128.17268",
+    "name": "Daegok-myeon",
+    "name_lang": "대곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.34677,128.18547",
+    "name": "Chilgok-myeon",
+    "name_lang": "칠곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.28083,128.22271",
+    "name": "Hwajeong-myeon",
+    "name_lang": "화정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.35269,128.22781",
+    "name": "Garye",
+    "name_lang": "가례면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.43751,128.2398",
+    "name": "Gungnyu-myeon",
+    "name_lang": "궁류면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7164991,126.9959374",
+    "name": "Geumsan",
+    "name_lang": "금산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.55193,127.05504",
+    "name": "Sannae-myeon",
+    "name_lang": "산내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.62585,127.05879",
+    "name": "Sanoe-myeon",
+    "name_lang": "산외면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.71526,127.12113",
+    "name": "Gui-myeon",
+    "name_lang": "구이면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.69389,127.18215",
+    "name": "Sindeok-myeon",
+    "name_lang": "신덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.61409,127.14761",
+    "name": "Unam-myeon",
+    "name_lang": "운암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.54734,127.1415",
+    "name": "Gangjin-myeon",
+    "name_lang": "강진면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.64896,127.23439",
+    "name": "Sinpyeong-myeon",
+    "name_lang": "신평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.56731,127.21029",
+    "name": "Cheongung-myeon",
+    "name_lang": "청웅면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.33988,129.25706",
+    "name": "Jangan-eup",
+    "name_lang": "장안읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.488468,129.2771801",
+    "name": "Cheongnyang-eup",
+    "name_lang": "청량읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.42367,129.26593",
+    "name": "Onyang-eup",
+    "name_lang": "온양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.36684,129.32182",
+    "name": "Seosaeng-myeon",
+    "name_lang": "서생면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.4396056,129.3334831",
+    "name": "Onsan-eup",
+    "name_lang": "온산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.31521,128.99928",
+    "name": "Mulgeum-eup",
+    "name_lang": "물금읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.42286,129.04759",
+    "name": "Sangbuk-myeon",
+    "name_lang": "상북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.47056,129.08171",
+    "name": "Habuk-myeon",
+    "name_lang": "하북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.3205708,129.0729341",
+    "name": "Dong",
+    "name_lang": "동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.27948,129.15495",
+    "name": "Cheolma-myeon",
+    "name_lang": "철마면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.334269,129.1774798",
+    "name": "Jeonggwan-eup",
+    "name_lang": "정관읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.46545,129.20291",
+    "name": "Ungchon-myeon",
+    "name_lang": "웅촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2640093,129.2323721",
+    "name": "Ilgwang-eup",
+    "name_lang": "일광읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.41964,128.76361",
+    "name": "Sangnam-myeon",
+    "name_lang": "상남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.42599,128.83679",
+    "name": "Samnangjin-eup",
+    "name_lang": "삼랑진읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.30986,128.80618",
+    "name": "Hallim",
+    "name_lang": "한림면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.34233,128.85336",
+    "name": "Saengnim-myeon",
+    "name_lang": "생림면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.49743,128.88473",
+    "name": "Danjang",
+    "name_lang": "단장면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.31203,128.92132",
+    "name": "Sangdong",
+    "name_lang": "상동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.40788,128.95248",
+    "name": "Wondong-myeon",
+    "name_lang": "원동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2568,128.96971",
+    "name": "Daedong",
+    "name_lang": "대동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.35224,128.5384",
+    "name": "Chilbuk-myeon",
+    "name_lang": "칠북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.41994,128.52729",
+    "name": "Docheon-myeon",
+    "name_lang": "도천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.44694,128.52308",
+    "name": "Yeongsan-myeon",
+    "name_lang": "영산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.47756,128.51246",
+    "name": "Gyeseong-myeon",
+    "name_lang": "계성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.29564,128.52186",
+    "name": "Chirwon-eup",
+    "name_lang": "칠원읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.40091,128.56654",
+    "name": "Gilgok-myeon",
+    "name_lang": "길곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.41664,128.61465",
+    "name": "Bugok-myeon",
+    "name_lang": "부곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.32564,128.60748",
+    "name": "Buk",
+    "name_lang": "북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.48713,128.64456",
+    "name": "Muan",
+    "name_lang": "무안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.30326,128.67395",
+    "name": "Dong",
+    "name_lang": "동읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.38357,128.73504",
+    "name": "Hanam",
+    "name_lang": "하남읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.41121,128.68057",
+    "name": "Chodong-myeon",
+    "name_lang": "초동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.3358032,128.7076259",
+    "name": "Daesan",
+    "name_lang": "대산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.3043216,128.7331206",
+    "name": "Jinyeong-eup",
+    "name_lang": "진영읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.47685,128.26849",
+    "name": "Bongsu-myeon",
+    "name_lang": "봉수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.30761,128.26817",
+    "name": "Uiryeong-eup",
+    "name_lang": "의령읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.35194,128.28155",
+    "name": "Yongdeok-myeon",
+    "name_lang": "용덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.42041,128.29521",
+    "name": "Yugok-myeon",
+    "name_lang": "유곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.4675059,128.3210916",
+    "name": "Burim-myeon",
+    "name_lang": "부림면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.25835,128.33276",
+    "name": "Gunbuk",
+    "name_lang": "군북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.37593,128.34086",
+    "name": "Jeonggok-myeon",
+    "name_lang": "정곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.32761,128.34861",
+    "name": "Beopsu-myeon",
+    "name_lang": "법수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.4859,128.39193",
+    "name": "Nakseo-myeon",
+    "name_lang": "낙서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.38917,128.38955",
+    "name": "Jijeong-myeon",
+    "name_lang": "지정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.346,128.43367",
+    "name": "Daesan",
+    "name_lang": "대산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.27122,128.39564",
+    "name": "Gaya",
+    "name_lang": "가야읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.28113,128.44917",
+    "name": "Sanin-myeon",
+    "name_lang": "산인면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.42803,128.43144",
+    "name": "Namji-eup",
+    "name_lang": "남지읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.46516,128.46888",
+    "name": "Jangma-myeon",
+    "name_lang": "장마면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.3265492,128.5005883",
+    "name": "Chilseo-myeon",
+    "name_lang": "칠서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2830584,126.4206094",
+    "name": "Baeksu",
+    "name_lang": "백수읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.3955739,126.4455413",
+    "name": "Hongnong",
+    "name_lang": "홍농읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.44301,126.48008",
+    "name": "Sangha-myeon",
+    "name_lang": "상하면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.35449,126.46815",
+    "name": "Beopseong",
+    "name_lang": "법성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.26266,126.468",
+    "name": "Gunseo",
+    "name_lang": "군서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.42213,127.814",
+    "name": "Geumseo",
+    "name_lang": "금서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.48335,127.78608",
+    "name": "Yurim-myeon",
+    "name_lang": "유림면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.49771,127.84378",
+    "name": "Saengcho-myeon",
+    "name_lang": "생초면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.33134,127.81981",
+    "name": "Samjang-myeon",
+    "name_lang": "삼장면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.26785,127.80039",
+    "name": "Sicheon-myeon",
+    "name_lang": "시천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.48938,127.89185",
+    "name": "Obu-myeon",
+    "name_lang": "오부면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.4135,127.90275",
+    "name": "Sancheong-eup",
+    "name_lang": "산청읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.28066,127.92485",
+    "name": "Danseong",
+    "name_lang": "단성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.46974,127.94176",
+    "name": "Chahwang-myeon",
+    "name_lang": "차황면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.33892,127.98538",
+    "name": "Sinan-myeon",
+    "name_lang": "신안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2764376,126.5100626",
+    "name": "Yeonggwang",
+    "name_lang": "영광읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.37943,126.52836",
+    "name": "Gongeum-myeon",
+    "name_lang": "공음면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.47524,126.51611",
+    "name": "Haeri",
+    "name_lang": "해리면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.41436,126.57091",
+    "name": "Mujang-myeon",
+    "name_lang": "무장면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.33613,126.5722",
+    "name": "Daesan",
+    "name_lang": "대산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.30034,126.58881",
+    "name": "Daema",
+    "name_lang": "대마면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.45065,126.62207",
+    "name": "Asan-myeon",
+    "name_lang": "아산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.36604,126.63761",
+    "name": "Seongsong-myeon",
+    "name_lang": "성송면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.39625,126.67752",
+    "name": "Gosu-myeon",
+    "name_lang": "고수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.27899,126.66619",
+    "name": "Samgye-myeon",
+    "name_lang": "삼계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.30345,126.73805",
+    "name": "Hwangnyong-myeon",
+    "name_lang": "황룡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.4315147,126.6972448",
+    "name": "Gochang-eup",
+    "name_lang": "고창읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.47861,126.71807",
+    "name": "Sillim-myeon",
+    "name_lang": "신림면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.26959,126.71925",
+    "name": "Donghwa",
+    "name_lang": "동화면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1114654,126.2930356",
+    "name": "Haeje",
+    "name_lang": "해제면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.00549,126.36653",
+    "name": "Mangun",
+    "name_lang": "망운면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.04068,126.40164",
+    "name": "Hyeongyeong",
+    "name_lang": "현경면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.22182,126.36089",
+    "name": "Yeomsan",
+    "name_lang": "염산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.14162,126.43936",
+    "name": "Sonbul",
+    "name_lang": "손불면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.23129,126.44017",
+    "name": "Gunnam",
+    "name_lang": "군남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.15966,126.48592",
+    "name": "Singwang",
+    "name_lang": "신광면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.06643,126.49242",
+    "name": "Hampyeong",
+    "name_lang": "함평읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.34645,126.75241",
+    "name": "Seosam-myeon",
+    "name_lang": "서삼면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.38364,126.7833",
+    "name": "Bugil-myeon",
+    "name_lang": "북일면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.42741,126.79852",
+    "name": "Bugi-myeon",
+    "name_lang": "북이면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.33415,126.81244",
+    "name": "Jangseong-eup",
+    "name_lang": "장성읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.26605,126.83986",
+    "name": "Jinwon-myeon",
+    "name_lang": "진원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2763011,126.8940637",
+    "name": "Daejeon",
+    "name_lang": "대전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.4080806,126.8793894",
+    "name": "Bukha-myeon",
+    "name_lang": "북하면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.35621,126.94226",
+    "name": "Wolsan-myeon",
+    "name_lang": "월산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.29675,126.93123",
+    "name": "Subuk-myeon",
+    "name_lang": "수북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.44264,126.93769",
+    "name": "Bokheung-myeon",
+    "name_lang": "복흥면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2756094,126.9539108",
+    "name": "Bongsan-myeon",
+    "name_lang": "봉산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.38943,126.99504",
+    "name": "Yong-myeon",
+    "name_lang": "용면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.31819,126.98236",
+    "name": "Damyang",
+    "name_lang": "담양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5023375,126.9866397",
+    "name": "Ssangchi-myeon",
+    "name_lang": "쌍치면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.34402,127.03436",
+    "name": "Geumseong",
+    "name_lang": "금성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.28645,127.0423",
+    "name": "Mujeong-myeon",
+    "name_lang": "무정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.45496,127.09049",
+    "name": "Gurim-myeon",
+    "name_lang": "구림면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.33188,127.0868",
+    "name": "Geumgwa-myeon",
+    "name_lang": "금과면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.38758,127.09062",
+    "name": "Paldeok-myeon",
+    "name_lang": "팔덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.37085,127.1378",
+    "name": "Sunchang-eup",
+    "name_lang": "순창읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.28839,127.14064",
+    "name": "Okgwa-myeon",
+    "name_lang": "옥과면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.4985,127.17224",
+    "name": "Deokchi-myeon",
+    "name_lang": "덕치면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.33617,127.14999",
+    "name": "Pungsan-myeon",
+    "name_lang": "풍산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.37044,127.18512",
+    "name": "Yudeung-myeon",
+    "name_lang": "유등면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.42061,127.16134",
+    "name": "Ingye-myeon",
+    "name_lang": "인계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.36426,127.229",
+    "name": "Daegang-myeon",
+    "name_lang": "대강면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.29667,127.20662",
+    "name": "Ip-myeon",
+    "name_lang": "입면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.41778,127.20563",
+    "name": "Jeokseong-myeon",
+    "name_lang": "적성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2385796,129.2158159",
+    "name": "Gijang-eup",
+    "name_lang": "기장읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2468733,128.7545126",
+    "name": "Jillye-myeon",
+    "name_lang": "진례면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.23781,128.82388",
+    "name": "Juchon-myeon",
+    "name_lang": "주촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.12346,128.50053",
+    "name": "Jindong-myeon",
+    "name_lang": "진동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.24015,128.51617",
+    "name": "Naeseo-eup",
+    "name_lang": "내서읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.09803,128.57679",
+    "name": "Gusan-myeon",
+    "name_lang": "구산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.23253,128.26095",
+    "name": "Jisu-myeon",
+    "name_lang": "지수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.02574,128.2814",
+    "name": "Daega-myeon",
+    "name_lang": "대가면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1612,128.28523",
+    "name": "Ilbanseong-myeon",
+    "name_lang": "일반성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.19762,128.26991",
+    "name": "Sabong-myeon",
+    "name_lang": "사봉면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.10025,128.2884",
+    "name": "Gaecheon-myeon",
+    "name_lang": "개천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.04729,128.33331",
+    "name": "Maam-myeon",
+    "name_lang": "마암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.16331,128.33096",
+    "name": "Ibanseong-myeon",
+    "name_lang": "이반성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.09276,128.33569",
+    "name": "Guman-myeon",
+    "name_lang": "구만면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.07046,128.38406",
+    "name": "Hoehwa-myeon",
+    "name_lang": "회화면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.23511,128.42526",
+    "name": "Haman",
+    "name_lang": "함안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.19485,128.44247",
+    "name": "Yeohang-myeon",
+    "name_lang": "여항면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.12052,128.41159",
+    "name": "Jinjeon-myeon",
+    "name_lang": "진전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.02937,128.44206",
+    "name": "Donghae",
+    "name_lang": "동해면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.14344,128.4644",
+    "name": "Jinbuk-myeon",
+    "name_lang": "진북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.14522,128.04327",
+    "name": "Naedong-myeon",
+    "name_lang": "내동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1046576,128.0620844",
+    "name": "Chukdong-myeon",
+    "name_lang": "축동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.02061,128.0626",
+    "name": "Yonghyeon-myeon",
+    "name_lang": "용현면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.03381,128.09529",
+    "name": "Sanam-myeon",
+    "name_lang": "사남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.12398,128.11082",
+    "name": "Jeongchon-myeon",
+    "name_lang": "정촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.08741,128.1029",
+    "name": "Sacheon",
+    "name_lang": "사천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.20586,128.15382",
+    "name": "Geumsan",
+    "name_lang": "금산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.05664,128.12567",
+    "name": "Jeongdong-myeon",
+    "name_lang": "정동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1614487,128.180766",
+    "name": "Munsan-eup",
+    "name_lang": "문산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.10623,128.18916",
+    "name": "Geumgok-myeon",
+    "name_lang": "금곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.04868,128.21809",
+    "name": "Yeonghyeon-myeon",
+    "name_lang": "영현면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1765,128.22909",
+    "name": "Jinseong-myeon",
+    "name_lang": "진성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.10366,128.23158",
+    "name": "Yeongo-myeon",
+    "name_lang": "영오면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.25114,128.09239",
+    "name": "Jiphyeon-myeon",
+    "name_lang": "집현면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.09211,126.0897",
+    "name": "Imja",
+    "name_lang": "임자면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.06688,126.20482",
+    "name": "Jido-eup",
+    "name_lang": "지도읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1802,127.76791",
+    "name": "Cheongam-myeon",
+    "name_lang": "청암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0762976,127.7456884",
+    "name": "Hadong-eup",
+    "name_lang": "하동읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.09659,127.76965",
+    "name": "Jeongnyang-myeon",
+    "name_lang": "적량면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.02259,127.819",
+    "name": "Gojeon-myeon",
+    "name_lang": "고전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.06621,127.84883",
+    "name": "Yangbo-myeon",
+    "name_lang": "양보면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.11645,127.81413",
+    "name": "Hoengcheon-myeon",
+    "name_lang": "횡천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.19118,127.86919",
+    "name": "Okjong-myeon",
+    "name_lang": "옥종면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.11799,127.87226",
+    "name": "Bukcheon-myeon",
+    "name_lang": "북천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.03033,127.89305",
+    "name": "Jingyo-myeon",
+    "name_lang": "진교면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.06771,127.98117",
+    "name": "Gonyang-myeon",
+    "name_lang": "곤양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.20187,127.93004",
+    "name": "Sugok-myeon",
+    "name_lang": "수곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.19919,127.97886",
+    "name": "Daepyeong-myeon",
+    "name_lang": "대평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1205,127.94502",
+    "name": "Gonmyeong-myeon",
+    "name_lang": "곤명면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.00978,127.9691",
+    "name": "Seopo-myeon",
+    "name_lang": "서포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.84438,126.50577",
+    "name": "Illo",
+    "name_lang": "일로읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.92307,126.50306",
+    "name": "Mongtan",
+    "name_lang": "몽탄면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.93646,126.55527",
+    "name": "Donggang-myeon",
+    "name_lang": "동강면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.76688,126.57903",
+    "name": "Seoho-myeon",
+    "name_lang": "서호면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.84342,126.64028",
+    "name": "Dopo-myeon",
+    "name_lang": "도포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.78578,126.63304",
+    "name": "Gunseo",
+    "name_lang": "군서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.87586,126.60076",
+    "name": "Sijong-myeon",
+    "name_lang": "시종면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.94978,126.60308",
+    "name": "Gongsan-myeon",
+    "name_lang": "공산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.90942,126.65803",
+    "name": "Bannam-myeon",
+    "name_lang": "반남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.82887,126.70449",
+    "name": "Deokjin-myeon",
+    "name_lang": "덕진면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.96094,126.67459",
+    "name": "Wanggok-myeon",
+    "name_lang": "왕곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.79441,126.71277",
+    "name": "Yeongam-eup",
+    "name_lang": "영암읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.89384,126.68979",
+    "name": "Sinbuk",
+    "name_lang": "신북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.92966,126.73339",
+    "name": "Seji-myeon",
+    "name_lang": "세지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.24313,126.79646",
+    "name": "Nam",
+    "name_lang": "남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0347337,126.7526328",
+    "name": "Geumcheon-myeon",
+    "name_lang": "금천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0284,126.80869",
+    "name": "Sanpo-myeon",
+    "name_lang": "산포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0452992,126.8440032",
+    "name": "Nampyeong-eup",
+    "name_lang": "남평읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.00751,126.90941",
+    "name": "Dogok-myeon",
+    "name_lang": "도곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2207545,126.976336",
+    "name": "Goseo-myeon",
+    "name_lang": "고서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.05945,126.97312",
+    "name": "Hwasun-eup",
+    "name_lang": "화순읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.23933,127.00749",
+    "name": "Changpyeong-myeon",
+    "name_lang": "창평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0450724,127.0458543",
+    "name": "Dong",
+    "name_lang": "동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1773048,127.0278392",
+    "name": "Gasamunhak",
+    "name_lang": "가사문학면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.23667,127.05384",
+    "name": "Daedeok-myeon",
+    "name_lang": "대덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1101622,127.0787419",
+    "name": "Iseo",
+    "name_lang": "이서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.16389,127.13141",
+    "name": "Baega-myeon",
+    "name_lang": "백아면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.07469,127.14053",
+    "name": "Dongbok",
+    "name_lang": "동복면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.23403,127.12158",
+    "name": "Osan-myeon",
+    "name_lang": "오산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.25109,127.17621",
+    "name": "Gyeom-myeon",
+    "name_lang": "겸면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1328952,127.2543179",
+    "name": "Seokgok-myeon",
+    "name_lang": "석곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.212,127.23001",
+    "name": "Samgi-myeon",
+    "name_lang": "삼기면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.8568723,128.5150726",
+    "name": "Dundeok",
+    "name_lang": "둔덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9100343,128.5310194",
+    "name": "Sadeung-myeon",
+    "name_lang": "사등면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.85054,128.5769",
+    "name": "Geoje-myeon",
+    "name_lang": "거제면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9693564,128.6329985",
+    "name": "Hacheong-myeon",
+    "name_lang": "하청면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.8060935,128.6185412",
+    "name": "Dongbu",
+    "name_lang": "동부면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9233156,128.6510474",
+    "name": "Yeoncho-myeon",
+    "name_lang": "연초면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.8213979,128.6942233",
+    "name": "Irun-myeon",
+    "name_lang": "일운면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9615592,128.6968552",
+    "name": "Jangmok-myeon",
+    "name_lang": "장목면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.93965,128.27124",
+    "name": "Samsan-myeon",
+    "name_lang": "삼산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.977565,128.320239",
+    "name": "Goseong-eup",
+    "name_lang": "고성읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.90601,128.35026",
+    "name": "Dosan-myeon",
+    "name_lang": "도산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.78237,128.38818",
+    "name": "Sanyang-eup",
+    "name_lang": "산양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.98446,128.38417",
+    "name": "Georyu-myeon",
+    "name_lang": "거류면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.91653,128.40649",
+    "name": "Gwangdo-myeon",
+    "name_lang": "광도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.89348,128.45669",
+    "name": "Yongnam-myeon",
+    "name_lang": "용남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.76342,128.4918",
+    "name": "Hansan-myeon",
+    "name_lang": "한산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.76407,125.94815",
+    "name": "Bigeum",
+    "name_lang": "비금면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.80464,128.02192",
+    "name": "Samdong-myeon",
+    "name_lang": "삼동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.86616,128.00891",
+    "name": "Changseon-myeon",
+    "name_lang": "창선면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.93837,128.14274",
+    "name": "Hai",
+    "name_lang": "하이면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.93127,128.19424",
+    "name": "Hail",
+    "name_lang": "하일면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.99791,128.20399",
+    "name": "Sangni-myeon",
+    "name_lang": "상리면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.83009,128.21199",
+    "name": "Saryang-myeon",
+    "name_lang": "사량면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.88865,126.04855",
+    "name": "Jaeun",
+    "name_lang": "자은면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.98553,126.1539",
+    "name": "Jeungdo",
+    "name_lang": "증도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.84543,126.11177",
+    "name": "Amtae",
+    "name_lang": "암태면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.78248,126.13929",
+    "name": "Palgeum",
+    "name_lang": "팔금면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0009,127.75334",
+    "name": "Jinwol-myeon",
+    "name_lang": "진월면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.96354,127.79293",
+    "name": "Geumseong",
+    "name_lang": "금성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.83953,127.84189",
+    "name": "Seo",
+    "name_lang": "서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.97143,127.85335",
+    "name": "Geumnam-myeon",
+    "name_lang": "금남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.838547,127.8936556",
+    "name": "Namhae-eup",
+    "name_lang": "남해읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.88957,127.87438",
+    "name": "Gohyeon-myeon",
+    "name_lang": "고현면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.91925,127.90238",
+    "name": "Seolcheon-myeon",
+    "name_lang": "설천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.76256,127.87672",
+    "name": "Nam",
+    "name_lang": "남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.79501,127.9433",
+    "name": "Idong-myeon",
+    "name_lang": "이동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.87468,126.3068411",
+    "name": "Aphae",
+    "name_lang": "압해읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.95195,126.34027",
+    "name": "Unnam",
+    "name_lang": "운남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.84376,126.44764",
+    "name": "Samhyang",
+    "name_lang": "삼향읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.93204,126.42753",
+    "name": "Cheonggye",
+    "name_lang": "청계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.99148,126.47",
+    "name": "Muan",
+    "name_lang": "무안읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.84934,127.57213",
+    "name": "Yulchon-myeon",
+    "name_lang": "율촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9732493,127.5810068",
+    "name": "Gwangyang-eup",
+    "name_lang": "광양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.78314,127.60826",
+    "name": "Sora-myeon",
+    "name_lang": "소라면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.99401,127.67912",
+    "name": "Okgok-myeon",
+    "name_lang": "옥곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.60804,126.76409",
+    "name": "Gobu-myeon",
+    "name_lang": "고부면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.64986,126.76751",
+    "name": "Yeongwon-myeon",
+    "name_lang": "영원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7002,126.79356",
+    "name": "Baeksan-myeon",
+    "name_lang": "백산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7337509,126.8438232",
+    "name": "Buryang-myeon",
+    "name_lang": "부량면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.66819,126.831",
+    "name": "Ipyeong",
+    "name_lang": "이평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6284,126.82834",
+    "name": "Deokcheon-myeon",
+    "name_lang": "덕천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.69986,126.87207",
+    "name": "Sintaein-eup",
+    "name_lang": "신태인읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.55723,126.77888",
+    "name": "Soseong-myeon",
+    "name_lang": "소성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.50715,126.79768",
+    "name": "Ibam-myeon",
+    "name_lang": "입암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.64546,126.88372",
+    "name": "Jeongu-myeon",
+    "name_lang": "정우면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.59665,126.90239",
+    "name": "Buk",
+    "name_lang": "북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.58377,126.97003",
+    "name": "Chilbo-myeon",
+    "name_lang": "칠보면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.72037,126.92486",
+    "name": "Gamgok",
+    "name_lang": "감곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.65171,126.93653",
+    "name": "Taein-myeon",
+    "name_lang": "태인면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.65033,126.97969",
+    "name": "Ongdong-myeon",
+    "name_lang": "옹동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7535708,126.9624617",
+    "name": "Bongnam-myeon",
+    "name_lang": "봉남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.98434,129.53674",
+    "name": "Guryongpo-eup",
+    "name_lang": "구룡포읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.90375,129.27133",
+    "name": "Cheonbuk-myeon",
+    "name_lang": "천북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.99726,129.26826",
+    "name": "Gangdong",
+    "name_lang": "강동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.99816,129.32687",
+    "name": "Yeonil-eup",
+    "name_lang": "연일읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9681745,129.3627856",
+    "name": "Daesong",
+    "name_lang": "대송면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.93673,129.40736",
+    "name": "Ocheon-eup",
+    "name_lang": "오천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7915559,129.4416236",
+    "name": "Munmudaewang-myeon",
+    "name_lang": "문무대왕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.90656,129.4929",
+    "name": "Janggi-myeon",
+    "name_lang": "장기면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8058526,129.5017489",
+    "name": "Gampo",
+    "name_lang": "감포읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.99295,129.48454",
+    "name": "Donghae",
+    "name_lang": "동해면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9044022,129.0085262",
+    "name": "Bugan-myeon",
+    "name_lang": "북안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7567376,129.0444895",
+    "name": "Sannae-myeon",
+    "name_lang": "산내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8928393,129.0497616",
+    "name": "Seo",
+    "name_lang": "서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.98381,129.05957",
+    "name": "Gogyeong-myeon",
+    "name_lang": "고경면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8480135,129.1032169",
+    "name": "Geoncheon-eup",
+    "name_lang": "건천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.89356,129.17407",
+    "name": "Hyeongok-myeon",
+    "name_lang": "현곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9910535,129.2205418",
+    "name": "Angang-eup",
+    "name_lang": "안강읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.84206,128.78262",
+    "name": "Amnyang",
+    "name_lang": "압량읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7939017,128.8365405",
+    "name": "Namsan-myeon",
+    "name_lang": "남산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.95022,128.81517",
+    "name": "Wachon-myeon",
+    "name_lang": "와촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9166162,128.8066711",
+    "name": "Hayang",
+    "name_lang": "하양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.82159,128.82356",
+    "name": "Jain-myeon",
+    "name_lang": "자인면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.87092,128.83302",
+    "name": "Jillyang-eup",
+    "name_lang": "진량읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.99243,128.82626",
+    "name": "Cheongtong-myeon",
+    "name_lang": "청통면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.92362,128.89645",
+    "name": "Geumho-eup",
+    "name_lang": "금호읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.79075,128.89093",
+    "name": "Yongseong-myeon",
+    "name_lang": "용성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.98842,128.942",
+    "name": "Yeongcheon",
+    "name_lang": "영천시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.86697,128.92044",
+    "name": "Daechang",
+    "name_lang": "대창면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8024072,128.4964134",
+    "name": "Hwawon-eup",
+    "name_lang": "화원읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7778073,128.6476679",
+    "name": "Gachang",
+    "name_lang": "가창면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.76108,128.73768",
+    "name": "Namcheon-myeon",
+    "name_lang": "남천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.99147,128.25212",
+    "name": "Chojeon-myeon",
+    "name_lang": "초전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.92521,128.28033",
+    "name": "Seongju-eup",
+    "name_lang": "성주읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.84581,128.3182",
+    "name": "Yongam-myeon",
+    "name_lang": "용암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.77419,128.30108",
+    "name": "Unsu-myeon",
+    "name_lang": "운수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.97119,128.3058",
+    "name": "Wolhang-myeon",
+    "name_lang": "월항면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.75573,128.35928",
+    "name": "Seongsan",
+    "name_lang": "성산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.89751,128.34962",
+    "name": "Seonnam-myeon",
+    "name_lang": "선남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.98284,128.35992",
+    "name": "Gisan-myeon",
+    "name_lang": "기산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9752,128.42343",
+    "name": "Waegwan-eup",
+    "name_lang": "왜관읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.82152,128.42451",
+    "name": "Dasan",
+    "name_lang": "다산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8955154,128.4246415",
+    "name": "Habin-myeon",
+    "name_lang": "하빈면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8622907,128.4620011",
+    "name": "Dasa",
+    "name_lang": "다사읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.95653,128.48785",
+    "name": "Jicheon-myeon",
+    "name_lang": "지천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7872116,128.4612293",
+    "name": "Okpo-eup",
+    "name_lang": "옥포읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.78884,128.00497",
+    "name": "Gabuk",
+    "name_lang": "가북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.89104,128.03355",
+    "name": "Jeungsan-myeon",
+    "name_lang": "증산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9677682,128.0487322",
+    "name": "Jirye-myeon",
+    "name_lang": "지례면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.92606,128.14224",
+    "name": "Geumsu-myeon",
+    "name_lang": "금수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.86735,128.13972",
+    "name": "Gacheon",
+    "name_lang": "가천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.78004,128.21141",
+    "name": "Deokgok-myeon",
+    "name_lang": "덕곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.96162,128.20959",
+    "name": "Byeokjin-myeon",
+    "name_lang": "벽진면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.90351,128.21611",
+    "name": "Daega-myeon",
+    "name_lang": "대가면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.82901,128.20663",
+    "name": "Suryun-myeon",
+    "name_lang": "수륜면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9771634,127.7848819",
+    "name": "Seolcheon-myeon",
+    "name_lang": "설천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.79015,127.77793",
+    "name": "Buksang",
+    "name_lang": "북상면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.84836,127.86455",
+    "name": "Goje-myeon",
+    "name_lang": "고제면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.93276,127.84711",
+    "name": "Mupung-myeon",
+    "name_lang": "무풍면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7490915,127.9133782",
+    "name": "Jusang-myeon",
+    "name_lang": "주상면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8059115,127.918964",
+    "name": "Ungyang-myeon",
+    "name_lang": "웅양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.91293,127.94601",
+    "name": "Daedeok-myeon",
+    "name_lang": "대덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.99535,127.94786",
+    "name": "Buhang-myeon",
+    "name_lang": "부항면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8978476,127.5485814",
+    "name": "Ancheon",
+    "name_lang": "안천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9740053,127.5599504",
+    "name": "Bunam-myeon",
+    "name_lang": "부남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.83594,127.57488",
+    "name": "Donghyang",
+    "name_lang": "동향면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.78536,127.61957",
+    "name": "Gyebuk-myeon",
+    "name_lang": "계북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.93518,127.6671",
+    "name": "Jeoksang-myeon",
+    "name_lang": "적상면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.85238,127.67152",
+    "name": "Anseong-myeon",
+    "name_lang": "안성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.91094,126.63537",
+    "name": "Okseo-myeon",
+    "name_lang": "옥서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9232787,126.6855171",
+    "name": "Okgu-eup",
+    "name_lang": "옥구읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7617797,126.6982798",
+    "name": "Gyehwa-myeon",
+    "name_lang": "계화면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.75479,126.74326",
+    "name": "Dongjin",
+    "name_lang": "동진면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8333369,126.7412548",
+    "name": "Gwanghwal-myeon",
+    "name_lang": "광활면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9418228,126.7481306",
+    "name": "Oksan-myeon",
+    "name_lang": "옥산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8573583,127.2487609",
+    "name": "Soyang-myeon",
+    "name_lang": "소양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9333531,127.3020812",
+    "name": "Dongsang",
+    "name_lang": "동상면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.83826,127.35953",
+    "name": "Bugwi-myeon",
+    "name_lang": "부귀면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.77698,127.44458",
+    "name": "Jinan-eup",
+    "name_lang": "진안읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9476879,127.4884677",
+    "name": "Yongdam-myeon",
+    "name_lang": "용담면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.89104,127.4552",
+    "name": "Jeongcheon-myeon",
+    "name_lang": "정천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.85019,127.49544",
+    "name": "Sangjeon-myeon",
+    "name_lang": "상전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9705578,127.4025472",
+    "name": "Jucheon-myeon",
+    "name_lang": "주천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.85891,126.7662983",
+    "name": "Jinbong-myeon",
+    "name_lang": "진봉면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8203159,126.8057759",
+    "name": "Seongdeok-myeon",
+    "name_lang": "성덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7721872,126.8138778",
+    "name": "Juksan-myeon",
+    "name_lang": "죽산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.913627,126.7573268",
+    "name": "Hoehyeon-myeon",
+    "name_lang": "회현면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9630105,126.7856178",
+    "name": "Gaejeong-myeon",
+    "name_lang": "개정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0005392,126.7960856",
+    "name": "Seongsan",
+    "name_lang": "성산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.946052,126.8132889",
+    "name": "Daeya",
+    "name_lang": "대야면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9065215,126.839795",
+    "name": "Cheongha-myeon",
+    "name_lang": "청하면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8542347,126.8198843",
+    "name": "Mangyeong-eup",
+    "name_lang": "만경읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8276653,126.892953",
+    "name": "Baeksan-myeon",
+    "name_lang": "백산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8923005,126.9127663",
+    "name": "Gongdeok-myeon",
+    "name_lang": "공덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9688079,126.8602629",
+    "name": "Impi-myeon",
+    "name_lang": "임피면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.937262,126.8986363",
+    "name": "Osan-myeon",
+    "name_lang": "오산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7943955,126.9424735",
+    "name": "Hwangsan-myeon",
+    "name_lang": "황산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8537317,126.9558529",
+    "name": "Yongji-myeon",
+    "name_lang": "용지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8919281,126.9662082",
+    "name": "Baekgu-myeon",
+    "name_lang": "백구면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.927274,127.023882",
+    "name": "Chunpo-myeon",
+    "name_lang": "춘포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7743344,127.0111221",
+    "name": "Geumgu-myeon",
+    "name_lang": "금구면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8204645,127.0223254",
+    "name": "Iseo",
+    "name_lang": "이서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9100955,127.0894622",
+    "name": "Samnye-eup",
+    "name_lang": "삼례읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9745845,127.0840967",
+    "name": "Wanggung-myeon",
+    "name_lang": "왕궁면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9508612,127.1440026",
+    "name": "Bongdong-eup",
+    "name_lang": "봉동읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8986662,127.1773403",
+    "name": "Yongjin-eup",
+    "name_lang": "용진읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9727722,127.2281284",
+    "name": "Gosan-myeon",
+    "name_lang": "고산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.76232,127.22924",
+    "name": "Sanggwan-myeon",
+    "name_lang": "상관면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7123241,129.3248572",
+    "name": "Oedong-eup",
+    "name_lang": "외동읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6750625,129.4625206",
+    "name": "Yangnam-myeon",
+    "name_lang": "양남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.59261,129.07583",
+    "name": "Sangbuk-myeon",
+    "name_lang": "상북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.53088,129.10267",
+    "name": "Samnam-eup",
+    "name_lang": "삼남읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.57914,129.14799",
+    "name": "Eonyang-eup",
+    "name_lang": "언양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.66688,129.1443",
+    "name": "Duseo",
+    "name_lang": "두서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.50601,129.15518",
+    "name": "Samdong-myeon",
+    "name_lang": "삼동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7508972,129.1966246",
+    "name": "Naenam-myeon",
+    "name_lang": "내남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.65493,129.20903",
+    "name": "Dudong",
+    "name_lang": "두동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.58914,129.24011",
+    "name": "Beomseo-eup",
+    "name_lang": "범서읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.62823,128.75955",
+    "name": "Cheongdo-eup",
+    "name_lang": "청도읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.55821,128.78909",
+    "name": "Sangdong",
+    "name_lang": "상동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.66297,128.8307",
+    "name": "Maejeon-myeon",
+    "name_lang": "매전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.51832,128.81486",
+    "name": "Sanoe-myeon",
+    "name_lang": "산외면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.58976,128.9114",
+    "name": "Sannae-myeon",
+    "name_lang": "산내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7017,128.89477",
+    "name": "Geumcheon-myeon",
+    "name_lang": "금천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.74829,128.96022",
+    "name": "Unmun-myeon",
+    "name_lang": "운문면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.62304,128.51008",
+    "name": "Seongsan",
+    "name_lang": "성산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.57559,128.5153",
+    "name": "Goam-myeon",
+    "name_lang": "고암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.69357,128.59016",
+    "name": "Gakbuk",
+    "name_lang": "각북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6369,128.58593",
+    "name": "Punggak-myeon",
+    "name_lang": "풍각면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.55457,128.62907",
+    "name": "Cheongdo-myeon",
+    "name_lang": "청도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.62227,128.66043",
+    "name": "Gangnam",
+    "name_lang": "각남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.66089,128.71693",
+    "name": "Hwayang-eup",
+    "name_lang": "화양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5167,128.71867",
+    "name": "Bubuk-myeon",
+    "name_lang": "부북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.68162,128.66447",
+    "name": "Iseo",
+    "name_lang": "이서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.54753,128.25134",
+    "name": "Chogye-myeon",
+    "name_lang": "초계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.73209,128.25741",
+    "name": "Daegaya-eup",
+    "name_lang": "대가야읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.60092,128.27357",
+    "name": "Ssangchaek-myeon",
+    "name_lang": "쌍책면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.53959,128.28323",
+    "name": "Jeokjung-myeon",
+    "name_lang": "적중면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.56632,128.32922",
+    "name": "Cheongdeok-myeon",
+    "name_lang": "청덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.62722,128.32855",
+    "name": "Deokgok-myeon",
+    "name_lang": "덕곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.65746,128.34814",
+    "name": "Ugok-myeon",
+    "name_lang": "우곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.71299,128.36346",
+    "name": "Gaejin-myeon",
+    "name_lang": "개진면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.56847,128.38127",
+    "name": "Ibang-myeon",
+    "name_lang": "이방면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7310508,128.4516311",
+    "name": "Nongong",
+    "name_lang": "논공읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.51425,128.41769",
+    "name": "Yueo-myeon",
+    "name_lang": "유어면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.65198,128.41084",
+    "name": "Guji-myeon",
+    "name_lang": "구지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6974883,128.4475083",
+    "name": "Hyeonpung-eup",
+    "name_lang": "현풍읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5936,128.44633",
+    "name": "Daehap-myeon",
+    "name_lang": "대합면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6940422,128.4597255",
+    "name": "Yuga-eup",
+    "name_lang": "유가읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.54461,128.46165",
+    "name": "Daeji",
+    "name_lang": "대지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.52993,128.49609",
+    "name": "Changnyeong-eup",
+    "name_lang": "창녕읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.71453,128.16886",
+    "name": "Yaro-myeon",
+    "name_lang": "야로면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.52796,128.01754",
+    "name": "Daebyeong",
+    "name_lang": "대병면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7029,128.02293",
+    "name": "Gajo",
+    "name_lang": "가조면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.60978,128.02975",
+    "name": "Bongsan-myeon",
+    "name_lang": "봉산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.54103,128.10043",
+    "name": "Yongju-myeon",
+    "name_lang": "용주면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.74824,128.11068",
+    "name": "Gaya",
+    "name_lang": "가야면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.65825,128.116152",
+    "name": "Myosan-myeon",
+    "name_lang": "묘산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.60789,128.14465",
+    "name": "Hapcheon-eup",
+    "name_lang": "합천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.59341,128.21066",
+    "name": "Yulgok-myeon",
+    "name_lang": "율곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.51169,128.1853",
+    "name": "Daeyang",
+    "name_lang": "대양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6833957,128.2285737",
+    "name": "Ssangnim-myeon",
+    "name_lang": "쌍림면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.57431,127.76516",
+    "name": "Jigok-myeon",
+    "name_lang": "지곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.64186,127.81754",
+    "name": "Anui-myeon",
+    "name_lang": "안의면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.56129,127.81201",
+    "name": "Sudong",
+    "name_lang": "수동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.75086,127.83267",
+    "name": "Wicheon-myeon",
+    "name_lang": "위천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.70024,127.84848",
+    "name": "Mari",
+    "name_lang": "마리면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.62008,127.90981",
+    "name": "Namsang-myeon",
+    "name_lang": "남상면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.56603,127.92826",
+    "name": "Sinwon-myeon",
+    "name_lang": "신원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.67535,127.9719",
+    "name": "Namha-myeon",
+    "name_lang": "남하면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.72835,127.5237",
+    "name": "Cheoncheon-myeon",
+    "name_lang": "천천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.62911,127.51364",
+    "name": "Jangsu-eup",
+    "name_lang": "장수읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.54517,127.53385",
+    "name": "Beonam-myeon",
+    "name_lang": "번암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.69374,127.58013",
+    "name": "Gyenam-myeon",
+    "name_lang": "계남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.73123,127.60322",
+    "name": "Janggye-myeon",
+    "name_lang": "장계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.50788,127.59464",
+    "name": "Ayeong-myeon",
+    "name_lang": "아영면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.55892,127.635",
+    "name": "Baekjeon-myeon",
+    "name_lang": "백전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5483,127.68826",
+    "name": "Byeonggong-myeon",
+    "name_lang": "병곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.69091,127.6815",
+    "name": "Seosang-myeon",
+    "name_lang": "서상면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.63224,127.72244",
+    "name": "Seoha-myeon",
+    "name_lang": "서하면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5144,127.7199",
+    "name": "Hamyang",
+    "name_lang": "함양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.64531,126.52328",
+    "name": "Byeonsan-myeon",
+    "name_lang": "변산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.51498,126.54444",
+    "name": "Simwon-myeon",
+    "name_lang": "심원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.60394,126.57585",
+    "name": "Jinseo-myeon",
+    "name_lang": "진서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.68366,126.66449",
+    "name": "Sangseo",
+    "name_lang": "상서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5241,126.65076",
+    "name": "Buan-myeon",
+    "name_lang": "부안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.71786,126.63835",
+    "name": "Haseo-myeon",
+    "name_lang": "하서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.66113,126.71043",
+    "name": "Jusan-myeon",
+    "name_lang": "주산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6216,126.67404",
+    "name": "Boan-myeon",
+    "name_lang": "보안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7208064,126.7077406",
+    "name": "Haengan",
+    "name_lang": "행안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.59128,126.69577",
+    "name": "Julpo-myeon",
+    "name_lang": "줄포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.53287,126.70101",
+    "name": "Heungdeok",
+    "name_lang": "흥덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.53508,126.74536",
+    "name": "Seongnae-myeon",
+    "name_lang": "성내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.68868,127.28206",
+    "name": "Gwanchon-myeon",
+    "name_lang": "관촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.50837,127.2729",
+    "name": "Samgye-myeon",
+    "name_lang": "삼계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6078976,127.2828102",
+    "name": "Imsil-eup",
+    "name_lang": "임실읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5348,127.32131",
+    "name": "Osu-myeon",
+    "name_lang": "오수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.71361,127.32553",
+    "name": "Seongsu-myeon",
+    "name_lang": "성수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.62456,127.34637",
+    "name": "Seongsu-myeon",
+    "name_lang": "성수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.57873,127.35547",
+    "name": "Jisa-myeon",
+    "name_lang": "지사면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.74119,127.3671",
+    "name": "Maryeong",
+    "name_lang": "마령면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.52429,127.3704",
+    "name": "Deokgwa-myeon",
+    "name_lang": "덕과면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5801,127.40575",
+    "name": "Sanseo-myeon",
+    "name_lang": "산서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.51564,127.41616",
+    "name": "Bojeol-myeon",
+    "name_lang": "보절면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6927855,127.3967642",
+    "name": "Baegun-myeon",
+    "name_lang": "백운면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.75986,127.28678",
+    "name": "Daeseo",
+    "name_lang": "대서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.79557,127.34635",
+    "name": "Donggang-myeon",
+    "name_lang": "동강면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.84372,127.33979",
+    "name": "Beolgyo-eup",
+    "name_lang": "벌교읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.91178,127.34292",
+    "name": "Nagan-myeon",
+    "name_lang": "낙안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.91624,127.27339",
+    "name": "Oeseo-myeon",
+    "name_lang": "외서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.95201,127.48104",
+    "name": "Jangcheondong",
+    "name_lang": "옥천동"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.93472,127.4271",
+    "name": "Sangsa-myeon",
+    "name_lang": "상사면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.86599,127.44284",
+    "name": "Byeollyang-myeon",
+    "name_lang": "별량면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.53019,128.38807",
+    "name": "Hyeonnae",
+    "name_lang": "현내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.25982,128.52049",
+    "name": "Toseong",
+    "name_lang": "토성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.32875,128.50169",
+    "name": "Jugwang",
+    "name_lang": "죽왕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.4294,128.42706",
+    "name": "Geojin",
+    "name_lang": "거진읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.3783535,128.4671265",
+    "name": "Ganseong",
+    "name_lang": "간성읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0715701,128.5865847",
+    "name": "Seo",
+    "name_lang": "서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0600243,128.6417773",
+    "name": "Sonyang",
+    "name_lang": "손양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0805652,128.6240684",
+    "name": "Yangyang",
+    "name_lang": "양양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.1493338,128.6070958",
+    "name": "Ganghyeon",
+    "name_lang": "강현면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.2069574,128.5913424",
+    "name": "Sokcho",
+    "name_lang": "속초시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.1547,128.27409",
+    "name": "Buk",
+    "name_lang": "북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.08477,128.03297",
+    "name": "Guktojeongjungang",
+    "name_lang": "국토정중앙면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.21907,128.04739",
+    "name": "Dong",
+    "name_lang": "동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.070295,128.1723584",
+    "name": "Inje",
+    "name_lang": "인제읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.2239197,127.9497885",
+    "name": "Bangsan",
+    "name_lang": "방산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.1079916,127.9904953",
+    "name": "Yanggu",
+    "name_lang": "양구읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0674999,127.5207107",
+    "name": "Sanae-myeon",
+    "name_lang": "사내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0263872,127.6410776",
+    "name": "Sabuk-myeon",
+    "name_lang": "사북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.2433913,127.4933747",
+    "name": "Geunnam-myeon",
+    "name_lang": "근남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.07696,127.27462",
+    "name": "Yeongbuk",
+    "name_lang": "영북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0387563,127.3658983",
+    "name": "Idong",
+    "name_lang": "이동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.24315,127.25125",
+    "name": "Dongsong",
+    "name_lang": "동송읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.1455055,127.3082796",
+    "name": "Galmal",
+    "name_lang": "갈말읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.2004225,127.4265198",
+    "name": "Seo",
+    "name_lang": "서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0246253,126.8987729",
+    "name": "Baekhak",
+    "name_lang": "백학면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0958056,126.9337624",
+    "name": "Wangjing",
+    "name_lang": "왕징면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.1588167,127.0174264",
+    "name": "Jung",
+    "name_lang": "중면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.03415,126.97816",
+    "name": "Misan",
+    "name_lang": "미산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.01482,127.10581",
+    "name": "Cheongsan",
+    "name_lang": "청산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.1039198,127.0756497",
+    "name": "Yeoncheon",
+    "name_lang": "연천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0727312,127.0362672",
+    "name": "Gunnam",
+    "name_lang": "군남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.195562,127.102295",
+    "name": "Sinseo",
+    "name_lang": "신서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.13706,127.23977",
+    "name": "Gwanin",
+    "name_lang": "관인면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0061106,127.2444728",
+    "name": "Yeongjung",
+    "name_lang": "영중면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.02025,127.17557",
+    "name": "Changsu",
+    "name_lang": "창수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8236596,128.8492064",
+    "name": "Sacheon",
+    "name_lang": "사천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8953624,128.831436",
+    "name": "Jumunjin",
+    "name_lang": "주문진읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.9687331,128.760578",
+    "name": "Hyeonnam",
+    "name_lang": "현남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.860055,128.8369161",
+    "name": "Yeongok",
+    "name_lang": "연곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0192248,128.7235091",
+    "name": "Hyeonbuk",
+    "name_lang": "현북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7932327,128.4016839",
+    "name": "Nae",
+    "name_lang": "내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8872061,128.2690995",
+    "name": "Sangnam-myeon",
+    "name_lang": "상남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.9664418,128.3476201",
+    "name": "Girin",
+    "name_lang": "기린면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8081009,128.1049078",
+    "name": "Naechon",
+    "name_lang": "내촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8665646,128.0287011",
+    "name": "Duchon",
+    "name_lang": "두촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.98107,128.09953",
+    "name": "Nam",
+    "name_lang": "남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7529216,127.7960648",
+    "name": "Dongsan-myeon",
+    "name_lang": "동산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.9105314,127.7817745",
+    "name": "Dong-myeon",
+    "name_lang": "동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8480047,127.7630572",
+    "name": "Dongnae-myeon",
+    "name_lang": "동내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.9746643,127.9069283",
+    "name": "Buksan",
+    "name_lang": "북산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7669425,127.9771613",
+    "name": "Hwachon",
+    "name_lang": "화촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7876527,127.6477164",
+    "name": "Namsan-myeon",
+    "name_lang": "남산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8992721,127.6938424",
+    "name": "Seo-myeon",
+    "name_lang": "서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.92665,127.51093",
+    "name": "Buk",
+    "name_lang": "북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.9253743,127.7463766",
+    "name": "Shinbuk-eup",
+    "name_lang": "신북읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8167794,127.7149105",
+    "name": "Shindong-myeon",
+    "name_lang": "신동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.80919,126.71015",
+    "name": "Tanhyeon",
+    "name_lang": "탄현면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.79378,127.33944",
+    "name": "Sang",
+    "name_lang": "상면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.848577,127.3625446",
+    "name": "Jojong",
+    "name_lang": "조종면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8971547,127.2817387",
+    "name": "Hwahyeon",
+    "name_lang": "화현면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.9599732,127.3215602",
+    "name": "Ildong",
+    "name_lang": "일동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.825338,127.5166062",
+    "name": "Gapyeong",
+    "name_lang": "가평읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.79784,126.79092",
+    "name": "Wollong",
+    "name_lang": "월롱면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8292632,126.8164928",
+    "name": "Paju",
+    "name_lang": "파주읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7797029,126.8821362",
+    "name": "Gwangtan",
+    "name_lang": "광탄면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8656,126.89057",
+    "name": "Beobwon",
+    "name_lang": "법원읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.99104,126.84696",
+    "name": "Jangnam",
+    "name_lang": "장남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.96615,126.9245393",
+    "name": "Jeokseong",
+    "name_lang": "적성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8245077,126.9838784",
+    "name": "Gwangjeok",
+    "name_lang": "광적면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.89457,126.97983",
+    "name": "Nam",
+    "name_lang": "남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7948404,126.9855291",
+    "name": "Baekseok",
+    "name_lang": "백석읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7849312,127.0457771",
+    "name": "Yangju",
+    "name_lang": "양주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8039536,127.149641",
+    "name": "Soheul",
+    "name_lang": "소흘읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.9030856,127.0605175",
+    "name": "Dongducheon",
+    "name_lang": "동두천시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8767316,127.0202348",
+    "name": "Eunhyeon",
+    "name_lang": "은현면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.9950067,127.0374364",
+    "name": "Jeongok",
+    "name_lang": "전곡읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.9456,127.17838",
+    "name": "Sinbuk",
+    "name_lang": "신북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8948267,127.2007295",
+    "name": "Pocheon",
+    "name_lang": "포천시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7981539,127.2341011",
+    "name": "Naechon",
+    "name_lang": "내촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.87723,127.22198",
+    "name": "Gunnae",
+    "name_lang": "군내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8359533,127.1919212",
+    "name": "Gasan",
+    "name_lang": "가산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5245142,129.1146302",
+    "name": "Donghae",
+    "name_lang": "동해시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6107756,129.0370309",
+    "name": "Okgye",
+    "name_lang": "옥계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6716884,128.8381347",
+    "name": "Wangsan",
+    "name_lang": "왕산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7167435,128.8303759",
+    "name": "Seongsan",
+    "name_lang": "성산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7525313,128.8759523",
+    "name": "Gangneung",
+    "name_lang": "강릉시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7177828,128.8792754",
+    "name": "Gujeong",
+    "name_lang": "구정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7237815,128.963334",
+    "name": "Gangdong",
+    "name_lang": "강동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6230237,128.5555834",
+    "name": "Jinbu",
+    "name_lang": "진부면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.604699,128.3545194",
+    "name": "Bongpyeong-myeon",
+    "name_lang": "봉평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.613452,128.4432262",
+    "name": "Yongpyeong",
+    "name_lang": "용평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5561553,128.0896412",
+    "name": "Gapcheon",
+    "name_lang": "갑천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5982948,128.1688939",
+    "name": "Cheongil-myeon",
+    "name_lang": "청일면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7111732,128.2087595",
+    "name": "Seoseok-myeon",
+    "name_lang": "서석면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.51354,128.21736",
+    "name": "Dunnae",
+    "name_lang": "둔내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6182116,127.7676638",
+    "name": "Nam",
+    "name_lang": "남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7055582,127.8531815",
+    "name": "Bukbang",
+    "name_lang": "북방면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6894014,127.8843043",
+    "name": "Hongcheon",
+    "name_lang": "홍천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6776944,127.9391558",
+    "name": "Yeonggwimi",
+    "name_lang": "영귀미면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.558446,127.9679575",
+    "name": "Gonggeun-myeon",
+    "name_lang": "공근면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.70832,126.3038246",
+    "name": "Samsan",
+    "name_lang": "삼산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.719122,126.3858798",
+    "name": "Naega",
+    "name_lang": "내가면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.531186,126.4067084",
+    "name": "Bukdo",
+    "name_lang": "북도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.71664,126.48937",
+    "name": "Seonwon",
+    "name_lang": "선원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7482072,126.4835323",
+    "name": "Ganghwa",
+    "name_lang": "강화읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.67827,126.49272",
+    "name": "Bureun",
+    "name_lang": "불은면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.66768,126.42845",
+    "name": "Yangdo",
+    "name_lang": "양도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6165073,126.4189198",
+    "name": "Hwado",
+    "name_lang": "화도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5876528,127.6363952",
+    "name": "Danwol",
+    "name_lang": "단월면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5022823,127.5915757",
+    "name": "Yongmun",
+    "name_lang": "용문면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.67158,127.63637",
+    "name": "Seo",
+    "name_lang": "서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6575,127.5031",
+    "name": "Seorak",
+    "name_lang": "설악면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7317648,127.6002741",
+    "name": "Nam-myeon",
+    "name_lang": "남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5522302,127.7433406",
+    "name": "Cheongun",
+    "name_lang": "청운면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.65206,126.57169",
+    "name": "Daegot",
+    "name_lang": "대곶면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6265,126.49884",
+    "name": "Gilsang",
+    "name_lang": "길상면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.718175,126.5500645",
+    "name": "Wolgot",
+    "name_lang": "월곶면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.72975,126.63616",
+    "name": "Haseong",
+    "name_lang": "하성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6948,126.60312",
+    "name": "Tongjin",
+    "name_lang": "통진읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.56882,127.29771",
+    "name": "Joan",
+    "name_lang": "조안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5339878,127.3801786",
+    "name": "Yangseo",
+    "name_lang": "양서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.60779,127.40942",
+    "name": "Seojong",
+    "name_lang": "서종면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6538308,127.3196785",
+    "name": "Hwado",
+    "name_lang": "화도읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7222169,127.3103805",
+    "name": "Sudong",
+    "name_lang": "수동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7302694,127.4357398",
+    "name": "Cheongpyeong",
+    "name_lang": "청평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.60599,126.76195",
+    "name": "Gochon",
+    "name_lang": "고촌읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7532481,126.8140871",
+    "name": "Jori",
+    "name_lang": "조리읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.71553,126.95848",
+    "name": "Jangheung",
+    "name_lang": "장흥면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6486812,127.143363",
+    "name": "Toegyewon",
+    "name_lang": "퇴계원읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5935948,127.1297917",
+    "name": "Guri",
+    "name_lang": "구리시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7094209,127.1223847",
+    "name": "Byeollae",
+    "name_lang": "별내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7228358,127.1976354",
+    "name": "Jinjeop",
+    "name_lang": "진접읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6938801,127.2230356",
+    "name": "Onam",
+    "name_lang": "오남읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6359398,127.2165051",
+    "name": "Namyangju",
+    "name_lang": "남양주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.657532,127.1788606",
+    "name": "Jingeon",
+    "name_lang": "진건읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5392918,127.214948",
+    "name": "Hanam",
+    "name_lang": "하남시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5946765,127.2374641",
+    "name": "Wabu",
+    "name_lang": "와부읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3476711,129.084006",
+    "name": "Singi",
+    "name_lang": "신기면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3483101,129.163396",
+    "name": "Nogok",
+    "name_lang": "노곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4498745,129.1652969",
+    "name": "Samcheok",
+    "name_lang": "삼척시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4171134,129.1127021",
+    "name": "Miro",
+    "name_lang": "미로면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3788794,129.2257539",
+    "name": "Geundeong",
+    "name_lang": "근덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3233602,128.8134721",
+    "name": "Hwaam",
+    "name_lang": "화암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3484278,128.9437848",
+    "name": "Hajang",
+    "name_lang": "하장면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4719742,128.8680971",
+    "name": "Imgye",
+    "name_lang": "임계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3283387,128.5235731",
+    "name": "Mitan-myeon",
+    "name_lang": "미탄면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3796216,128.6618047",
+    "name": "Jeongseon",
+    "name_lang": "정선읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4605156,128.652297",
+    "name": "Bukpyeong",
+    "name_lang": "북평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.47891,128.73843",
+    "name": "Yeoryang",
+    "name_lang": "여량면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2835,128.72975",
+    "name": "Nam",
+    "name_lang": "남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2681493,128.2678142",
+    "name": "Jucheon-myeon",
+    "name_lang": "주천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3687653,128.3973536",
+    "name": "Pyeongchang-eup",
+    "name_lang": "평창읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4446252,128.3325229",
+    "name": "Bangnim-myeon",
+    "name_lang": "방림면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4956442,128.4392608",
+    "name": "Daehwa",
+    "name_lang": "대화면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2693874,128.4347244",
+    "name": "Buk",
+    "name_lang": "북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3502611,128.1221004",
+    "name": "Gangnim-myeon",
+    "name_lang": "강림면",
+    "alt_name": "Gangrim-myeon"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4289661,128.1627701",
+    "name": "Anheung-myeon",
+    "name_lang": "안흥면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4176053,128.0036709",
+    "name": "Socho-myeon",
+    "name_lang": "소초면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.47065,128.07702",
+    "name": "Ucheon-myeon",
+    "name_lang": "우천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.492267,127.9926086",
+    "name": "Hoengseong-eup",
+    "name_lang": "횡성읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.33006,128.22477",
+    "name": "Mureungdowon",
+    "name_lang": "무릉도원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3126434,127.8171631",
+    "name": "Munmak-eup",
+    "name_lang": "문막읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2896338,127.916504",
+    "name": "Heungeop-myeon",
+    "name_lang": "흥업면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3420996,127.9197603",
+    "name": "Wonju",
+    "name_lang": "원주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3654993,127.8383792",
+    "name": "Jijeong-myeon",
+    "name_lang": "지정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4902574,127.8529234",
+    "name": "Seowon-myeon",
+    "name_lang": "서원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4173826,127.9233604",
+    "name": "Hojeo-myeon",
+    "name_lang": "호저면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2855367,127.974769",
+    "name": "Panbu-myeon",
+    "name_lang": "판부면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.283401,127.4872796",
+    "name": "Bubal",
+    "name_lang": "부발읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.29077,127.5734",
+    "name": "Sejongdaewang",
+    "name_lang": "세종대왕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2982901,127.637033",
+    "name": "Yeoju",
+    "name_lang": "여주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.38293,127.59799",
+    "name": "Daesin",
+    "name_lang": "대신면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.34658,127.53142",
+    "name": "Heungcheon",
+    "name_lang": "흥천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.39907,127.50233",
+    "name": "Geumsa",
+    "name_lang": "금사면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4419737,127.545578",
+    "name": "Gaegun",
+    "name_lang": "개군면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4868673,127.493973",
+    "name": "Yangpyeong",
+    "name_lang": "양평읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4476065,127.6425328",
+    "name": "Jipyeong",
+    "name_lang": "지평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4466098,127.7392521",
+    "name": "Yangdong",
+    "name_lang": "양동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.27547,127.71662",
+    "name": "Gangcheon",
+    "name_lang": "강천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.34701,127.68062",
+    "name": "Bungnae",
+    "name_lang": "북내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3062,127.31809",
+    "name": "Docheok",
+    "name_lang": "도척면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.31053,127.40729",
+    "name": "Sindun",
+    "name_lang": "신둔면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3499544,127.3619528",
+    "name": "Gonjiam",
+    "name_lang": "곤지암읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.39598,127.31009",
+    "name": "Chowol",
+    "name_lang": "초월읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4290844,127.255189",
+    "name": "Gwangju",
+    "name_lang": "광주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.45878,127.3256",
+    "name": "Toechon",
+    "name_lang": "퇴촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.50048,127.31753",
+    "name": "Namjong",
+    "name_lang": "남종면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.46962,127.40566",
+    "name": "Gangha",
+    "name_lang": "강하면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.46263,127.47027",
+    "name": "Gangsang",
+    "name_lang": "강상면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4069039,127.4486074",
+    "name": "Sanbuk",
+    "name_lang": "산북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.32444,127.48628",
+    "name": "Baeksa",
+    "name_lang": "백사면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4611375,127.2324427",
+    "name": "Namhansanseong",
+    "name_lang": "남한산성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3297,127.21703",
+    "name": "Mohyeon",
+    "name_lang": "모현읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.28783,127.21495",
+    "name": "Pogok",
+    "name_lang": "포곡읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.07961,129.33135",
+    "name": "Buk",
+    "name_lang": "북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.05296,129.4051",
+    "name": "Jukbyeon-myeon",
+    "name_lang": "죽변면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.00609,129.37109",
+    "name": "Uljin-eup",
+    "name_lang": "울진읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1757509,129.3352437",
+    "name": "Wondeok-eup",
+    "name_lang": "원덕읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.04191,129.05038",
+    "name": "Seokpo",
+    "name_lang": "석포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2362596,129.0450217",
+    "name": "Dogye",
+    "name_lang": "도계읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.15045,129.2057791",
+    "name": "Gagok",
+    "name_lang": "가곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1135669,128.8116432",
+    "name": "Sangdong",
+    "name_lang": "상동읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2398767,128.8267112",
+    "name": "Sabuk",
+    "name_lang": "사북읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2040474,128.8516421",
+    "name": "Gohan",
+    "name_lang": "고한읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.11626,128.59967",
+    "name": "Gimsatgat",
+    "name_lang": "김삿갓면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.17494,128.66453",
+    "name": "Sansol",
+    "name_lang": "산솔면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.23633,128.64172",
+    "name": "Sindong",
+    "name_lang": "신동읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0466958,128.2979531",
+    "name": "Maepo",
+    "name_lang": "매포읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0211437,128.4153311",
+    "name": "Gagok",
+    "name_lang": "가곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0974827,128.3515485",
+    "name": "Eosangcheon-myeon",
+    "name_lang": "어상천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.159398,128.4103668",
+    "name": "Nam",
+    "name_lang": "남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1999015,128.255838",
+    "name": "Songhak-myeon",
+    "name_lang": "송학면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2189339,128.3415566",
+    "name": "Hanbando",
+    "name_lang": "한반도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1872797,128.465992",
+    "name": "Yeongwol-eup",
+    "name_lang": "영월읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.08343,128.47111",
+    "name": "Yeongchun-myeon",
+    "name_lang": "영춘면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0865862,128.00523",
+    "name": "Sancheok-myeon",
+    "name_lang": "산척면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.00768,128.13983",
+    "name": "Cheongpung-myeon",
+    "name_lang": "청풍면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1326042,128.1913508",
+    "name": "Jecheon",
+    "name_lang": "제천시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1393151,128.1152489",
+    "name": "Bongyang-eup",
+    "name_lang": "봉양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1622071,128.0087651",
+    "name": "Baegun-myeon",
+    "name_lang": "백운면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2295583,128.0834661",
+    "name": "Sillim-myeon",
+    "name_lang": "신림면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.06555,128.17987",
+    "name": "Geumseong",
+    "name_lang": "금성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0319399,127.8531312",
+    "name": "Jungangtap-myeon",
+    "name_lang": "중앙탑면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9907334,127.9259891",
+    "name": "Chungju",
+    "name_lang": "충주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.02996,127.8943",
+    "name": "Geumga-myeon",
+    "name_lang": "금가면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.11776,127.859",
+    "name": "Sotae-myeon",
+    "name_lang": "소태면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1122643,127.9196189",
+    "name": "Eomjeong-myeon",
+    "name_lang": "엄정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.12518,127.7582663",
+    "name": "Angseong-myeon",
+    "name_lang": "앙성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2080828,127.7564733",
+    "name": "Buron-myeon",
+    "name_lang": "부론면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1876425,127.8841468",
+    "name": "Gwirae-myeon",
+    "name_lang": "귀래면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0937144,127.5482665",
+    "name": "Yul",
+    "name_lang": "율면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0399254,127.6204085",
+    "name": "Saenggeuk-myeon",
+    "name_lang": "생극면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.13181,127.59698",
+    "name": "Janghowon",
+    "name_lang": "장호원읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.09892,127.65796",
+    "name": "Gamgok",
+    "name_lang": "감곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.14012,127.52471",
+    "name": "Seolseong",
+    "name_lang": "설성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.21443,127.50044",
+    "name": "Daewol",
+    "name_lang": "대월면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.21286,127.57724",
+    "name": "Ganam",
+    "name_lang": "가남읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.19127,127.68152",
+    "name": "Jeomdong",
+    "name_lang": "점동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0526461,127.7478343",
+    "name": "Noeun",
+    "name_lang": "노은면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.00826,126.53523",
+    "name": "Seongmun-myeon",
+    "name_lang": "석문면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2212381,126.7292103",
+    "name": "Songsan",
+    "name_lang": "송산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1690451,126.7114352",
+    "name": "Seosin",
+    "name_lang": "서신면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0871,127.27054",
+    "name": "Gosam",
+    "name_lang": "고삼면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.04525,127.30957",
+    "name": "Bogae",
+    "name_lang": "보개면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0677159,127.418343",
+    "name": "Juksan",
+    "name_lang": "죽산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.06798,127.36764",
+    "name": "Samjuk",
+    "name_lang": "삼죽면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1613883,127.3742911",
+    "name": "Baegam",
+    "name_lang": "백암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.16838,127.31215",
+    "name": "Wonsam",
+    "name_lang": "원삼면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.24455,127.29056",
+    "name": "Yangji",
+    "name_lang": "양지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2497263,127.3634125",
+    "name": "Majang",
+    "name_lang": "마장면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.217,127.41843",
+    "name": "Hobeop",
+    "name_lang": "호법면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.173051,127.4662734",
+    "name": "Moga",
+    "name_lang": "모가면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0235591,127.4958277",
+    "name": "Samseong-myeon",
+    "name_lang": "삼성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.09139,127.47091",
+    "name": "Iljuk",
+    "name_lang": "일죽면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.07875,126.83484",
+    "name": "Jangan",
+    "name_lang": "장안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0893354,126.8164031",
+    "name": "Ujeong",
+    "name_lang": "우정읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.23483,126.86962",
+    "name": "Bibong",
+    "name_lang": "비봉면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1504846,126.8857646",
+    "name": "Paltan",
+    "name_lang": "팔탄면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.19482,126.94288",
+    "name": "Bongdam",
+    "name_lang": "봉담읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1603631,126.9713854",
+    "name": "Jeongnam",
+    "name_lang": "정남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0392736,126.9330358",
+    "name": "Cheongbuk",
+    "name_lang": "청북읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.08898,126.96273",
+    "name": "Yanggam",
+    "name_lang": "양감면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.129402,126.9325167",
+    "name": "Hyangnam",
+    "name_lang": "향남읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1994653,126.8312632",
+    "name": "Hwaseong",
+    "name_lang": "화성시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.19138,126.75899",
+    "name": "Mado",
+    "name_lang": "마도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0334835,127.0132264",
+    "name": "Godeok",
+    "name_lang": "고덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9924966,127.1127168",
+    "name": "Pyeongtaek",
+    "name_lang": "평택시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0498578,127.1376566",
+    "name": "Wongok",
+    "name_lang": "원곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1271072,127.1550205",
+    "name": "Namsa",
+    "name_lang": "남사읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.10887,127.08407",
+    "name": "Jinwi",
+    "name_lang": "진위면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2405741,127.1785572",
+    "name": "Yongin",
+    "name_lang": "용인시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.03547,127.23958",
+    "name": "Daedeok",
+    "name_lang": "대덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.141088,127.1958565",
+    "name": "Idong",
+    "name_lang": "이동읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.07156,127.21486",
+    "name": "Yangseong",
+    "name_lang": "양성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.88331,129.37193",
+    "name": "Maehwa",
+    "name_lang": "매화면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9499466,129.3791071",
+    "name": "Geunnam-myeon",
+    "name_lang": "근남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.80482,129.42491",
+    "name": "Giseong-myeon",
+    "name_lang": "기성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9020803,128.9971255",
+    "name": "Socheon-myeon",
+    "name_lang": "소천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9350413,129.2468676",
+    "name": "Geumgangsong-myeon",
+    "name_lang": "금강송면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.77141,129.21902",
+    "name": "Subi-myeon",
+    "name_lang": "수비면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.83409,128.77272",
+    "name": "Sangun-myeon",
+    "name_lang": "상운면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.84587,128.88475",
+    "name": "Myeongho-myeon",
+    "name_lang": "명호면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.91267,128.90887",
+    "name": "Beopjeon-myeon",
+    "name_lang": "법전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9076,128.80851",
+    "name": "Bongseong-myeon",
+    "name_lang": "봉성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.98307,128.87495",
+    "name": "Chunyang",
+    "name_lang": "춘양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.81658,128.9835",
+    "name": "Jaesan-myeon",
+    "name_lang": "재산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.82692,128.49856",
+    "name": "Bonghyeon-myeon",
+    "name_lang": "봉현면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.77645,128.5682",
+    "name": "Jangsu-myeon",
+    "name_lang": "장수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.92666,128.56201",
+    "name": "Sunheung-myeon",
+    "name_lang": "순흥면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8475,128.55885",
+    "name": "Anjeong-myeon",
+    "name_lang": "안정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.89142,128.50935",
+    "name": "Punggi-eup",
+    "name_lang": "풍기읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.97283,128.65356",
+    "name": "Buseok-myeon",
+    "name_lang": "부석면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.94535,128.6034",
+    "name": "Dansan",
+    "name_lang": "단산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.96638,128.72813",
+    "name": "Murya",
+    "name_lang": "물야면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.89007,128.71101",
+    "name": "Bonghwa-eup",
+    "name_lang": "봉화읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.81682,128.68757",
+    "name": "Isan",
+    "name_lang": "이산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.75678,128.30656",
+    "name": "Dongno-myeon",
+    "name_lang": "동로면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8673283,128.3746519",
+    "name": "Daegang-myeon",
+    "name_lang": "대강면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9369817,128.3236696",
+    "name": "Danseong",
+    "name_lang": "단성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.994977,128.27209",
+    "name": "Jeokseong-myeon",
+    "name_lang": "적성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9864257,128.3682432",
+    "name": "Danyang",
+    "name_lang": "단양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.79197,128.42637",
+    "name": "Hyoja-myeon",
+    "name_lang": "효자면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7360605,128.1074482",
+    "name": "Mungyeong-eup",
+    "name_lang": "문경읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8921035,128.1658121",
+    "name": "Deoksan-myeon",
+    "name_lang": "덕산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.84782,128.01664",
+    "name": "Suanbo-myeon",
+    "name_lang": "수안보면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9209383,128.0818697",
+    "name": "Hansu-myeon",
+    "name_lang": "한수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0024486,128.02885",
+    "name": "Dongnyang-myeon",
+    "name_lang": "동량면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9439358,128.2017948",
+    "name": "Susan-myeon",
+    "name_lang": "수산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.77259,126.17916",
+    "name": "Sowon-myeon",
+    "name_lang": "소원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8263,126.23819",
+    "name": "Wonbuk-myeon",
+    "name_lang": "원북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7893952,127.7861713",
+    "name": "Mungwang-myeon",
+    "name_lang": "문광면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8128301,127.7978613",
+    "name": "Goesan-eup",
+    "name_lang": "괴산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7647683,127.8733718",
+    "name": "Chilseong-myeon",
+    "name_lang": "칠성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8424379,127.876388",
+    "name": "Gammul",
+    "name_lang": "감물면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.894283,127.8219386",
+    "name": "Buljeong-myeon",
+    "name_lang": "불정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9103281,127.7551869",
+    "name": "Soi-myeon",
+    "name_lang": "소이면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9872631,127.7818635",
+    "name": "Judeok-eup",
+    "name_lang": "주덕읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9540617,127.8478679",
+    "name": "Daesowon",
+    "name_lang": "대소원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9115864,127.9931536",
+    "name": "Salmi-myeon",
+    "name_lang": "살미면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8353478,127.9545099",
+    "name": "Jangyeon-myeon",
+    "name_lang": "장연면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7692867,127.994537",
+    "name": "Yeonpung-myeon",
+    "name_lang": "연풍면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.757905,126.2965246",
+    "name": "Taean-eup",
+    "name_lang": "태안읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.81991,126.36988",
+    "name": "Palbong-myeon",
+    "name_lang": "팔봉면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.87269,126.42258",
+    "name": "Jigok-myeon",
+    "name_lang": "지곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.88365,126.28795",
+    "name": "Iwon",
+    "name_lang": "이원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.83493,126.46189",
+    "name": "Seongyeon-myeon",
+    "name_lang": "성연면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9611,126.40906",
+    "name": "Daesan",
+    "name_lang": "대산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8423027,127.5371066",
+    "name": "Chopyeong-myeon",
+    "name_lang": "초평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7583215,127.6669493",
+    "name": "Cheongan-myeon",
+    "name_lang": "청안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8265842,127.6127442",
+    "name": "Doan-myeon",
+    "name_lang": "도안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.88329,127.650377",
+    "name": "Wonnam-myeon",
+    "name_lang": "원남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8968631,127.5060402",
+    "name": "Deoksan-eup",
+    "name_lang": "덕산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9227101,127.5566228",
+    "name": "Maengdong-myeon",
+    "name_lang": "맹동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9862352,127.5716381",
+    "name": "Geumwang-eup",
+    "name_lang": "금왕읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9306754,127.6796887",
+    "name": "Eumseong-eup",
+    "name_lang": "음성읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.996852,127.712221",
+    "name": "Sinni-myeon",
+    "name_lang": "신니면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.85057,127.72663",
+    "name": "Sosu-myeon",
+    "name_lang": "소수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8138267,127.671972",
+    "name": "Sari-myeon",
+    "name_lang": "사리면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.79315,126.51416",
+    "name": "Eumam-myeon",
+    "name_lang": "음암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.81415,126.66067",
+    "name": "Myeoncheon-myeon",
+    "name_lang": "면천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.85909,126.56302",
+    "name": "Jeongmi-myeon",
+    "name_lang": "정미면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.93599,126.58566",
+    "name": "Godae-myeon",
+    "name_lang": "고대면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9430325,126.6782302",
+    "name": "Songsan",
+    "name_lang": "송산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.84231,126.70947",
+    "name": "Sunseong-myeon",
+    "name_lang": "순성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.91614,126.73652",
+    "name": "Songak-eup",
+    "name_lang": "송악읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.75549,126.72461",
+    "name": "Godeok-myeon",
+    "name_lang": "고덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.90247,126.51549",
+    "name": "Daehoji-myeon",
+    "name_lang": "대호지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.82422,127.26891",
+    "name": "Buk",
+    "name_lang": "북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.78274,127.31095",
+    "name": "Byeongcheon-myeon",
+    "name_lang": "병천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.78353,127.36377",
+    "name": "Dong",
+    "name_lang": "동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8940725,127.3518671",
+    "name": "Baekgok-myeon",
+    "name_lang": "백곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.98144,127.33277",
+    "name": "Geumgwang",
+    "name_lang": "금광면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9766198,127.4297044",
+    "name": "Gwanghyewon-myeon",
+    "name_lang": "광혜원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.961679,127.489832",
+    "name": "Daeso",
+    "name_lang": "대소면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8548027,127.4414303",
+    "name": "Jincheon-eup",
+    "name_lang": "진천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8019246,127.4576038",
+    "name": "Munbaek-myeon",
+    "name_lang": "문백면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9195897,127.4400226",
+    "name": "Iwol",
+    "name_lang": "이월면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7977632,126.7692259",
+    "name": "Hapdeok-eup",
+    "name_lang": "합덕읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8637,126.89235",
+    "name": "Inju-myeon",
+    "name_lang": "인주면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8226423,126.7975903",
+    "name": "Ugang-myeon",
+    "name_lang": "우강면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7945,126.86939",
+    "name": "Seonjang-myeon",
+    "name_lang": "선장면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8851949,126.7733008",
+    "name": "Sinpyeong-myeon",
+    "name_lang": "신평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9871501,126.9271689",
+    "name": "Anjung",
+    "name_lang": "안중읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.88084,126.9578",
+    "name": "Yeongin-myeon",
+    "name_lang": "영인면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.79087,126.93411",
+    "name": "Sinchang-myeon",
+    "name_lang": "신창면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7899498,127.0026769",
+    "name": "Asan",
+    "name_lang": "아산시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.82003,126.98627",
+    "name": "Yeomchi-eup",
+    "name_lang": "염치읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.98084,126.86534",
+    "name": "Poseung",
+    "name_lang": "포승읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9483725,126.9237016",
+    "name": "Hyeondeok",
+    "name_lang": "현덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8093757,127.0686422",
+    "name": "Tangjeong-myeon",
+    "name_lang": "탕정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.76563,127.0662549",
+    "name": "Baebang-eup",
+    "name_lang": "배방읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9158923,127.0383651",
+    "name": "Dunpo",
+    "name_lang": "둔포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.85954,127.04955",
+    "name": "Eumbong-myeon",
+    "name_lang": "음봉면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.96127,127.04395",
+    "name": "Paengseong",
+    "name_lang": "팽성읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9915,127.17214",
+    "name": "Gongdo",
+    "name_lang": "공도읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.97146,127.22164",
+    "name": "Miyang",
+    "name_lang": "미양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.78433,127.21492",
+    "name": "Mokcheon-eup",
+    "name_lang": "목천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8150283,127.1140654",
+    "name": "Cheonan",
+    "name_lang": "천안시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.53718,129.38777",
+    "name": "Yeonghae-myeon",
+    "name_lang": "영해면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.59168,129.39236",
+    "name": "Byeonggok-myeon",
+    "name_lang": "병곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.60483,129.29989",
+    "name": "Changsu-myeon",
+    "name_lang": "창수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.72702,129.44059",
+    "name": "Pyeonghae-eup",
+    "name_lang": "평해읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.68249,129.43031",
+    "name": "Hupo",
+    "name_lang": "후포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7169302,129.3450692",
+    "name": "Onjeong-myeon",
+    "name_lang": "온정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.52935,129.05015",
+    "name": "Jinbo-myeon",
+    "name_lang": "진보면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.55488,129.1683",
+    "name": "Seokbo-myeon",
+    "name_lang": "석보면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.65601,129.15263",
+    "name": "Yeongyang-eup",
+    "name_lang": "영양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.59147,129.07011",
+    "name": "Ibam-myeon",
+    "name_lang": "입암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.70371,129.04266",
+    "name": "Cheonggi-myeon",
+    "name_lang": "청기면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.73937,129.12907",
+    "name": "Irwol-myeon",
+    "name_lang": "일월면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.51128,128.75346",
+    "name": "Namseon-myeon",
+    "name_lang": "남선면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.51276,128.84811",
+    "name": "Imha-myeon",
+    "name_lang": "임하면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.67522,128.90332",
+    "name": "Yean-myeon",
+    "name_lang": "예안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.62979,128.785",
+    "name": "Waryong-myeon",
+    "name_lang": "와룡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7501,128.7671",
+    "name": "Nokjeon",
+    "name_lang": "녹전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.73688,128.84141",
+    "name": "Dosan-myeon",
+    "name_lang": "도산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.57282,128.93591",
+    "name": "Imdong-myeon",
+    "name_lang": "임동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.53482,128.50845",
+    "name": "Pungcheon-myeon",
+    "name_lang": "풍천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.52845,128.63351",
+    "name": "Namhu-myeon",
+    "name_lang": "남후면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.58872,128.58616",
+    "name": "Pungsan-eup",
+    "name_lang": "풍산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.62355,128.66014",
+    "name": "Seohu-myeon",
+    "name_lang": "서후면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.68165,128.54417",
+    "name": "Bomun-myeon",
+    "name_lang": "보문면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.73414,128.51646",
+    "name": "Gamcheon",
+    "name_lang": "감천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.74575,128.62194",
+    "name": "Munsu-myeon",
+    "name_lang": "문수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.74326,128.69476",
+    "name": "Pyeongeun-myeon",
+    "name_lang": "평은면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.67367,128.6902",
+    "name": "Bukhu-myeon",
+    "name_lang": "북후면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5705,128.25419",
+    "name": "Yeongsun-myeon",
+    "name_lang": "영순면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5101555,128.2999493",
+    "name": "Pungyang-myeon",
+    "name_lang": "풍양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.55224,128.39561",
+    "name": "Jibo-myeon",
+    "name_lang": "지보면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6143,128.36445",
+    "name": "Gaepo-myeon",
+    "name_lang": "개포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.65005,128.36636",
+    "name": "Yucheon-myeon",
+    "name_lang": "유천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.60778,128.29948",
+    "name": "Yonggung-myeon",
+    "name_lang": "용궁면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.62149,128.26083",
+    "name": "Sanyang-myeon",
+    "name_lang": "산양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.70013,128.26744",
+    "name": "Sanbuk-myeon",
+    "name_lang": "산북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.69854,128.39906",
+    "name": "Yongmun-myeon",
+    "name_lang": "용문면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.59988,128.46318",
+    "name": "Homyeong",
+    "name_lang": "호명면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.74478,128.44401",
+    "name": "Eunpung-myeon",
+    "name_lang": "은풍면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6547,128.4521",
+    "name": "Yecheon-eup",
+    "name_lang": "예천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.58224,128.00392",
+    "name": "Nongam",
+    "name_lang": "농암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.54553,128.0614",
+    "name": "Euncheok-myeon",
+    "name_lang": "은척면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5172372,128.1353809",
+    "name": "Gonggeom-myeon",
+    "name_lang": "공검면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.56449,128.13116",
+    "name": "Ian-myeon",
+    "name_lang": "이안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.64073,128.03747",
+    "name": "Gaeun",
+    "name_lang": "가은읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.68322,128.11305",
+    "name": "Maseong-myeon",
+    "name_lang": "마성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.65691,128.20483",
+    "name": "Hogye-myeon",
+    "name_lang": "호계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.55707,128.19041",
+    "name": "Hamchang",
+    "name_lang": "함창읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5238281,127.8292906",
+    "name": "Songnisan-myeon",
+    "name_lang": "속리산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5815023,127.8795687",
+    "name": "Hwabuk-myeon",
+    "name_lang": "화북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.684251,127.8077291",
+    "name": "Cheongcheon-myeon",
+    "name_lang": "청천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5227212,126.3586111",
+    "name": "Anmyeon-eup",
+    "name_lang": "안면읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.69167,126.39086",
+    "name": "Buseok-myeon",
+    "name_lang": "부석면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.56301,126.49107",
+    "name": "Seobu-myeon",
+    "name_lang": "서부면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6704094,126.2997798",
+    "name": "Nam",
+    "name_lang": "남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7527,126.4176",
+    "name": "Inji-myeon",
+    "name_lang": "인지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5578847,127.5611382",
+    "name": "Gadeok",
+    "name_lang": "가덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5773199,127.5185423",
+    "name": "Namil-myeon",
+    "name_lang": "남일면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5534347,127.6591051",
+    "name": "Naebuk-myeon",
+    "name_lang": "내북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6287809,127.6006032",
+    "name": "Nangseong-myeon",
+    "name_lang": "낭성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7021418,127.5569909",
+    "name": "Naesu-eup",
+    "name_lang": "내수읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7481555,127.5483265",
+    "name": "Bugi-myeon",
+    "name_lang": "북이면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7850497,127.5812194",
+    "name": "Jeungpyeong-eup",
+    "name_lang": "증평읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6539098,127.6727402",
+    "name": "Miwon-myeon",
+    "name_lang": "미원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5672273,127.7367274",
+    "name": "Sanoe-myeon",
+    "name_lang": "산외면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.54898,126.54708",
+    "name": "Gyeolseong-myeon",
+    "name_lang": "결성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.52967,126.58802",
+    "name": "Eunha-myeon",
+    "name_lang": "은하면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5078011,126.6291077",
+    "name": "Gwangcheon-eup",
+    "name_lang": "광천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5728,126.61717",
+    "name": "Guhang-myeon",
+    "name_lang": "구항면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7138813,126.5450017",
+    "name": "Haemi",
+    "name_lang": "해미면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5969032,126.6629617",
+    "name": "Hongseong",
+    "name_lang": "홍성읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.690295,126.6535847",
+    "name": "Deoksan-myeon",
+    "name_lang": "덕산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6090111,126.5504822",
+    "name": "Galsan",
+    "name_lang": "갈산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6667351,126.5251821",
+    "name": "Gobuk-myeon",
+    "name_lang": "고북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7493752,126.682198",
+    "name": "Bongsan-myeon",
+    "name_lang": "봉산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5037241,126.6967876",
+    "name": "Janggok-myeon",
+    "name_lang": "장곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.687991,126.7393728",
+    "name": "Sapgyo-eup",
+    "name_lang": "삽교읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6449088,126.6970149",
+    "name": "Hongbuk",
+    "name_lang": "홍북읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.60964,126.72946",
+    "name": "Geumma",
+    "name_lang": "금마면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.55537,126.70181",
+    "name": "Hongdong",
+    "name_lang": "홍동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.581283,127.2457914",
+    "name": "Yeonseo-myeon",
+    "name_lang": "연서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5594615,127.3273867",
+    "name": "Yeondong-myeon",
+    "name_lang": "연동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5427786,127.2773413",
+    "name": "Yeongi-myeon",
+    "name_lang": "연기면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5287437,127.3790174",
+    "name": "Bugang-myeon",
+    "name_lang": "부강면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6104608,127.3638544",
+    "name": "Gangnae-myeon",
+    "name_lang": "강내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.62874,127.32436",
+    "name": "Osong-eup",
+    "name_lang": "오송읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.601795,127.2944592",
+    "name": "Jochiwon-eup",
+    "name_lang": "조치원읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6561705,127.2440905",
+    "name": "Jeondong-myeon",
+    "name_lang": "전동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.72564,127.28376",
+    "name": "Susin-myeon",
+    "name_lang": "수신면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.686401,127.3618318",
+    "name": "Oksan-myeon",
+    "name_lang": "옥산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7314494,127.4354605",
+    "name": "Ochang-eup",
+    "name_lang": "오창읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.56243,126.78873",
+    "name": "Gwangsi-myeon",
+    "name_lang": "광시면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5308124,126.8541573",
+    "name": "Ungok-myeon",
+    "name_lang": "운곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.60353,126.87385",
+    "name": "Sinyang-myeon",
+    "name_lang": "신양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6602334,126.8985338",
+    "name": "Daesul",
+    "name_lang": "대술면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.62683,126.81703",
+    "name": "Daeheung-myeon",
+    "name_lang": "대흥면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.64713,126.77669",
+    "name": "Eungbong-myeon",
+    "name_lang": "응봉면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.69305,126.78768",
+    "name": "Oga-myeon",
+    "name_lang": "오가면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.74287,126.80759",
+    "name": "Sinam-myeon",
+    "name_lang": "신암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7573924,126.8895814",
+    "name": "Dogo-myeon",
+    "name_lang": "도고면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6786101,126.8462899",
+    "name": "Yesan-eup",
+    "name_lang": "예산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7305737,127.0097967",
+    "name": "Songak-myeon",
+    "name_lang": "송악면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.585274,126.9688919",
+    "name": "Yugu-eup",
+    "name_lang": "유구읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5070333,126.9455613",
+    "name": "Sinpung-myeon",
+    "name_lang": "신풍면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5359891,127.0324459",
+    "name": "Sagok-myeon",
+    "name_lang": "사곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5538314,127.1558893",
+    "name": "Uidang-myeon",
+    "name_lang": "의당면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5964474,127.1025991",
+    "name": "Jeongan-myeon",
+    "name_lang": "정안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.73849,127.125",
+    "name": "Pungse-myeon",
+    "name_lang": "풍세면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.68092,127.1072",
+    "name": "Gwangdeok-myeon",
+    "name_lang": "광덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7222184,127.1582213",
+    "name": "Sojeong-myeon",
+    "name_lang": "소정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.73556,127.2358",
+    "name": "Seongnam-myeon",
+    "name_lang": "성남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6814123,127.1957059",
+    "name": "Jeonui-myeon",
+    "name_lang": "전의면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.31153,129.34768",
+    "name": "Namjeong-myeon",
+    "name_lang": "남정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.37562,129.37399",
+    "name": "Ganggu",
+    "name_lang": "강구면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.37404,129.27316",
+    "name": "Dalsan",
+    "name_lang": "달산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.45856,129.25209",
+    "name": "Jipum-myeon",
+    "name_lang": "지품면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.49669,129.38424",
+    "name": "Chuksan-myeon",
+    "name_lang": "축산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.42963,129.39175",
+    "name": "Yeongdeok-eup",
+    "name_lang": "영덕읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.26769,129.0292",
+    "name": "Hyeondong-myeon",
+    "name_lang": "현동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.30567,129.11523",
+    "name": "Bunam-myeon",
+    "name_lang": "부남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.35668,129.15057",
+    "name": "Juwangsan-myeon",
+    "name_lang": "주왕산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.41994,129.09199",
+    "name": "Cheongsong-eup",
+    "name_lang": "청송읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.45991,129.0218",
+    "name": "Pacheon-myeon",
+    "name_lang": "파천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.30177,128.78222",
+    "name": "Sagok-myeon",
+    "name_lang": "사곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.42406,128.9194",
+    "name": "Giran-myeon",
+    "name_lang": "길안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3664,128.82795",
+    "name": "Oksan-myeon",
+    "name_lang": "옥산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.40616,128.7631",
+    "name": "Jeomgok-myeon",
+    "name_lang": "점곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.30767,128.97955",
+    "name": "Andeok",
+    "name_lang": "안덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.33728,128.51219",
+    "name": "Bian-myeon",
+    "name_lang": "비안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.30451,128.60664",
+    "name": "Bongyang-myeon",
+    "name_lang": "봉양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3785,128.5892",
+    "name": "Anpyeong-myeon",
+    "name_lang": "안평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4692,128.51913",
+    "name": "Sinpyeong-myeon",
+    "name_lang": "신평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.46495,128.64593",
+    "name": "Iljik-myeon",
+    "name_lang": "일직면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.42219,128.6931",
+    "name": "Danchon",
+    "name_lang": "단촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.34389,128.70155",
+    "name": "Uiseong-eup",
+    "name_lang": "의성읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.26407,128.68951",
+    "name": "Geumseong",
+    "name_lang": "금성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3050477,128.2559329",
+    "name": "Okseong-myeon",
+    "name_lang": "옥성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.37017,128.36093",
+    "name": "Danmil",
+    "name_lang": "단밀면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.30949,128.33947",
+    "name": "Dogae-myeon",
+    "name_lang": "도개면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3962,128.39918",
+    "name": "Danbuk",
+    "name_lang": "단북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.42828,128.28793",
+    "name": "Jungdong-myeon",
+    "name_lang": "중동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.46154,128.36778",
+    "name": "Dain",
+    "name_lang": "다인면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.39097,128.46185",
+    "name": "Angye-myeon",
+    "name_lang": "안계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.45635,128.45431",
+    "name": "Ansa-myeon",
+    "name_lang": "안사면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.33668,128.42431",
+    "name": "Gucheon-myeon",
+    "name_lang": "구천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.26235,128.48036",
+    "name": "Sobo-myeon",
+    "name_lang": "소보면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.28969,128.0791",
+    "name": "Gongseong-myeon",
+    "name_lang": "공성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.33644,128.12762",
+    "name": "Cheongni-myeon",
+    "name_lang": "청리면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.35949,128.08639",
+    "name": "Oenam-myeon",
+    "name_lang": "외남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.41324,128.05015",
+    "name": "Naeseo-myeon",
+    "name_lang": "내서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.48203,128.09477",
+    "name": "Oeseo-myeon",
+    "name_lang": "외서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.47989,128.22297",
+    "name": "Sabeolguk-myeon",
+    "name_lang": "사벌국면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3680417,128.2426917",
+    "name": "Nakdong-myeon",
+    "name_lang": "낙동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2658,128.19186",
+    "name": "Mueul-myeon",
+    "name_lang": "무을면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.338493,127.8152709",
+    "name": "Cheongsan-myeon",
+    "name_lang": "청산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2628958,127.8032091",
+    "name": "Yongsan-myeon",
+    "name_lang": "용산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4166079,127.8400289",
+    "name": "Maro",
+    "name_lang": "마로면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4765031,127.7982509",
+    "name": "Jangan-myeon",
+    "name_lang": "장안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.440206,127.7817747",
+    "name": "Tanbu-myeon",
+    "name_lang": "탄부면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4435325,127.8959083",
+    "name": "Hwanam-myeon",
+    "name_lang": "화남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4406395,127.946456",
+    "name": "Hwaseo-myeon",
+    "name_lang": "화서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.385477,127.9501924",
+    "name": "Hwadong-myeon",
+    "name_lang": "화동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3008676,127.9704879",
+    "name": "Modong-myeon",
+    "name_lang": "모동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3426702,127.9345479",
+    "name": "Moseo-myeon",
+    "name_lang": "모서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4371305,126.5233283",
+    "name": "Ocheon-myeon",
+    "name_lang": "오천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4243388,126.4080954",
+    "name": "Gonam-myeon",
+    "name_lang": "고남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2715189,127.5244292",
+    "name": "Gunseo",
+    "name_lang": "군서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3070087,127.5747772",
+    "name": "Okcheon-eup",
+    "name_lang": "옥천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2982764,127.6427668",
+    "name": "Dongi",
+    "name_lang": "동이면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4022709,127.6518718",
+    "name": "Annae-myeon",
+    "name_lang": "안내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3567138,127.5629452",
+    "name": "Gunbuk",
+    "name_lang": "군북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4340981,127.5738826",
+    "name": "Hoenam-myeon",
+    "name_lang": "회남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4931677,127.5087027",
+    "name": "Munui-myeon",
+    "name_lang": "문의면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4980262,127.6006735",
+    "name": "Hoein-myeon",
+    "name_lang": "회인면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4630289,127.67361",
+    "name": "Suhan-myeon",
+    "name_lang": "수한면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4833355,127.7170924",
+    "name": "Boeun-eup",
+    "name_lang": "보은읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4198264,127.7341171",
+    "name": "Samseung-myeon",
+    "name_lang": "삼승면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3246398,127.7346042",
+    "name": "Cheongseong-myeon",
+    "name_lang": "청성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3550568,127.6788105",
+    "name": "Annam-myeon",
+    "name_lang": "안남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.29548,126.58274",
+    "name": "Nampo-myeon",
+    "name_lang": "남포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.32633,126.6594",
+    "name": "Seongju-myeon",
+    "name_lang": "성주면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4042,126.66333",
+    "name": "Cheongna-myeon",
+    "name_lang": "청라면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4098965,126.5767878",
+    "name": "Jupo-myeon",
+    "name_lang": "주포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.38281,126.54718",
+    "name": "Jugyo-myeon",
+    "name_lang": "주교면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4501,126.60188",
+    "name": "Cheongso-myeon",
+    "name_lang": "청소면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.478599,126.5272157",
+    "name": "Cheonbuk-myeon",
+    "name_lang": "천북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4429886,126.7152786",
+    "name": "Hwaseong-myeon",
+    "name_lang": "화성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.32381,126.72037",
+    "name": "Oesan-myeon",
+    "name_lang": "외산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4607279,127.3028691",
+    "name": "Geumnam-myeon",
+    "name_lang": "금남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4905357,127.4370423",
+    "name": "Hyeondo-myeon",
+    "name_lang": "현도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.27799,126.76444",
+    "name": "Naesan-myeon",
+    "name_lang": "내산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.32541,126.82736",
+    "name": "Eunsan-myeon",
+    "name_lang": "은산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.28475,126.87705",
+    "name": "Gyuam",
+    "name_lang": "규암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.363516,126.8918425",
+    "name": "Jangpyeong-myeon",
+    "name_lang": "장평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3953633,126.7678615",
+    "name": "Namyang-myeon",
+    "name_lang": "남양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4531893,126.8067285",
+    "name": "Cheongyang-eup",
+    "name_lang": "청양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4996577,126.7810689",
+    "name": "Bibong-myeon",
+    "name_lang": "비봉면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4476538,126.8581962",
+    "name": "Daechi-myeon",
+    "name_lang": "대치면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4137059,126.9928985",
+    "name": "Mok-myeon",
+    "name_lang": "목면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2756729,126.9110693",
+    "name": "Buyeo-eup",
+    "name_lang": "부여읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.348276,126.9466013",
+    "name": "Cheongnam-myeon",
+    "name_lang": "청남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4190556,126.9429941",
+    "name": "Jeongsan-myeon",
+    "name_lang": "정산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.271859,127.0260587",
+    "name": "Chochon-myeon",
+    "name_lang": "초촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3190188,127.0303035",
+    "name": "Tancheon-myeon",
+    "name_lang": "탄천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2904765,127.106316",
+    "name": "Noseong",
+    "name_lang": "노성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2926189,127.1627823",
+    "name": "Sangwol-myeon",
+    "name_lang": "상월면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3694288,127.1539379",
+    "name": "Gyeryong-myeon",
+    "name_lang": "계룡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3731316,127.071456",
+    "name": "Iin",
+    "name_lang": "이인면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4695832,127.0506238",
+    "name": "Useong-myeon",
+    "name_lang": "우성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.47257,127.09124",
+    "name": "Gongju",
+    "name_lang": "공주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5014482,127.2092067",
+    "name": "Janggun-myeon",
+    "name_lang": "장군면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3945707,127.2400381",
+    "name": "Banpo-myeon",
+    "name_lang": "반포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3105869,127.2335476",
+    "name": "Sindoan-myeon",
+    "name_lang": "신도안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2542683,127.2608089",
+    "name": "Duma",
+    "name_lang": "두마면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.275523,127.2472702",
+    "name": "Gyeryong",
+    "name_lang": "계룡시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.05571,129.55336",
+    "name": "Homigot",
+    "name_lang": "호미곶면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1126,129.35397",
+    "name": "Heunghae",
+    "name_lang": "흥해읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.13985,129.26106",
+    "name": "Singwang",
+    "name_lang": "신광면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2010607,129.3402788",
+    "name": "Cheongha-myeon",
+    "name_lang": "청하면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.23703,129.34927",
+    "name": "Songna-myeon",
+    "name_lang": "송라면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.03578,129.00646",
+    "name": "Imgo-myeon",
+    "name_lang": "임고면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.09354,129.04611",
+    "name": "Jayang-myeon",
+    "name_lang": "자양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.19298,129.1098",
+    "name": "Jukjang-myeon",
+    "name_lang": "죽장면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1435,129.1793",
+    "name": "Gibuk-myeon",
+    "name_lang": "기북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.08404,129.18284",
+    "name": "Gigye-myeon",
+    "name_lang": "기계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0529,128.77243",
+    "name": "Sinnyeong-myeon",
+    "name_lang": "신녕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.02859,128.8578",
+    "name": "Hwasan-myeon",
+    "name_lang": "화산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.07749,128.89677",
+    "name": "Hwanam-myeon",
+    "name_lang": "화남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.15227,128.82066",
+    "name": "Samgugyusa-myeon",
+    "name_lang": "삼국유사면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.23991,128.81555",
+    "name": "Chunsan-myeon",
+    "name_lang": "춘산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.23422,128.91731",
+    "name": "Hyeonseo-myeon",
+    "name_lang": "현서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.13107,128.93835",
+    "name": "Hwabung-myeon",
+    "name_lang": "화북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.07221,128.53836",
+    "name": "Gasan",
+    "name_lang": "가산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.00378,128.5666",
+    "name": "Dongmyeong-myeon",
+    "name_lang": "동명면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.07075,128.65745",
+    "name": "Bugye-myeon",
+    "name_lang": "부계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.17373,128.66258",
+    "name": "Ubo-myeon",
+    "name_lang": "우보면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.14663,128.59544",
+    "name": "Hyoryeong-myeon",
+    "name_lang": "효령면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.14122,128.51315",
+    "name": "Jangcheon-myeon",
+    "name_lang": "장천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2399401,128.568785",
+    "name": "Gunwi-eup",
+    "name_lang": "군위읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.22591,128.73495",
+    "name": "Gaeum",
+    "name_lang": "가음면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.16864,128.73582",
+    "name": "Uiheung-myeon",
+    "name_lang": "의흥면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.10165,128.71005",
+    "name": "Sanseong-myeon",
+    "name_lang": "산성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.05728,128.33647",
+    "name": "Buksam-eup",
+    "name_lang": "북삼읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.03067,128.37033",
+    "name": "Yangmok-myeon",
+    "name_lang": "약목면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2108654,128.3290387",
+    "name": "Goa-eup",
+    "name_lang": "고아읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2405861,128.2985068",
+    "name": "Seonsan-eup",
+    "name_lang": "선산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2148,128.38839",
+    "name": "Haepyeong",
+    "name_lang": "해평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.17195,128.4492",
+    "name": "Sandong-eup",
+    "name_lang": "산동읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.04915,128.4297",
+    "name": "Seokjeok-eup",
+    "name_lang": "석적읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.03887,128.02969",
+    "name": "Guseong-myeon",
+    "name_lang": "구성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.02361,128.11546",
+    "name": "Joma-myeon",
+    "name_lang": "조마면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.06367,128.13768",
+    "name": "Gamcheon",
+    "name_lang": "감천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1398035,128.1139534",
+    "name": "Gimcheon",
+    "name_lang": "김천시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.10753,128.01791",
+    "name": "Daehang-myeon",
+    "name_lang": "대항면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.16055,128.03631",
+    "name": "Bongsan-myeon",
+    "name_lang": "봉산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2225402,128.0023237",
+    "name": "Chupungnyeong-myeon",
+    "name_lang": "추풍령면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.19534,128.1067",
+    "name": "Eomo-myeon",
+    "name_lang": "어모면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.21439,128.17442",
+    "name": "Gammun",
+    "name_lang": "감문면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.16146,128.24336",
+    "name": "Apo-eup",
+    "name_lang": "아포읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.16978,128.18051",
+    "name": "Gaeryeong-myeon",
+    "name_lang": "개령면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.10444,128.22154",
+    "name": "Nam",
+    "name_lang": "남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.08575,128.18414",
+    "name": "Nongso",
+    "name_lang": "농소면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0441985,127.776143",
+    "name": "Yonghwa-myeon",
+    "name_lang": "용화면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1076581,127.8949765",
+    "name": "Sangchon-myeon",
+    "name_lang": "상촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1710097,127.7757737",
+    "name": "Yeongdong-eup",
+    "name_lang": "영동읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1298458,127.7549875",
+    "name": "Yanggang-myeon",
+    "name_lang": "양강면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.236126,127.897015",
+    "name": "Hwanggan-myeon",
+    "name_lang": "황간면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1716482,127.9507562",
+    "name": "Maegok-myeon",
+    "name_lang": "매곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0342262,127.5056363",
+    "name": "Namil-myeon",
+    "name_lang": "남일면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0587048,127.5771094",
+    "name": "Buri-myeon",
+    "name_lang": "부리면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1439924,127.6422562",
+    "name": "Yangsan-myeon",
+    "name_lang": "양산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1310573,127.5528183",
+    "name": "Jewon-myeon",
+    "name_lang": "제원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1781709,127.5337924",
+    "name": "Gunbuk",
+    "name_lang": "군북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2316279,127.6275243",
+    "name": "Iwon",
+    "name_lang": "이원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2163858,127.7102939",
+    "name": "Simcheon-myeon",
+    "name_lang": "심천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.087628,127.6851655",
+    "name": "Haksan",
+    "name_lang": "학산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0417141,127.2677087",
+    "name": "Gyeongcheon-myeon",
+    "name_lang": "경천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.077753,127.3122949",
+    "name": "Unju-myeon",
+    "name_lang": "운주면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1442607,127.3703869",
+    "name": "Jinsan-myeon",
+    "name_lang": "진산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1935532,127.2876536",
+    "name": "Beolgok-myeon",
+    "name_lang": "벌곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1907705,127.3997225",
+    "name": "Boksu-myeon",
+    "name_lang": "복수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2065355,127.4923916",
+    "name": "Chubu-myeon",
+    "name_lang": "추부면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1308104,127.453926",
+    "name": "Geumseong",
+    "name_lang": "금성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1071141,127.490569",
+    "name": "Geumsan",
+    "name_lang": "금산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0476141,127.429607",
+    "name": "Nami-myeon",
+    "name_lang": "남이면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0838403,126.7638112",
+    "name": "Gisan-myeon",
+    "name_lang": "기산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0508194,126.7861149",
+    "name": "Hwayang-myeon",
+    "name_lang": "화양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0836204,126.8224219",
+    "name": "Hansan-myeon",
+    "name_lang": "한산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0296893,126.8317293",
+    "name": "Napo",
+    "name_lang": "나포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9983524,126.8816645",
+    "name": "Seosu-myeon",
+    "name_lang": "서수면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0382615,126.9037603",
+    "name": "Hamna",
+    "name_lang": "함라면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.12081,126.85665",
+    "name": "Yanghwa-myeon",
+    "name_lang": "양화면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.25128,126.81559",
+    "name": "Guryong-myeon",
+    "name_lang": "구룡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.17315,126.82532",
+    "name": "Chunghwa-myeon",
+    "name_lang": "충화면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0966167,126.8907559",
+    "name": "Ungpo-myeon",
+    "name_lang": "웅포면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.17341,126.88718",
+    "name": "Imcheon-myeon",
+    "name_lang": "임천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1337349,126.7919087",
+    "name": "Masan",
+    "name_lang": "마산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1205053,126.756777",
+    "name": "Sicho-myeon",
+    "name_lang": "시초면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.22572,126.76547",
+    "name": "Hongsan",
+    "name_lang": "홍산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.21074,126.79738",
+    "name": "Nam",
+    "name_lang": "남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.22883,126.90561",
+    "name": "Jangam-myeon",
+    "name_lang": "장암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2362218,126.9977152",
+    "name": "Seokseong-myeon",
+    "name_lang": "석성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.18025,126.96071",
+    "name": "Sedo-myeon",
+    "name_lang": "세도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1056188,126.997189",
+    "name": "Yongdong-myeon",
+    "name_lang": "용동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0993229,126.9264678",
+    "name": "Seongdang-myeon",
+    "name_lang": "성당면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1233119,126.9542107",
+    "name": "Yongan-myeon",
+    "name_lang": "용안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0620914,126.9638923",
+    "name": "Hamyeol",
+    "name_lang": "함열읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0154772,126.9405857",
+    "name": "Hwangdeung-myeon",
+    "name_lang": "황등면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0200398,126.9912718",
+    "name": "Samgi-myeon",
+    "name_lang": "삼기면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0065883,127.0392656",
+    "name": "Geumma",
+    "name_lang": "금마면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0605659,127.0183287",
+    "name": "Nangsan-myeon",
+    "name_lang": "낭산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0107466,127.1555291",
+    "name": "Bibong-myeon",
+    "name_lang": "비봉면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0475896,127.0908811",
+    "name": "Yeosan-myeon",
+    "name_lang": "여산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.116767,127.0971567",
+    "name": "Yeonmu-eup",
+    "name_lang": "연무읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1452923,127.1682982",
+    "name": "Gayagok",
+    "name_lang": "가야곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1647875,127.1104029",
+    "name": "Eunjin-myeon",
+    "name_lang": "은진면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.160825,127.0551267",
+    "name": "Chaeun-myeon",
+    "name_lang": "채운면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.118984,127.0361981",
+    "name": "Mangseong-myeon",
+    "name_lang": "망성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1545049,127.0197844",
+    "name": "Ganggyeong",
+    "name_lang": "강경읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2037619,127.033264",
+    "name": "Seongdong-myeon",
+    "name_lang": "성동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2431126,127.08384",
+    "name": "Gwangseok-myeon",
+    "name_lang": "광석면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2093582,127.1466336",
+    "name": "Bujeok-myeon",
+    "name_lang": "부적면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.231227,127.1994063",
+    "name": "Yeonsan-myeon",
+    "name_lang": "연산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1419772,127.234595",
+    "name": "Yangchon-myeon",
+    "name_lang": "양촌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0429428,127.2009112",
+    "name": "Hwasan-myeon",
+    "name_lang": "화산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.38754,127.67347",
+    "name": "Macheon-myeon",
+    "name_lang": "마천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.40046,127.61642",
+    "name": "Sannae-myeon",
+    "name_lang": "산내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.437098,127.5328914",
+    "name": "Unbong-eup",
+    "name_lang": "운봉읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.47099,127.61624",
+    "name": "Inwol-myeon",
+    "name_lang": "인월면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.45121,127.73836",
+    "name": "Hyucheon-myeon",
+    "name_lang": "휴천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.28015,127.28443",
+    "name": "Gokseong-eup",
+    "name_lang": "곡성읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.33401,127.28861",
+    "name": "Geumji-myeon",
+    "name_lang": "금지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.3014319,127.3387072",
+    "name": "Godal-myeon",
+    "name_lang": "고달면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.33282,127.37085",
+    "name": "Suji-myeon",
+    "name_lang": "수지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.35042,127.33757",
+    "name": "Songdong-myeon",
+    "name_lang": "송동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.427,127.32071",
+    "name": "Daesan",
+    "name_lang": "대산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.38608,127.31481",
+    "name": "Jusaeng-myeon",
+    "name_lang": "주생면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.45144,127.2511",
+    "name": "Donggye-myeon",
+    "name_lang": "동계면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.47833,127.35244",
+    "name": "Samae-myeon",
+    "name_lang": "사매면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.42949,127.45169",
+    "name": "Ibaek-myeon",
+    "name_lang": "이백면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.49311,127.47316",
+    "name": "Sandong-myeon",
+    "name_lang": "산동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.38587,127.44624",
+    "name": "Jucheon-myeon",
+    "name_lang": "주천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.312747,127.4349471",
+    "name": "Sandong-myeon",
+    "name_lang": "산동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2637943,127.466773",
+    "name": "Gwangui-myeon",
+    "name_lang": "광의면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.02673,127.57056",
+    "name": "Bonggang-myeon",
+    "name_lang": "봉강면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.02819,127.61481",
+    "name": "Ongnyong-myeon",
+    "name_lang": "옥룡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.11651,127.66841",
+    "name": "Daap",
+    "name_lang": "다압면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1818117,127.5449857",
+    "name": "Ganjeon",
+    "name_lang": "간전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.198055,127.522964",
+    "name": "Toji-myeon",
+    "name_lang": "토지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1939262,127.6269704",
+    "name": "Hwagae-myeon",
+    "name_lang": "화개면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1622266,127.7094199",
+    "name": "Agyang",
+    "name_lang": "악양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.03297,127.70564",
+    "name": "Jinsang-myeon",
+    "name_lang": "진상면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.07374,127.25237",
+    "name": "Juam-myeon",
+    "name_lang": "주암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0200339,127.3659726",
+    "name": "Seungju-eup",
+    "name_lang": "승주읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.08535,127.38495",
+    "name": "Woldeung-myeon",
+    "name_lang": "월등면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1594,127.32878",
+    "name": "Jukgok-myeon",
+    "name_lang": "죽곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1111973,127.297442",
+    "name": "Moksadong-myeon",
+    "name_lang": "목사동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2699219,127.3152789",
+    "name": "Ogok-myeon",
+    "name_lang": "오곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2085428,127.4633373",
+    "name": "Gurye-eup",
+    "name_lang": "구례읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2178721,127.4839169",
+    "name": "Masan",
+    "name_lang": "마산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2581235,127.4247805",
+    "name": "Yongbang-myeon",
+    "name_lang": "용방면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1923736,127.4837237",
+    "name": "Muncheok-myeon",
+    "name_lang": "문척면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.11728,127.456",
+    "name": "Hwangjeon-myeon",
+    "name_lang": "황전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.01847,127.49121",
+    "name": "Seo",
+    "name_lang": "서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.3305,126.21066",
+    "name": "Hangyeong",
+    "name_lang": "한경면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.2330247,126.2495988",
+    "name": "Daejeong",
+    "name_lang": "대정읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.39344,126.26684",
+    "name": "Hallim",
+    "name_lang": "한림읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.27688,126.34925",
+    "name": "Andeok",
+    "name_lang": "안덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.45079,126.3752",
+    "name": "Aewol",
+    "name_lang": "애월읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.50888,126.66305",
+    "name": "Jocheon",
+    "name_lang": "조천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.3076683,126.6907475",
+    "name": "Namwon",
+    "name_lang": "남원읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.51662,126.81055",
+    "name": "Gujwa",
+    "name_lang": "구좌읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.3504543,126.794049",
+    "name": "Pyoseon",
+    "name_lang": "표선면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.41805,126.88147",
+    "name": "Seongsan",
+    "name_lang": "성산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.5067019,126.955743",
+    "name": "Udo",
+    "name_lang": "우도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9542842,126.7834069",
+    "name": "Bonghwang-myeon",
+    "name_lang": "봉황면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.85513,126.77391",
+    "name": "Geumjeong-myeon",
+    "name_lang": "금정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.75428,126.78849",
+    "name": "Omcheon-myeon",
+    "name_lang": "옴천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.94174,126.83347",
+    "name": "Dado",
+    "name_lang": "다도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.7922,126.8575",
+    "name": "Yuchi-myeon",
+    "name_lang": "유치면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9209,126.88507",
+    "name": "Doam-myeon",
+    "name_lang": "도암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.94099,126.95157",
+    "name": "Chunyang-myeon",
+    "name_lang": "춘양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.00298,126.9584",
+    "name": "Neungju",
+    "name_lang": "능주면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.80209,126.96756",
+    "name": "Jangpyeong-myeon",
+    "name_lang": "장평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.88537,126.95651",
+    "name": "Cheongpung-myeon",
+    "name_lang": "청풍면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.89037,127.02655",
+    "name": "Iyang-myeon",
+    "name_lang": "이양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.97332,127.02899",
+    "name": "Hancheon",
+    "name_lang": "한천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.81142,127.05071",
+    "name": "Nodong",
+    "name_lang": "노동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.7686929,127.07984",
+    "name": "Boseong-eup",
+    "name_lang": "보성읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.80346,127.10456",
+    "name": "Miryeok",
+    "name_lang": "미력면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.00077,127.125",
+    "name": "Sapyeong-myeon",
+    "name_lang": "사평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.89524,127.12738",
+    "name": "Bongnae-myeon",
+    "name_lang": "복내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.82666,127.15151",
+    "name": "Gyeombaek-myeon",
+    "name_lang": "겸백면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.86818,127.20114",
+    "name": "Yureo-myeon",
+    "name_lang": "율어면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.93521,127.18445",
+    "name": "Mundeok-myeon",
+    "name_lang": "문덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.80438,127.23902",
+    "name": "Joseong-myeon",
+    "name_lang": "조성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.99053,127.24576",
+    "name": "Songgwang-myeon",
+    "name_lang": "송광면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.69409,125.42259",
+    "name": "Heuksan",
+    "name_lang": "흑산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.68761,125.94956",
+    "name": "Docho",
+    "name_lang": "도초면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.7322,128.03822",
+    "name": "Mijo-myeon",
+    "name_lang": "미조면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.7359449,126.1346267",
+    "name": "Anjwa",
+    "name_lang": "안좌면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.6069081,126.0343039",
+    "name": "Haui",
+    "name_lang": "하의면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.57706,126.09095",
+    "name": "Sinui",
+    "name_lang": "신의면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.63848,126.16317",
+    "name": "Jangsan",
+    "name_lang": "장산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.52423,127.75711",
+    "name": "Nam",
+    "name_lang": "남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.63768,127.76201",
+    "name": "Dolsan-eup",
+    "name_lang": "돌산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.73405,127.98354",
+    "name": "Sangju-myeon",
+    "name_lang": "상주면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.68931,126.30737",
+    "name": "Hwawon-myeon",
+    "name_lang": "화원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.5361155,126.297506",
+    "name": "Gunnae",
+    "name_lang": "군내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.6068,126.32155",
+    "name": "Munnae-myeon",
+    "name_lang": "문내면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.65532,126.43727",
+    "name": "Sani-myeon",
+    "name_lang": "산이면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.74578,126.46944",
+    "name": "Samho-eup",
+    "name_lang": "삼호읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.57062,126.43976",
+    "name": "Hwangsan-myeon",
+    "name_lang": "황산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.61616,127.60127",
+    "name": "Hwajeong-myeon",
+    "name_lang": "화정면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.69456,127.59725",
+    "name": "Hwayang-myeon",
+    "name_lang": "화양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.70274,126.56681",
+    "name": "Miam-myeon",
+    "name_lang": "미암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.61573,126.56873",
+    "name": "Masan",
+    "name_lang": "마산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.5721308,126.5984155",
+    "name": "Haenam",
+    "name_lang": "해남읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.73167,126.59563",
+    "name": "Haksan",
+    "name_lang": "학산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.52348,126.59435",
+    "name": "Samsan-myeon",
+    "name_lang": "삼산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.57337,126.65949",
+    "name": "Okcheon-myeon",
+    "name_lang": "옥천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.6536,126.64334",
+    "name": "Gyegok-myeon",
+    "name_lang": "계곡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.69864,126.71623",
+    "name": "Seongjeon-myeon",
+    "name_lang": "성전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.56687,126.72371",
+    "name": "Doam-myeon",
+    "name_lang": "도암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.66849,127.27183",
+    "name": "Duwon",
+    "name_lang": "두원면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.60741,127.27048",
+    "name": "Goheung-eup",
+    "name_lang": "고흥읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.56953,127.35262",
+    "name": "Podu-myeon",
+    "name_lang": "포두면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.73885,127.3547",
+    "name": "Namyang-myeon",
+    "name_lang": "남양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.69006,127.3844074",
+    "name": "Gwayeok-myeon",
+    "name_lang": "과역면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.64667,127.39564",
+    "name": "Jeomam-myeon",
+    "name_lang": "점암면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.59951,127.46066",
+    "name": "Yeongnam-myeon",
+    "name_lang": "영남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.50864,127.4652",
+    "name": "Dongil",
+    "name_lang": "동일면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.63266,126.75378",
+    "name": "Gangjin-eup",
+    "name_lang": "강진읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.70673,126.7770585",
+    "name": "Jakcheon-myeon",
+    "name_lang": "작천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.7170282,126.817924",
+    "name": "Byeongyeong-myeon",
+    "name_lang": "병영면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.51063,126.81343",
+    "name": "Daegu-myeon",
+    "name_lang": "대구면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.57101,126.81999",
+    "name": "Chillyang-myeon",
+    "name_lang": "칠량면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.64311,126.82044",
+    "name": "Gundong-myeon",
+    "name_lang": "군동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.7301,126.90625",
+    "name": "Busan-myeon",
+    "name_lang": "부산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.6791016,126.9031578",
+    "name": "Jangheung-eup",
+    "name_lang": "장흥읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.61489,126.9337",
+    "name": "Yongsan-myeon",
+    "name_lang": "용산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.65146,126.99224",
+    "name": "Anyang-myeon",
+    "name_lang": "안양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.5578,126.94147",
+    "name": "Gwansan-eup",
+    "name_lang": "관산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.74699,126.98217",
+    "name": "Jangdong-myeon",
+    "name_lang": "장동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.70785,127.02472",
+    "name": "Ungchi-myeon",
+    "name_lang": "웅치면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.6886,127.09551",
+    "name": "Hoecheon-myeon",
+    "name_lang": "회천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.53301,127.15006",
+    "name": "Doyang-eup",
+    "name_lang": "도양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.57659,127.18413",
+    "name": "Dodeok-myeon",
+    "name_lang": "도덕면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.75252,127.16651",
+    "name": "Deungnyang",
+    "name_lang": "득량면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.56309,127.23831",
+    "name": "Pungyang-myeon",
+    "name_lang": "풍양면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.30912,126.00724",
+    "name": "Jodo",
+    "name_lang": "조도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.44664,126.15744",
+    "name": "Jisan",
+    "name_lang": "지산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.4042971,126.207112",
+    "name": "Imhoe",
+    "name_lang": "임회면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.4826255,126.2649899",
+    "name": "Jindo-eup",
+    "name_lang": "진도읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.41918,126.29235",
+    "name": "Uisin",
+    "name_lang": "의신면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.49288,126.34005",
+    "name": "Gogun",
+    "name_lang": "고군면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.4857,126.49165",
+    "name": "Hwasan-myeon",
+    "name_lang": "화산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.37663,126.52733",
+    "name": "Songji-myeon",
+    "name_lang": "송지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.45252,126.56961",
+    "name": "Hyeonsan-myeon",
+    "name_lang": "현산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.39596,126.6169",
+    "name": "Bukpyeong",
+    "name_lang": "북평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.45664,126.68164",
+    "name": "Bugil-myeon",
+    "name_lang": "북일면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.37485,126.67123",
+    "name": "Gunoe-myeon",
+    "name_lang": "군외면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.32564,126.71522",
+    "name": "Wando-eup",
+    "name_lang": "완도읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.494,126.71824",
+    "name": "Sinjeon-myeon",
+    "name_lang": "신전면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.49263,127.32637",
+    "name": "Dohwa-myeon",
+    "name_lang": "도화면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.45182,127.47947",
+    "name": "Bongnae-myeon",
+    "name_lang": "봉래면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.39912,126.80669",
+    "name": "Gogeum-myeon",
+    "name_lang": "고금면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.47072,126.82785",
+    "name": "Maryang",
+    "name_lang": "마량면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.33436,126.84281",
+    "name": "Sinji-myeon",
+    "name_lang": "신지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.48151,126.88025",
+    "name": "Daedeok-eup",
+    "name_lang": "대덕읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.38341,126.90276",
+    "name": "Yaksan-myeon",
+    "name_lang": "약산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.4801,126.94707",
+    "name": "Hoejin-myeon",
+    "name_lang": "회진면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.32112,126.97782",
+    "name": "Saengil-myeon",
+    "name_lang": "생일면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.3317033,127.0585585",
+    "name": "Geumil-eup",
+    "name_lang": "금일읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.43926,127.05414",
+    "name": "Geumdang-myeon",
+    "name_lang": "금당면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.45922,127.15392",
+    "name": "Geumsan",
+    "name_lang": "금산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.15257,126.55162",
+    "name": "Bogil-myeon",
+    "name_lang": "보길면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.2007,126.56208",
+    "name": "Nohwa",
+    "name_lang": "노화읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.16203,126.64095",
+    "name": "Soan-myeon",
+    "name_lang": "소안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.10847,127.30342",
+    "name": "Samsan-myeon",
+    "name_lang": "삼산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.18885,126.86637",
+    "name": "Cheongsan-myeon",
+    "name_lang": "청산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.9635872,126.294365",
+    "name": "Chuja",
+    "name_lang": "추자면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.01536,126.51336",
+    "name": "Eomda",
+    "name_lang": "엄다면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.02194,126.56314",
+    "name": "Hakgyo",
+    "name_lang": "학교면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0089,126.63703",
+    "name": "Dasi",
+    "name_lang": "다시면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.12218,126.60926",
+    "name": "Nasan",
+    "name_lang": "나산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0628,126.6237",
+    "name": "Munpyeong-myeon",
+    "name_lang": "문평면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.17069,126.58255",
+    "name": "Haebo",
+    "name_lang": "해보면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.09617,126.5439",
+    "name": "Daedong",
+    "name_lang": "대동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.21107,126.51253",
+    "name": "Bulgap",
+    "name_lang": "불갑면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.19249,126.62715",
+    "name": "Worya",
+    "name_lang": "월야면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.24867,126.55542",
+    "name": "Myoryang",
+    "name_lang": "묘량면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.22843,126.65011",
+    "name": "Samseo-myeon",
+    "name_lang": "삼서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.08052,126.71743",
+    "name": "Noan",
+    "name_lang": "노안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6863036,127.9100451",
+    "name": "Geochang-eup",
+    "name_lang": "거창읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.456,126.7052",
+    "name": "Incheon",
+    "name_lang": "인천광역시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4289037,126.9881655",
+    "name": "Gwacheon",
+    "name_lang": "과천시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5666791,126.9782914",
+    "name": "Seoul",
+    "name_lang": "서울특별시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3938528,126.9570605",
+    "name": "Anyang",
+    "name_lang": "안양시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5014422,126.7660139",
+    "name": "Bucheon",
+    "name_lang": "부천시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4785475,126.8643937",
+    "name": "Gwangmyeong",
+    "name_lang": "광명시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.3798891,126.8032255",
+    "name": "Siheung",
+    "name_lang": "시흥시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1984435,126.6330572",
+    "name": "Jusan-myeon",
+    "name_lang": "주산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.6370198,128.2647592",
+    "name": "Yokji-myeon",
+    "name_lang": "욕지면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6755383,128.7076865",
+    "name": "Daegwannyeong",
+    "name_lang": "대관령면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8904083,126.6461833",
+    "name": "Dangjin",
+    "name_lang": "당진시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7884282,126.2696329",
+    "name": "Gyodong",
+    "name_lang": "교동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.2837717,128.1350583",
+    "name": "Haean",
+    "name_lang": "해안면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2098661,126.821926",
+    "name": "Namyang",
+    "name_lang": "남양읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.878102,127.1489664",
+    "name": "Jiksan-eup",
+    "name_lang": "직산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9158842,127.1251269",
+    "name": "Seonghwan-eup",
+    "name_lang": "성환읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.907842,127.2231241",
+    "name": "Ipjang-myeon",
+    "name_lang": "입장면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8780677,127.197568",
+    "name": "Seonggeo-eup",
+    "name_lang": "성거읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.9428185,127.2553093",
+    "name": "Seoun",
+    "name_lang": "서운면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0102258,126.9842484",
+    "name": "Oseong",
+    "name_lang": "오성면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1088408,127.0277445",
+    "name": "Seotan",
+    "name_lang": "서탄면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2554048,126.9086701",
+    "name": "Maesong",
+    "name_lang": "매송면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2532931,126.4642048",
+    "name": "Yeongheung",
+    "name_lang": "영흥면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8060453,126.5819468",
+    "name": "Unsan-myeon",
+    "name_lang": "운산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7159517,126.2313762",
+    "name": "Geunheung-myeon",
+    "name_lang": "근흥면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6570591,126.6254451",
+    "name": "Yangchon",
+    "name_lang": "양촌읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0240164,126.6915659",
+    "name": "Janghang-eup",
+    "name_lang": "장항읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7759204,126.4623744",
+    "name": "Songhae",
+    "name_lang": "송해면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.768405,126.4048539",
+    "name": "Hajeom",
+    "name_lang": "하점면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8026812,126.4060337",
+    "name": "Yangsa",
+    "name_lang": "양사면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6531305,126.2238429",
+    "name": "Seodo",
+    "name_lang": "서도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2504608,126.3084438",
+    "name": "Jawol",
+    "name_lang": "자월면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2317714,126.1155044",
+    "name": "Deokjeok",
+    "name_lang": "덕적면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6687698,125.6946955",
+    "name": "Yeonpyeong",
+    "name_lang": "연평면",
+    "alt_name": "Yeongpyong"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8330448,124.7035999",
+    "name": "Daecheong",
+    "name_lang": "대청면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.9486074,124.6798095",
+    "name": "Baengnyeong",
+    "name_lang": "백령면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.6155683,126.7157798",
+    "name": "Gimpo",
+    "name_lang": "김포시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.8637399,126.7819766",
+    "name": "Munsan",
+    "name_lang": "문산읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.2114735,127.2164323",
+    "name": "Cheorwon-eup",
+    "name_lang": "철원읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.2532801,127.4199891",
+    "name": "Gimhwa",
+    "name_lang": "김화읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.3146449,127.3967788",
+    "name": "Geunbuk-myeon",
+    "name_lang": "근북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.2998593,127.5254919",
+    "name": "Geundong-myeon",
+    "name_lang": "근동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0853167,127.6446654",
+    "name": "Hanam",
+    "name_lang": "하남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.1445525,127.7546495",
+    "name": "Hwacheon",
+    "name_lang": "화천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.1722952,127.6217007",
+    "name": "Sangseo",
+    "name_lang": "상서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.0551729,127.7897664",
+    "name": "Gandong",
+    "name_lang": "간동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.2961494,127.848471",
+    "name": "Imnam-myeon",
+    "name_lang": "임남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.2841974,127.6572807",
+    "name": "Wonnam-myeon",
+    "name_lang": "원남면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.3057741,127.7537812",
+    "name": "Wondong-myeon",
+    "name_lang": "원동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.5179878,127.4560689",
+    "name": "Okcheon",
+    "name_lang": "옥천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2811419,127.2257159",
+    "name": "Eomsa-myeon",
+    "name_lang": "엄사면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0121049,127.6692373",
+    "name": "Muju-eup",
+    "name_lang": "무주읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1563227,126.5558596",
+    "name": "Seo",
+    "name_lang": "서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1468286,126.6172752",
+    "name": "Biin-myeon",
+    "name_lang": "비인면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1076414,126.6592277",
+    "name": "Jongcheon-myeon",
+    "name_lang": "종천면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1524152,126.6796737",
+    "name": "Pangyo-myeon",
+    "name_lang": "판교면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1506222,126.7383637",
+    "name": "Munsan-myeon",
+    "name_lang": "문산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0466224,126.7049221",
+    "name": "Maseo-myeon",
+    "name_lang": "마서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8418967,126.426512",
+    "name": "Okdo-myeon",
+    "name_lang": "옥도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.3806372,128.2977486",
+    "name": "Sudong",
+    "name_lang": "수동면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9136963,127.5374815",
+    "name": "Haeryong",
+    "name_lang": "해룡면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.3412759,126.0363954",
+    "name": "Nagwol",
+    "name_lang": "낙월면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1928757,126.7301702",
+    "name": "Oksan-myeon",
+    "name_lang": "옥산면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.7384587,128.6153964",
+    "name": "Nambu-myeon",
+    "name_lang": "남부면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.252845,126.5610278",
+    "name": "Seogwipo",
+    "name_lang": "서귀포시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4913819,130.8985801",
+    "name": "Ulleung-eup",
+    "name_lang": "울릉읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.527399,130.8647248",
+    "name": "Buk",
+    "name_lang": "북면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.4895131,130.8371448",
+    "name": "Seo",
+    "name_lang": "서면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/38.2362249,128.2092027",
+    "name": "Seohwa",
+    "name_lang": "서화면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5391697,129.3119136",
+    "name": "Ulsan",
+    "name_lang": "울산광역시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9355,128.0825",
+    "name": "Samcheonpo",
+    "name_lang": "삼천포"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.7598955,126.7801502",
+    "name": "Paju",
+    "name_lang": "파주시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.1637943,128.9857176",
+    "name": "Taebaek",
+    "name_lang": "태백시"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6064846,126.253046",
+    "name": "Wido-myeon",
+    "name_lang": "위도면"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7264518,126.7322134",
+    "name": "Buan-eup",
+    "name_lang": "부안읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0777327,126.6897534",
+    "name": "Seocheon-eup",
+    "name_lang": "서천읍"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5606486,127.4335332",
+    "name": "Nami-myeon",
+    "name_lang": "남이면"
+  }
+]

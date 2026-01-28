@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Learn Bengali</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+
+<body>
+    <main class="container">
+        <h1>Learn Bengali</h1>
+
+        <div class="options">
+            <label for="langSelect">Language:</label>
+            <select id="langSelect" name="langSelect">
+                <option value="ru">Cyrillic</option>
+                <option value="el">Greek</option>
+                <option value="bn">Bengali</option>
+                <option value="hi">Devanagari</option>
+                <option value="ta">Tamil</option>
+                <option value="te">Telugu</option>
+                <option value="kn">Kannada</option>
+                <option value="ml">Malayalam</option>
+                <option value="gu">Gujarati</option>
+                <option value="pa">Punjabi</option>
+                <option value="or">Odia</option>
+                <option value="si">Sinhala</option>
+                <option value="th">Thai</option>
+                <option value="km">Khmer</option>
+                <option value="lo">Lao</option>
+                <option value="ko">Korean</option>
+                <option value="ja">Japanese</option>
+                <option value="zh">Chinese</option>
+            </select>
+        </div>
+
+        <section class="card" id="card">
+            <div class="prompt" id="prompt">Loading…</div>
+            <div class="controls">
+                <input id="answer" placeholder="Translation" autocomplete="off" />
+                <div class="buttons">
+                    <button id="reveal">Reveal</button>
+                    <button id="next">Next</button>
+                </div>
+            </div>
+            <div id="result" class="result"></div>
+        </section>
+
+        <footer id="stats" class="foot">
+            Loading stats...
+        </footer>
+    </main>
+
+    <script>
+        const select = document.getElementById('langSelect');
+        const stored = localStorage.getItem('lang') || '';
+        select.value = stored || 'bn';
+
+        let lang = select.value;
+
+        const langName = select.options[select.selectedIndex]?.text;
+        document.title = `Learn ${langName}`;
+        document.querySelector('h1').textContent = `Learn ${langName}`;
+
+        select.addEventListener('change', () => {
+            localStorage.setItem('lang', select.value);
+            location.reload();
+        });
+
+
+        let current = null;
+
+        async function loadNext() {
+            document.getElementById('result').textContent = '';
+            document.getElementById('answer').value = '';
+            const res = await fetch(`/api/random?lang=${lang}`);
+            current = await res.json();
+            if (!current || !current.name_lang) {
+                document.getElementById('prompt').textContent = 'No more items to learn!';
+                document.getElementById('answer').disabled = true;
+                document.getElementById('reveal').disabled = true;
+                return;
+            }
+            document.getElementById('prompt').textContent = current.name_lang;
+            document.getElementById('result').className = 'result';
+            document.getElementById('answer').disabled = false;
+            document.getElementById('reveal').disabled = false;
+            document.getElementById('answer').focus();
+
+            // Update stats
+            const statsRes = await fetch('/api/stats?lang=' + lang);
+            const stats = await statsRes.json();
+            document.getElementById('stats').textContent = `Translated correctly: ${stats.done} / ${stats.total} (${((stats.done / stats.total) * 100).toFixed(2)}%)`;
+        }
+
+        function normalize(s) {
+            return (s || '').toLowerCase().replace(/[\u200E\u200F\u202A-\u202E]/g, '').replace(/[^\w\s]/g, '').trim();
+        }
+
+        function checkAnswer() {
+            const given = normalize(document.getElementById('answer').value);
+            const expected = normalize(current.name || '');
+            const alt_expected = normalize(current.alt_name || '');
+            const out = document.getElementById('result');
+            document.getElementById('answer').disabled = true;
+            document.getElementById('reveal').disabled = true;
+
+            if (!given) {
+                reveal();
+                return;
+            }
+            if (given === expected || given === alt_expected) {
+                out.innerHTML = `Answer: <a href="${current.link}" target="_blank">${current.name + (current.alt_name ? ` (${current.alt_name})` : '')}</a> (Correct!)`;
+                out.className = 'result good';
+                markDone()
+            } else {
+                out.className = 'result bad';
+                out.innerHTML += `Answer is: <a href="${current.link}" target="_blank">${current.name + (current.alt_name ? ` (${current.alt_name})` : '')}</a> <button id="close">Close enough</button>`;
+                document.getElementById('close').addEventListener('click', closeEnough);
+            }
+        }
+
+        function reveal() {
+            const out = document.getElementById('result');
+            out.innerHTML = `Answer: <a href="${current.link}" target="_blank">${current.name + (current.alt_name ? ` (${current.alt_name})` : '')}</a>`;
+            out.className = 'result info';
+        }
+
+        function closeEnough() {
+            const out = document.getElementById('result');
+            out.innerHTML = `Answer: <a href="${current.link}" target="_blank">${current.name + (current.alt_name ? ` (${current.alt_name})` : '')}</a> (Close enough)`;
+            out.className = 'result warn';
+            markDone()
+        }
+
+        function markDone() {
+            fetch(`/api/done?lang=${lang}`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ name: current.name })
+            }).then(response => {
+                if (!response.ok) {
+                    console.error('Failed to mark as done');
+                }
+            }).catch(error => {
+                console.error('Error marking as done:', error);
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('reveal').addEventListener('click', checkAnswer);
+            document.getElementById('next').addEventListener('click', loadNext);
+            document.getElementById('answer').addEventListener('keydown', (e) => { if (e.key === 'Enter') checkAnswer(); });
+            loadNext();
+        });
+    </script>
+</body>
+
+</html>

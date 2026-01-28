@@ -1,0 +1,3841 @@
+[
+  {
+    "link": "https://www.google.com/maps/place/23.8477,90.2587",
+    "name": "Savar",
+    "name_lang": "সাভার",
+    "alt_name": "Shabhar"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.6224576,87.5069427",
+    "name": "Digha",
+    "name_lang": "দীঘা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.7805923,87.7448286",
+    "name": "Contai",
+    "name_lang": "কাঁথি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.1926886,88.1894879",
+    "name": "Diamond Harbour",
+    "name_lang": "ডায়মন্ড হারবার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.34309,87.3012875",
+    "name": "Kharagpur",
+    "name_lang": "খড়গপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.3607154,88.4325575",
+    "name": "Baruipur",
+    "name_lang": "বারুইপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4207025,87.3269963",
+    "name": "Medinipur",
+    "name_lang": "মেদিনীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5726459,88.3638953",
+    "name": "Kolkata",
+    "name_lang": "কলকাতা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6611962,88.8660215",
+    "name": "Basirhat",
+    "name_lang": "বসিরহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7366796,88.7873803",
+    "name": "Baduria",
+    "name_lang": "বাদুড়িয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8765856,87.7908631",
+    "name": "Arambagh",
+    "name_lang": "আরামবাগ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0024859,91.7306775",
+    "name": "Sabroom",
+    "name_lang": "সাব্রুম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0751399,88.2828926",
+    "name": "Pandua",
+    "name_lang": "পাণ্ডুয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1568159,86.9227264",
+    "name": "Indpur",
+    "name_lang": "ইন্দপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2367126,88.5552105",
+    "name": "Birnagar",
+    "name_lang": "বীরনগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2464,88.4437",
+    "name": "Shantipur",
+    "name_lang": "শান্তিপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3115,86.9669",
+    "name": "Chhatna",
+    "name_lang": "ছাতনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4086684,88.3657991",
+    "name": "Nabadwip",
+    "name_lang": "নবদ্বীপ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4058481,88.4958935",
+    "name": "Krishnanagar",
+    "name_lang": "কৃষ্ণনগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5203126,88.5498071",
+    "name": "Chapra",
+    "name_lang": "ছাপরা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4947164,91.3300645",
+    "name": "Melaghar",
+    "name_lang": "মেলাঘর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4970875,86.6750811",
+    "name": "Adra",
+    "name_lang": "আদ্রা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5416162,91.4917593",
+    "name": "Udaipur",
+    "name_lang": "উদয়পুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.644278,88.1287333",
+    "name": "Katwa",
+    "name_lang": "কাটোয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7339059,88.5333576",
+    "name": "Tehatta",
+    "name_lang": "তেহট্ট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8312377,91.2823821",
+    "name": "Agartala",
+    "name_lang": "আগরতলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9216436,91.8511393",
+    "name": "Ambassa",
+    "name_lang": "আমবাসা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9396239,88.2495778",
+    "name": "Beldanga",
+    "name_lang": "বেলডাঙ্গা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9496876,87.6829354",
+    "name": "Sainthia",
+    "name_lang": "সাঁইথিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9816034,88.6296098",
+    "name": "Karimpur",
+    "name_lang": "করিমপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.0436901,88.4230988",
+    "name": "Hariharpara",
+    "name_lang": "হরিহরপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1044927,88.2510635",
+    "name": "Berhampore",
+    "name_lang": "বহরমপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1737224,91.8171322",
+    "name": "Kamalpur",
+    "name_lang": "কমলপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1209008,88.5499213",
+    "name": "Domkal",
+    "name_lang": "ডোমকল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1745993,88.2721335",
+    "name": "Murshidabad",
+    "name_lang": "মুর্শিদাবাদ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3194297,91.9984289",
+    "name": "Kailashahar",
+    "name_lang": "কৈলাশহর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2899135,88.0922003",
+    "name": "Sagardighi",
+    "name_lang": "সাগরদিঘী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3334648,88.3070509",
+    "name": "Bhagwangola",
+    "name_lang": "ভগবানগোলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.469067,92.5581981",
+    "name": "Katlicherra",
+    "name_lang": "কাতলিছড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4615088,88.0665362",
+    "name": "Raghunathganj",
+    "name_lang": "রঘুনাথগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4393904,87.86126",
+    "name": "Murarai",
+    "name_lang": "মুরারই"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6846916,92.5645836",
+    "name": "Hailakandi",
+    "name_lang": "হাইলাকান্দি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7868983,87.9099061",
+    "name": "Farakka",
+    "name_lang": "ফারাক্কা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7928227,93.0090947",
+    "name": "Lakhipur",
+    "name_lang": "লক্ষীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8647214,92.3681114",
+    "name": "Karimganj",
+    "name_lang": "করিমগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8626213,88.0186202",
+    "name": "Kaliachak",
+    "name_lang": "কালিয়াচক"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0057449,88.1398483",
+    "name": "Malda",
+    "name_lang": "মালদা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.2044556,87.9285908",
+    "name": "Ratua",
+    "name_lang": "রাতুয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.2234352,88.7780654",
+    "name": "Balurghat",
+    "name_lang": "বালুরঘাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.4251628,88.7317867",
+    "name": "Kumarganj",
+    "name_lang": "কুমারগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.8157405,87.9208421",
+    "name": "Karandighi",
+    "name_lang": "করণদিঘি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.019642,89.991393",
+    "name": "Dhubri",
+    "name_lang": "ধুবড়ী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1279625,89.4631456",
+    "name": "Dinhata",
+    "name_lang": "দিনহাটা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1783623,90.6226683",
+    "name": "Goalpara",
+    "name_lang": "গোয়ালপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2316753,90.2324363",
+    "name": "Bilasipara",
+    "name_lang": "বিলাসীপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3139208,89.6665579",
+    "name": "Tufanganj",
+    "name_lang": "তুফানগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2563651,88.1860517",
+    "name": "Islampur",
+    "name_lang": "ইসলামপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3257824,91.0075712",
+    "name": "Barpeta",
+    "name_lang": "বড়পেটা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3482238,92.6858215",
+    "name": "Nagaon",
+    "name_lang": "নগাঁও"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3413614,89.2150554",
+    "name": "Matabhanga",
+    "name_lang": "মাথাভাঙ্গা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.445568,91.4354335",
+    "name": "Nalbari",
+    "name_lang": "নলবাড়ী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.5108262,93.9743686",
+    "name": "Golaghat",
+    "name_lang": "গোলাঘাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.5652519,88.8221321",
+    "name": "Maynaguri",
+    "name_lang": "ময়নাগুড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.6229928,92.7976082",
+    "name": "Tezpur",
+    "name_lang": "তেজপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.6844571,88.2001439",
+    "name": "Naksalbari",
+    "name_lang": "নকশালবাড়ী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.111925,90.5663034",
+    "name": "Kapashia",
+    "name_lang": "কাপাসিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9084932,90.3980037",
+    "name": "Tongi",
+    "name_lang": "টঙ্গী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.89922,91.8685271",
+    "name": "Sylhet",
+    "name_lang": "সিলেট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4628834,91.1827987",
+    "name": "Cumilla",
+    "name_lang": "কুমিল্লা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.4844597,94.9019447",
+    "name": "Dibrugarh",
+    "name_lang": "ডিব্রুগড়"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1665256,89.2094419",
+    "name": "Jashore",
+    "name_lang": "যশোর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0049937,89.8303176",
+    "name": "Gopalganj",
+    "name_lang": "গোপালগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8171664,89.563759",
+    "name": "Khulna",
+    "name_lang": "খুলনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6236732,90.4988075",
+    "name": "Narayanganj",
+    "name_lang": "নারায়ণগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5736296,88.3251045",
+    "name": "Howrah",
+    "name_lang": "হাওড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.6988847,88.3200303",
+    "name": "Bagdogra",
+    "name_lang": "বাগডোগরা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8500662,89.3728431",
+    "name": "Bogura",
+    "name_lang": "বগুড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3715513,88.5921038",
+    "name": "Rajshahi",
+    "name_lang": "রাজশাহী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4679228,89.6040074",
+    "name": "Mongla",
+    "name_lang": "মোংলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8130387,88.2283646",
+    "name": "Singur",
+    "name_lang": "সিঙ্গুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2491886,91.5265279",
+    "name": "Hajo",
+    "name_lang": "হাজো"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1409355,91.7910265",
+    "name": "Dispur",
+    "name_lang": "দিসপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.0993157,91.8773204",
+    "name": "Jorabat",
+    "name_lang": "জোরাবাত"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1192493,91.9702229",
+    "name": "Sonapur",
+    "name_lang": "সোনাপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1248565,92.2012506",
+    "name": "Nakhola",
+    "name_lang": "নাখোলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1805978,91.753943",
+    "name": "Guwahati",
+    "name_lang": "গুয়াহাটি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2514907,92.3443835",
+    "name": "Marigaon",
+    "name_lang": "মরিগাঁও"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.829588,92.797148",
+    "name": "Silchar",
+    "name_lang": "শিলচর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.865572,88.7455025",
+    "name": "Mal Bazaar",
+    "name_lang": "মাল বাজার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.5179475,89.2012659",
+    "name": "Falakata",
+    "name_lang": "ফালাকাটা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.4851573,89.5246926",
+    "name": "Alipurduar",
+    "name_lang": "আলিপুরদুয়ার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.4800126,90.5580387",
+    "name": "Bongaigaon",
+    "name_lang": "বঙাইগাঁও"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3223696,89.4592445",
+    "name": "Cooch Behar",
+    "name_lang": "কোচবিহার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.0865358,89.964662",
+    "name": "Gauripur",
+    "name_lang": "গৌরীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3309065,90.1078152",
+    "name": "Sapatgram",
+    "name_lang": "সপ্তগ্রাম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.4003745,90.2710412",
+    "name": "Kokrajhar",
+    "name_lang": "কোকড়াঝাড়"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.2158916,88.1933032",
+    "name": "Gazole",
+    "name_lang": "গজল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.6271966,88.1317967",
+    "name": "Raiganj",
+    "name_lang": "রায়গঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4494238,87.4558412",
+    "name": "Kanksa",
+    "name_lang": "কাঁকসা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7911288,87.3780882",
+    "name": "Dubrajpur",
+    "name_lang": "দুবরাজপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9080538,87.5277255",
+    "name": "Siuri",
+    "name_lang": "সিউড়ি",
+    "alt_name": "Suri"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.0715466,87.3407451",
+    "name": "Belda",
+    "name_lang": "বেলদা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4700318,88.1011108",
+    "name": "Uluberia",
+    "name_lang": "উলুবেড়িয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.1888242,87.9833125",
+    "name": "Mahishadal",
+    "name_lang": "মহিষাদল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.3994709,87.7175073",
+    "name": "Panskura",
+    "name_lang": "পাঁশকুড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1738124,88.563677",
+    "name": "Ranaghat",
+    "name_lang": "রানাঘাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0774983,88.5320399",
+    "name": "Chakdaha",
+    "name_lang": "চাকদহ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7191072,88.4826229",
+    "name": "Barasat",
+    "name_lang": "বারাসত"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8866078,88.424196",
+    "name": "Naihati",
+    "name_lang": "নৈহাটী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.7164127,88.4309916",
+    "name": "Siliguri",
+    "name_lang": "শিলিগুড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.7569808,89.241459",
+    "name": "Rangpur",
+    "name_lang": "রংপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9183476,90.2142069",
+    "name": "Dhamrai",
+    "name_lang": "ধামরাই"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0962135,86.2200923",
+    "name": "Balarampur",
+    "name_lang": "বলরামপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3291882,86.3672378",
+    "name": "Purulia",
+    "name_lang": "পুরুলিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1777293,88.0966249",
+    "name": "Memari",
+    "name_lang": "মেমারী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2495714,87.8681751",
+    "name": "Bardhaman",
+    "name_lang": "বর্ধমান"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9534273,88.7743721",
+    "name": "Gaighata",
+    "name_lang": "গাইঘাটা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.6941144,89.2786204",
+    "name": "Madarihat",
+    "name_lang": "মাদারিহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.6910619,89.4474765",
+    "name": "Kalchini",
+    "name_lang": "কালচিনি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.9387519,88.8059986",
+    "name": "Mateli",
+    "name_lang": "মাতেলি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.854859,89.3767318",
+    "name": "Jaigaon",
+    "name_lang": "জয়গাঁও"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.028124,88.0632655",
+    "name": "Haldia",
+    "name_lang": "হলদিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.2896984,87.9255933",
+    "name": "Tamluk",
+    "name_lang": "তমলুক"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8491569,86.901887",
+    "name": "Chittaranjan",
+    "name_lang": "চিত্তরঞ্জন"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5350475,87.3380425",
+    "name": "Durgapur",
+    "name_lang": "দুর্গাপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.711324,89.1390175",
+    "name": "Birpara",
+    "name_lang": "বীরপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.334307,90.6669044",
+    "name": "Abhayapuri",
+    "name_lang": "অভয়পুরী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.48627,92.4355853",
+    "name": "Dullabhcherra",
+    "name_lang": "দুল্লভছড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1610217,92.0383879",
+    "name": "Kumarghat",
+    "name_lang": "কুমারঘাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3734077,92.1655262",
+    "name": "Dharmanagar",
+    "name_lang": "ধর্মনগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9970074,91.9967767",
+    "name": "Manu",
+    "name_lang": "মানু"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4561534,88.1073968",
+    "name": "Jangipur",
+    "name_lang": "জঙ্গিপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1763069,87.7859569",
+    "name": "Rampurhat",
+    "name_lang": "রামপুরহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6786543,87.954654",
+    "name": "Dhulian",
+    "name_lang": "ধুলিয়ান"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8568815,92.0130004",
+    "name": "Golapganj",
+    "name_lang": "গোলাপগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.0712614,88.1376225",
+    "name": "Durgachak",
+    "name_lang": "দুর্গাচক্"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4430461,87.8737389",
+    "name": "Kolaghat",
+    "name_lang": "কোলাঘাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.4969244,90.7014587",
+    "name": "Bijni",
+    "name_lang": "বিজনী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.8881872,88.1888396",
+    "name": "Mirik",
+    "name_lang": "মিরিক"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4572235,89.7057047",
+    "name": "Sirajganj",
+    "name_lang": "সিরাজগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1151986,87.7968683",
+    "name": "Tarapith",
+    "name_lang": "তারাপীঠ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.877093,87.8414703",
+    "name": "Dalkola",
+    "name_lang": "ডালখোলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.235601,87.0660229",
+    "name": "Bankura",
+    "name_lang": "বাঁকুড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0757335,87.3146343",
+    "name": "Bishnupur",
+    "name_lang": "বিষ্ণুপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.9827514,90.7824497",
+    "name": "Dudhnai",
+    "name_lang": "দুধনাই"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4339229,86.6668896",
+    "name": "Kashipur",
+    "name_lang": "কাশীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5381361,86.6739117",
+    "name": "Raghunathpur",
+    "name_lang": "রঘুনাথপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5217886,86.935786",
+    "name": "Saltora",
+    "name_lang": "শালতোড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.4249628,90.9712027",
+    "name": "Howly",
+    "name_lang": "হাউলী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1699129,91.5708517",
+    "name": "Sualkuchi",
+    "name_lang": "শুয়ালকুছি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.5051095,91.1778073",
+    "name": "Pathsala",
+    "name_lang": "পাঠশালা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.4420039,91.9812464",
+    "name": "Cox's Bazar",
+    "name_lang": "কক্সবাজার",
+    "alt_name": "Coxbazar"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3318585,88.555945",
+    "name": "Panchagarh",
+    "name_lang": "পঞ্চগড়"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.6575053,88.9163662",
+    "name": "Parbatipur",
+    "name_lang": "পার্বতীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.852289,88.3617524",
+    "name": "Pirganj",
+    "name_lang": "পীরগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.0326262,88.4628339",
+    "name": "Thakurgaon",
+    "name_lang": "ঠাকুরগাঁও"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6554781,89.7941813",
+    "name": "Bagerhat",
+    "name_lang": "বাগেরহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5954428,88.2707613",
+    "name": "Chapainawabganj",
+    "name_lang": "চাঁপাইনবাবগঞ্জ",
+    "alt_name": "Chapai"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.7717223,89.423364",
+    "name": "Balapara",
+    "name_lang": "বালাপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8681221,91.2088835",
+    "name": "Akhaura",
+    "name_lang": "আখাউড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3368378,88.7833976",
+    "name": "Haldibari",
+    "name_lang": "হলদিবাড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1710392,89.1900739",
+    "name": "Sitalkuchi",
+    "name_lang": "সীতলকুচি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3457861,89.0208507",
+    "name": "Patgram",
+    "name_lang": "পাটগ্রাম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1037974,89.0229113",
+    "name": "Joypurhat",
+    "name_lang": "জয়পুরহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1287022,89.0671024",
+    "name": "Ishwardi",
+    "name_lang": "ঈশ্বরদী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6040182,89.8415542",
+    "name": "Faridpur",
+    "name_lang": "ফরিদপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8987955,89.1295536",
+    "name": "Kushtia",
+    "name_lang": "কুষ্টিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5310689,88.8002262",
+    "name": "Darsana",
+    "name_lang": "দর্শনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4118585,89.0114841",
+    "name": "Kotchadpur",
+    "name_lang": "কোটচাঁদপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6942465,91.9392229",
+    "name": "Fenchuganj",
+    "name_lang": "ফেঞ্চুগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9255866,89.9436684",
+    "name": "Jamalpur",
+    "name_lang": "জামালপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8755919,90.9771054",
+    "name": "Mohanganj",
+    "name_lang": "মোহনগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0228367,90.0149736",
+    "name": "Sherpur",
+    "name_lang": "শেরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.033745,91.6618288",
+    "name": "Chhatak",
+    "name_lang": "ছাতক"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4550778,90.5498526",
+    "name": "Gafargaon",
+    "name_lang": "গফরগাঁও"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.5829574,89.6598832",
+    "name": "Chilmari",
+    "name_lang": "চিলমারী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.9339275,88.8534588",
+    "name": "Nilphamari",
+    "name_lang": "নীলফামারী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3632189,90.1802714",
+    "name": "Fakiragram",
+    "name_lang": "ফকিরাগ্রাম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.081208,91.5989065",
+    "name": "Khowai",
+    "name_lang": "খোয়াই"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2241763,90.6531005",
+    "name": "Chandpur",
+    "name_lang": "চাঁদপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0068161,91.3965276",
+    "name": "Feni",
+    "name_lang": "ফেনী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9749723,88.4345915",
+    "name": "Kalyani",
+    "name_lang": "কল্যাণী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5373475,90.7152458",
+    "name": "Daudkandi",
+    "name_lang": "দাউদকান্দি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.1972889,92.2217498",
+    "name": "Bandarban",
+    "name_lang": "বান্দরবান"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.1590839,90.117813",
+    "name": "Barguna",
+    "name_lang": "বরগুনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.689095,90.6405813",
+    "name": "Bhola",
+    "name_lang": "ভোলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6426168,90.1990344",
+    "name": "Jhalokathi",
+    "name_lang": "ঝালকাঠী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1077999,91.9889955",
+    "name": "Khagrachhari",
+    "name_lang": "খাগড়াছড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9445365,90.8276345",
+    "name": "Lakshmipur",
+    "name_lang": "লক্ষ্মীপুর",
+    "alt_name": "Laxmipur"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1675177,90.2047265",
+    "name": "Madaripur",
+    "name_lang": "মাদারীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8695971,89.9995086",
+    "name": "Manikganj",
+    "name_lang": "মানিকগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5785847,89.9692183",
+    "name": "Pirojpur",
+    "name_lang": "পিরোজপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7539002,89.6478006",
+    "name": "Rajbari",
+    "name_lang": "রাজবাড়ী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6509208,92.1814332",
+    "name": "Rangamati",
+    "name_lang": "রাঙ্গামাটি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2132841,90.3481247",
+    "name": "Shariatpur",
+    "name_lang": "শরিয়তপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.584338,88.7065645",
+    "name": "Karpasdanga",
+    "name_lang": "কার্পাশডাঙ্গা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5446964,89.1731943",
+    "name": "Jhenaidah",
+    "name_lang": "ঝিনাইদহ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4880772,89.4201824",
+    "name": "Magura",
+    "name_lang": "মাগুরা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7817845,88.6369373",
+    "name": "Meherpur",
+    "name_lang": "মেহেরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.175,89.505",
+    "name": "Narail",
+    "name_lang": "নড়াইল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4131849,88.9866684",
+    "name": "Natore",
+    "name_lang": "নাটোর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.0068082,89.2448341",
+    "name": "Pabna",
+    "name_lang": "পাবনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7166509,89.0749857",
+    "name": "Satkhira",
+    "name_lang": "সাতক্ষীরা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8639237,88.3703496",
+    "name": "Chandannagar",
+    "name_lang": "চন্দননগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6820899,88.2907444",
+    "name": "Dankuni",
+    "name_lang": "ডানকুনি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0434655,88.8317765",
+    "name": "Bangaon",
+    "name_lang": "বনগাঁ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.0492699,92.4092482",
+    "name": "Ruma",
+    "name_lang": "রুমা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5483797,90.5349722",
+    "name": "Munshiganj",
+    "name_lang": "মুন্সিগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.7798456,88.8952379",
+    "name": "Saidpur",
+    "name_lang": "সৈয়দপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9963081,91.7376614",
+    "name": "Ramgarh",
+    "name_lang": "রামগড়"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2570007,91.137184",
+    "name": "Bohori",
+    "name_lang": "বহরী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9372022,91.3026932",
+    "name": "Daganbhuiyan",
+    "name_lang": "দাগনভূঁইয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4204752,88.255121",
+    "name": "Lalgola",
+    "name_lang": "লালগোলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6474107,87.2446639",
+    "name": "Ukhra",
+    "name_lang": "উখড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.7577925,94.2079645",
+    "name": "Jorhat",
+    "name_lang": "যোরহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.770408,88.101467",
+    "name": "Salar",
+    "name_lang": "সালার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7419198,88.379201",
+    "name": "Titagarh",
+    "name_lang": "টিটাগড়"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7499467,89.8331666",
+    "name": "Sarishabari",
+    "name_lang": "সরিষাবাড়ী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4612546,89.872814",
+    "name": "Bhuapur",
+    "name_lang": "ভুয়াপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.4622386,91.0654076",
+    "name": "Bhawanipur",
+    "name_lang": "ভবানীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.4985058,91.0776156",
+    "name": "Sarupeta",
+    "name_lang": "সরুপেটা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.404455,90.3863536",
+    "name": "Bhaluka",
+    "name_lang": "ভালুকা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.225405,89.7573647",
+    "name": "Bahadurabad",
+    "name_lang": "বাহাদুরাবাদ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1830863,89.8700979",
+    "name": "Bakshiganj",
+    "name_lang": "বকশীগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1648405,89.7627865",
+    "name": "Dewanganj",
+    "name_lang": "দেওয়ানগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0799567,89.791787",
+    "name": "Islampur",
+    "name_lang": "ইসলামপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8938537,88.8045702",
+    "name": "Bamundi",
+    "name_lang": "বামুন্দী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5638001,89.9282608",
+    "name": "Gopalpur",
+    "name_lang": "গোপালপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.661154,87.6962424",
+    "name": "Bolpur",
+    "name_lang": "বোলপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7651553,90.2583669",
+    "name": "Muktagacha",
+    "name_lang": "মুক্তাগাছা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6360859,90.2717786",
+    "name": "Phulbaria",
+    "name_lang": "ফুলবাড়ীয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4926217,87.7371023",
+    "name": "Guskara",
+    "name_lang": "গুসকরা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8152993,87.8000825",
+    "name": "Labhpur",
+    "name_lang": "লাভপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.9753282,91.2276033",
+    "name": "Boko",
+    "name_lang": "বোকো"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6774082,89.951882",
+    "name": "Dhanbari",
+    "name_lang": "ধনবাড়ী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6045999,88.7748121",
+    "name": "Damurhuda",
+    "name_lang": "দামুড়হুদা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3287538,90.6805614",
+    "name": "Pakundia",
+    "name_lang": "পাকুন্দিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4168657,90.6553734",
+    "name": "Hossainpur",
+    "name_lang": "হোসেনপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6888987,90.5965483",
+    "name": "Ishwarganj",
+    "name_lang": "ঈশ্বরগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8628841,90.4263942",
+    "name": "Tarakanda",
+    "name_lang": "তারাকান্দা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9524549,90.3588311",
+    "name": "Phulpur",
+    "name_lang": "ফুলপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8430221,90.5809705",
+    "name": "Shamganj",
+    "name_lang": "শ্যামগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8855734,90.7332362",
+    "name": "Netrokona",
+    "name_lang": "নেত্রকোনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.0442598,92.1079198",
+    "name": "Lohagara",
+    "name_lang": "লোহাগাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.7662726,92.076021",
+    "name": "Chakaria",
+    "name_lang": "চকরিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0896639,90.194301",
+    "name": "Nalitabari",
+    "name_lang": "নালিতাবাড়ী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1222567,90.3395618",
+    "name": "Haluaghat",
+    "name_lang": "হালুয়াঘাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.9163507,89.4461394",
+    "name": "Lalmonirhat",
+    "name_lang": "লালমনিরহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8465604,89.8208539",
+    "name": "Shibalaya",
+    "name_lang": "শিবালয়"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7874278,89.4166377",
+    "name": "Pangsha",
+    "name_lang": "পাংশা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8615887,89.2413168",
+    "name": "Kumarkhali",
+    "name_lang": "কুমারখালী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8063883,89.2835547",
+    "name": "Khoksha",
+    "name_lang": "খোকসা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1881892,89.6499065",
+    "name": "Lohagora",
+    "name_lang": "লোহাগড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7289037,88.4235211",
+    "name": "Nachol",
+    "name_lang": "নাচোল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0426675,88.7596418",
+    "name": "Patnitola",
+    "name_lang": "পত্নীতলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0099163,88.6618653",
+    "name": "Shibpur",
+    "name_lang": "শিবপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0167258,88.5283361",
+    "name": "Saraigachi",
+    "name_lang": "সরাইগাছি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5474589,88.6475568",
+    "name": "Mohanpur",
+    "name_lang": "মোহনপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5891475,88.576128",
+    "name": "Tanore",
+    "name_lang": "তানোর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9636018,88.9041761",
+    "name": "Badalgachhi",
+    "name_lang": "বদলগাছী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1928465,91.1946433",
+    "name": "Nasirnagar",
+    "name_lang": "নাসিরনগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2847975,91.2506877",
+    "name": "Lakhai",
+    "name_lang": "লাখাই"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2772054,91.4502619",
+    "name": "Shaistaganj",
+    "name_lang": "শায়েস্তাগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5226336,92.0340732",
+    "name": "Kulaura",
+    "name_lang": "কুলাউড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.3905537,88.991278",
+    "name": "Birampur",
+    "name_lang": "বিরামপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.6260712,88.6346228",
+    "name": "Dinajpur",
+    "name_lang": "দিনাজপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8995885,89.8719708",
+    "name": "Ghior",
+    "name_lang": "ঘিওর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.0532552,89.8739848",
+    "name": "Nagarpur",
+    "name_lang": "নাগরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6351881,89.5484979",
+    "name": "Baliakandi",
+    "name_lang": "বালিয়াকান্দি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5434411,89.6255061",
+    "name": "Madhukhali",
+    "name_lang": "মধুখালী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9422194,89.4071557",
+    "name": "Sujanagar",
+    "name_lang": "সুজানগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1282942,90.7547958",
+    "name": "Faridganj",
+    "name_lang": "ফরিদগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6617233,90.8454168",
+    "name": "Kendua",
+    "name_lang": "কেন্দুয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7158634,90.9474829",
+    "name": "Madan",
+    "name_lang": "মদন"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5703293,90.6866685",
+    "name": "Nandail",
+    "name_lang": "নান্দাইল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1767852,89.5929958",
+    "name": "Shahajadpur",
+    "name_lang": "শাহজাদপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.0779947,89.6103537",
+    "name": "Bera",
+    "name_lang": "বেড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.055111,89.5498779",
+    "name": "Sathiya",
+    "name_lang": "সাঁথিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7656496,88.9447428",
+    "name": "Alamdanga",
+    "name_lang": "আলমডাঙ্গা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7731707,89.0613652",
+    "name": "Jhaudia",
+    "name_lang": "ঝাউদিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5598424,91.1259324",
+    "name": "Burichang",
+    "name_lang": "বুড়িচং"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6148455,91.1071379",
+    "name": "Brahmanpara",
+    "name_lang": "ব্রাহ্মণপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3765319,91.2407604",
+    "name": "Suaganj",
+    "name_lang": "সুয়াগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8398163,91.6264584",
+    "name": "Teliamura",
+    "name_lang": "তেলিয়ামুড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6738397,91.2829685",
+    "name": "Bishalgarh",
+    "name_lang": "বিশালগড়"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.607676,91.3479074",
+    "name": "Bishramganj",
+    "name_lang": "বিশ্রামগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3313942,90.9339373",
+    "name": "Nikli",
+    "name_lang": "নিকলী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5669527,91.5160398",
+    "name": "Nabiganj",
+    "name_lang": "নবীগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9714343,90.0371913",
+    "name": "Saturia",
+    "name_lang": "সাটুরিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.9860055,90.2232185",
+    "name": "Kalapara",
+    "name_lang": "কলাপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.8760278,88.1852758",
+    "name": "Kakdwip",
+    "name_lang": "কাকদ্বীপ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0781315,90.2217374",
+    "name": "Kalkini",
+    "name_lang": "কালকিনি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9718503,90.1587931",
+    "name": "Agailjhara",
+    "name_lang": "আগৈলঝাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9920084,90.000354",
+    "name": "Kotalipara",
+    "name_lang": "কোটালিপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2095025,90.047407",
+    "name": "Rajoir",
+    "name_lang": "রাজৈর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.028794,89.396828",
+    "name": "Noapara",
+    "name_lang": "নওয়াপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2205289,89.3465026",
+    "name": "Bagharpara",
+    "name_lang": "বাঘারপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7403468,89.5180285",
+    "name": "Batiaghata",
+    "name_lang": "বটিয়াঘাটা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.788227,89.8785812",
+    "name": "Chitalmari",
+    "name_lang": "চিতলমারী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8063328,89.417734",
+    "name": "Dumuria",
+    "name_lang": "ডুমুরিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7753498,89.7123646",
+    "name": "Fakirhat",
+    "name_lang": "ফকিরহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.044864,89.6305234",
+    "name": "Kalia",
+    "name_lang": "কালিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.23649,89.7204523",
+    "name": "Kashiani",
+    "name_lang": "কাশিয়ানী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9274918,89.8022802",
+    "name": "Mollahat",
+    "name_lang": "মোল্লাহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3146905,89.8696769",
+    "name": "Muksudpur",
+    "name_lang": "মুকসুদপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.34728,90.1697226",
+    "name": "Shibchar",
+    "name_lang": "শিবচর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7520824,89.256944",
+    "name": "Tala",
+    "name_lang": "তালা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9402163,89.6683048",
+    "name": "Terokhada",
+    "name_lang": "তেরখাদা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9053736,89.8990776",
+    "name": "Tungipara",
+    "name_lang": "টুঙ্গিপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3854562,89.681615",
+    "name": "Boalmari",
+    "name_lang": "বোয়ালমারী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.270159,89.0219012",
+    "name": "Chaugacha",
+    "name_lang": "চৌগাছা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6174015,90.1208791",
+    "name": "Dohar",
+    "name_lang": "দোহার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5576927,90.6523837",
+    "name": "Gazaria",
+    "name_lang": "গজারিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6605166,90.1604757",
+    "name": "Nawabganj",
+    "name_lang": "নবাবগঞ্জ",
+    "alt_name": "Nobabgonj"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8152051,90.1384254",
+    "name": "Singair",
+    "name_lang": "সিংগাইর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5436923,90.2920935",
+    "name": "Sreenagar",
+    "name_lang": "শ্রীনগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7926714,90.6531527",
+    "name": "Araihazar",
+    "name_lang": "আড়াইহাজার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7782766,90.8058623",
+    "name": "Bancharampur",
+    "name_lang": "বাঞ্ছারামপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9997558,90.4173629",
+    "name": "Gazipur",
+    "name_lang": "গাজীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6824661,90.7801036",
+    "name": "Homna",
+    "name_lang": "হোমনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9197152,90.7152981",
+    "name": "Narsingdi",
+    "name_lang": "নরসিংদী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9785726,90.6506885",
+    "name": "Palash",
+    "name_lang": "পলাশ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7945817,90.5223941",
+    "name": "Rupganj",
+    "name_lang": "রূপগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6421599,90.6023361",
+    "name": "Sonargaon",
+    "name_lang": "সোনারগাঁও"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2743376,91.104981",
+    "name": "Austagram",
+    "name_lang": "অষ্টগ্রাম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.056768,90.9800203",
+    "name": "Bhairab",
+    "name_lang": "ভৈরব"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2502962,90.7962218",
+    "name": "Katiadi",
+    "name_lang": "কটিয়াদী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.0957339,91.288801",
+    "name": "Madhabpur",
+    "name_lang": "মাধবপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9864194,90.8761219",
+    "name": "Raipura",
+    "name_lang": "রায়পুরা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2297459,90.0517494",
+    "name": "Basail",
+    "name_lang": "বাসাইল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2818993,88.7506473",
+    "name": "Charghat",
+    "name_lang": "চারঘাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2313834,89.290206",
+    "name": "Chatmohar",
+    "name_lang": "চাটমোহর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9686822,89.833754",
+    "name": "Daulatpur",
+    "name_lang": "দৌলতপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.169158,89.9683401",
+    "name": "Delduar",
+    "name_lang": "দেলদুয়ার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1824622,88.9565006",
+    "name": "Lalpur",
+    "name_lang": "লালপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6573747,89.2708646",
+    "name": "Nandigram",
+    "name_lang": "নন্দীগ্রাম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5046953,89.1452444",
+    "name": "Singra",
+    "name_lang": "সিংড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8191808,89.0440428",
+    "name": "Adamdighi",
+    "name_lang": "আদমদিঘী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9667025,89.0169358",
+    "name": "Akkelpur",
+    "name_lang": "আক্কেলপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9434528,88.2185594",
+    "name": "Bholarhat",
+    "name_lang": "ভোলারহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1559873,88.832894",
+    "name": "Dhamoirhat",
+    "name_lang": "ধামইরহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8740248,89.1775863",
+    "name": "Dupchachia",
+    "name_lang": "দুপচাঁচিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4581726,88.3285448",
+    "name": "Godagari",
+    "name_lang": "গোদাগাড়ী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1872769,89.0196664",
+    "name": "Panchbibi",
+    "name_lang": "পাচঁবিবি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7358995,88.9660795",
+    "name": "Raninagar",
+    "name_lang": "রাণীনগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6813931,88.1582985",
+    "name": "Shibganj",
+    "name_lang": "শিবগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.9237767,89.3479508",
+    "name": "Aditmari",
+    "name_lang": "আদিতমারী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.801655,88.4594777",
+    "name": "Setabganj",
+    "name_lang": "সেতাবগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2007188,88.5559104",
+    "name": "Boda",
+    "name_lang": "বোদা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1213586,88.7591369",
+    "name": "Debiganj",
+    "name_lang": "দেবীগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1504889,88.9203155",
+    "name": "Dimla",
+    "name_lang": "ডিমলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.019875,89.0168246",
+    "name": "Jaldhaka",
+    "name_lang": "জলঢাকা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1845031,90.0670898",
+    "name": "Jhenaigati",
+    "name_lang": "ঝিনাইগাতী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.9691696,89.2212718",
+    "name": "Kaliganj",
+    "name_lang": "কালীগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.899303,89.0169223",
+    "name": "Kishoreganj",
+    "name_lang": "কিশোরগঞ্চ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9692199,90.1833248",
+    "name": "Nakla",
+    "name_lang": "নকলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.416289,89.3164095",
+    "name": "Pirganj",
+    "name_lang": "পীরগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.576821,89.8348269",
+    "name": "Roumari",
+    "name_lang": "রৌমারী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.391147,89.4652197",
+    "name": "Sadullapur",
+    "name_lang": "সাদুল্লাপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.5653352,89.5213242",
+    "name": "Sundarganj",
+    "name_lang": "সুন্দরগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5823196,90.3951768",
+    "name": "Trishal",
+    "name_lang": "ত্রিশাল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.6596523,89.6178667",
+    "name": "Ulipur",
+    "name_lang": "উলিপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2512936,90.8526116",
+    "name": "Hajiganj",
+    "name_lang": "হাজীগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2362647,91.1198271",
+    "name": "Laksam",
+    "name_lang": "লাকসাম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3459697,90.7062723",
+    "name": "Matlab",
+    "name_lang": "মতলব"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.038394,90.7680682",
+    "name": "Raypur",
+    "name_lang": "রায়পুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5051095,91.8088601",
+    "name": "Hathazari",
+    "name_lang": "হাটহাজারী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9892913,91.2338846",
+    "name": "Senbagh",
+    "name_lang": "সেনবাগ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.225151,91.9022234",
+    "name": "Anwara",
+    "name_lang": "আনোয়ারা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.0084916,91.9478252",
+    "name": "Banshkhali",
+    "name_lang": "বাঁশখালী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.3717421,91.9095044",
+    "name": "Boalkhali",
+    "name_lang": "বোয়ালখালী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.8141916,91.8555338",
+    "name": "Kutubdia",
+    "name_lang": "কুতুবদিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.2990557,91.9776525",
+    "name": "Patiya",
+    "name_lang": "পটিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.6588358,92.3185873",
+    "name": "Alikadam",
+    "name_lang": "আলীকদম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5006617,92.3363388",
+    "name": "Belaichhari",
+    "name_lang": "বিলাইছড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2426457,92.0667283",
+    "name": "Dighinala",
+    "name_lang": "দিঘীনালা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6739081,92.3811092",
+    "name": "Juraichari",
+    "name_lang": "জুরাছড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.7553161,92.2128559",
+    "name": "Lama",
+    "name_lang": "লামা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9729867,92.1984214",
+    "name": "Langadu",
+    "name_lang": "লংগদু"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9360088,92.0294073",
+    "name": "Mohalchari",
+    "name_lang": "মহালছড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0444506,91.8684916",
+    "name": "Matiranga",
+    "name_lang": "মাটিরাঙ্গা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.4275595,92.1780535",
+    "name": "Naikhongchari",
+    "name_lang": "নাইক্ষ্যংছড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2951052,91.8968907",
+    "name": "Panchari",
+    "name_lang": "পানছড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.215108,91.4437172",
+    "name": "Parshuram",
+    "name_lang": "পরশুরাম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.3601819,92.2520465",
+    "name": "Rajasthali",
+    "name_lang": "রাজস্থলী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.4454899,92.0996282",
+    "name": "Ramu",
+    "name_lang": "রামু"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.1786191,92.3354471",
+    "name": "Rowangchari",
+    "name_lang": "রোয়াংছড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.8226132,92.4309578",
+    "name": "Thanchi",
+    "name_lang": "থানচি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5012535,90.7293339",
+    "name": "Burhanuddin",
+    "name_lang": "বুরহানুদ্দিন"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.1862993,90.7600613",
+    "name": "Charfasson",
+    "name_lang": "চরফ্যাশন"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6014346,90.7460114",
+    "name": "Daulatkhan",
+    "name_lang": "দৌলতখান"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.2909024,91.140497",
+    "name": "Hatiya",
+    "name_lang": "হাতিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.3410585,90.7334333",
+    "name": "Lalmohan",
+    "name_lang": "লালমোহন"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.2306679,90.9718951",
+    "name": "Manpura",
+    "name_lang": "মনপুরা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4107982,90.1598377",
+    "name": "Betagi",
+    "name_lang": "বেতাগী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.2875917,89.9592718",
+    "name": "Mathbaria",
+    "name_lang": "মঠবাড়ীয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.3552874,90.2209532",
+    "name": "Mirzaganj",
+    "name_lang": "মির্জাগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.0372853,89.9687065",
+    "name": "Patharghata",
+    "name_lang": "পাথরঘাটা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4579331,89.0287025",
+    "name": "Kaliganj",
+    "name_lang": "কালীগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.3429907,89.1054511",
+    "name": "Shymnagar",
+    "name_lang": "শ্যামনগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5579044,91.2361655",
+    "name": "Ajmiriganj",
+    "name_lang": "আজমিরীগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.525917,91.3626738",
+    "name": "Baniachong",
+    "name_lang": "বানিয়াচং"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8916724,90.8908672",
+    "name": "Barhatta",
+    "name_lang": "বারহাট্টা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.105493,91.3036504",
+    "name": "Bishwamvarpur",
+    "name_lang": "বিশ্বম্ভরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.811567,91.7534269",
+    "name": "Biswanath",
+    "name_lang": "বিশ্বনাথ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0899734,90.520693",
+    "name": "Dhobaura",
+    "name_lang": "ধোবাউড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0491971,91.5579474",
+    "name": "Dowarabazar",
+    "name_lang": "দোয়ারাবাজার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5269642,91.0970429",
+    "name": "Itna",
+    "name_lang": "ইটনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7819089,91.5570227",
+    "name": "Jagannathpur",
+    "name_lang": "জগন্নাথপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9970512,91.232135",
+    "name": "Jamalganj",
+    "name_lang": "জামালগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0771586,90.8882575",
+    "name": "Kalmakanda",
+    "name_lang": "কলমাকান্দা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9399329,90.602308",
+    "name": "Purbadhala",
+    "name_lang": "পূর্বধলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0671031,91.3985824",
+    "name": "Sunamganj",
+    "name_lang": "সুনামগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0989152,91.1796957",
+    "name": "Tahirpur",
+    "name_lang": "তাহিরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6578683,91.8414179",
+    "name": "Balaganj",
+    "name_lang": "বালাগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5228566,91.8722288",
+    "name": "Rajnagar",
+    "name_lang": "রাজনগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7048967,92.1930505",
+    "name": "Barlekha",
+    "name_lang": "বড়লেখা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3524896,91.8555655",
+    "name": "Komolgonj",
+    "name_lang": "কমলগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4880817,91.7630179",
+    "name": "Moulvibazar",
+    "name_lang": "মৌলভীবাজার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4883756,91.0078123",
+    "name": "Chandina",
+    "name_lang": "চান্দিনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6001573,90.9874387",
+    "name": "Debidwar",
+    "name_lang": "দেবিদ্বার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3098643,91.7308729",
+    "name": "Sreemangal",
+    "name_lang": "শ্রীমঙ্গল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.487683,90.0643776",
+    "name": "Bhandaria",
+    "name_lang": "ভাণ্ডারিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.111949,89.6685273",
+    "name": "Bhurungamari",
+    "name_lang": "ভূরুঙ্গামারী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8770229,89.4512705",
+    "name": "Gabtali",
+    "name_lang": "গাবতলী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.331295,89.5479718",
+    "name": "Gaibandha",
+    "name_lang": "গাইবান্ধা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1350899,89.3877945",
+    "name": "Gobindaganj",
+    "name_lang": "গোবিন্দগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.2810578,89.0101446",
+    "name": "Hakimpur",
+    "name_lang": "হাকিমপুর",
+    "alt_name": "Hili"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6513766,89.0487002",
+    "name": "Harinakundu",
+    "name_lang": "হরিণাকুণ্ডু"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6261283,90.0592775",
+    "name": "Kawkhali",
+    "name_lang": "কাউখালী",
+    "alt_name": "Kaukhali"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.823263,90.5275969",
+    "name": "Mehendiganj",
+    "name_lang": "মেহেন্দীগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8260148,88.5785015",
+    "name": "Niamatpur",
+    "name_lang": "নিয়ামতপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5704296,90.1435559",
+    "name": "Rajapur",
+    "name_lang": "রাজাপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1105993,89.58275",
+    "name": "Saghata",
+    "name_lang": "সাঘাটা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8875099,89.5689137",
+    "name": "Sariakandi",
+    "name_lang": "সারিয়াকান্দি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6883293,89.2540681",
+    "name": "Shailkupa",
+    "name_lang": "শৈলকুপা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0140345,89.359789",
+    "name": "Shibganj",
+    "name_lang": "শিবগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0439352,89.4973602",
+    "name": "Sonatala",
+    "name_lang": "সোনাতলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8237797,90.2505574",
+    "name": "Wazirpur",
+    "name_lang": "উজিরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3346296,90.3218897",
+    "name": "Zajira",
+    "name_lang": "জাজিরা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.997366,88.1669557",
+    "name": "Sukhiapokhri",
+    "name_lang": "সুখিয়াপোখরি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0934917,91.9829351",
+    "name": "Goainghat",
+    "name_lang": "গোয়াইনঘাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.0202276,88.9971604",
+    "name": "Bheramara",
+    "name_lang": "ভেড়ামারা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2497879,91.4550309",
+    "name": "Belonia",
+    "name_lang": "বেলোনিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9727956,88.0276104",
+    "name": "Dashghara",
+    "name_lang": "দশঘড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7600679,90.5703878",
+    "name": "Gouripur",
+    "name_lang": "গৌরীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4651227,90.8690233",
+    "name": "Karimganj",
+    "name_lang": "করিমগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4339822,90.7857232",
+    "name": "Kishoreganj",
+    "name_lang": "কিশোরগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4333953,87.914272",
+    "name": "Paikar",
+    "name_lang": "পাইকার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1510871,89.93448",
+    "name": "Sreebardi",
+    "name_lang": "শ্রীবরদী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.6751399,89.0608724",
+    "name": "Badarganj",
+    "name_lang": "বদরগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.8913492,88.2642537",
+    "name": "Ranishankail",
+    "name_lang": "রাণীশংকৈল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.2391393,89.2817456",
+    "name": "Ghoraghat",
+    "name_lang": "ঘোড়াঘাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8473333,91.8371364",
+    "name": "Manikchari",
+    "name_lang": "মানিকছড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9656454,88.5024704",
+    "name": "Gayespur",
+    "name_lang": "গয়েশপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4736567,88.173933",
+    "name": "Budge Budge",
+    "name_lang": "বজবজ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7641623,88.3776088",
+    "name": "Barrackpore",
+    "name_lang": "ব্যারাকপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7156992,88.381582",
+    "name": "Khardaha",
+    "name_lang": "খড়দহ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6950342,88.4073585",
+    "name": "Panihati",
+    "name_lang": "পানিহাটি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6469581,88.343612",
+    "name": "Bally",
+    "name_lang": "বালি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.4070884,88.516124",
+    "name": "Gangarampur",
+    "name_lang": "গঙ্গারামপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3693187,88.8421421",
+    "name": "Puthia",
+    "name_lang": "পুঠিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1919058,88.8360859",
+    "name": "Bagha",
+    "name_lang": "বাঘা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.5536361,92.0668781",
+    "name": "Eidgaon",
+    "name_lang": "ঈদগাঁও"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8711319,92.558515",
+    "name": "Badarpur",
+    "name_lang": "বদরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8285252,93.0253248",
+    "name": "Pailapool",
+    "name_lang": "পাইলাপুল",
+    "alt_name": "Pailapur"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9691452,91.1104549",
+    "name": "Brahmanbaria",
+    "name_lang": "ব্রাহ্মণবাড়িয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.69972,88.3519784",
+    "name": "Konnagar",
+    "name_lang": "কোন্নগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5882834,88.4734476",
+    "name": "New Town",
+    "name_lang": "নিউ টাউন"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6675463,88.3437177",
+    "name": "Uttarpara Kotrung",
+    "name_lang": "উত্তরপাড়া কোতরং"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0446124,88.9040591",
+    "name": "Benapole",
+    "name_lang": "বেনাপোল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0112211,87.5960611",
+    "name": "Kotulpur",
+    "name_lang": "কোতুলপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8809569,88.0144771",
+    "name": "Tarkeshwar",
+    "name_lang": "তারকেশ্বর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7294813,87.5142404",
+    "name": "Chandrakona",
+    "name_lang": "চন্দ্রকোণা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3034587,87.4139034",
+    "name": "Sonamukhi",
+    "name_lang": "সোনামুখী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2933011,89.6967808",
+    "name": "Belkuchi",
+    "name_lang": "বেলকুচি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4839617,89.9643591",
+    "name": "Zianagar",
+    "name_lang": "জিয়ানগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.729367,89.9608795",
+    "name": "Nazirpur",
+    "name_lang": "নাজিরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7473418,90.1014418",
+    "name": "Swarupkathi",
+    "name_lang": "স্বরূপকাঠী",
+    "alt_name": "Nesarabad"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9751303,90.2309736",
+    "name": "Gournadi",
+    "name_lang": "গৌরনদী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7834892,90.159408",
+    "name": "Banaripara",
+    "name_lang": "বানারীপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9132829,90.4108006",
+    "name": "Muladi",
+    "name_lang": "মুলাদি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.0369033,91.0103122",
+    "name": "Ashuganj",
+    "name_lang": "আশুগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8774566,92.3698833",
+    "name": "Zakiganj",
+    "name_lang": "জকিগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1355762,92.1233925",
+    "name": "Jaintiapur",
+    "name_lang": "জৈন্তাপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.0377554,88.263176",
+    "name": "Darjeeling",
+    "name_lang": "দার্জিলিং",
+    "alt_name": "Dorji Ling;Wangdu Dorji Ling"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7643863,90.3890144",
+    "name": "Dhaka",
+    "name_lang": "ঢাকা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.9505151,88.1794547",
+    "name": "Pokhriabong",
+    "name_lang": "পোখারিয়াবং"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4603622,90.3877505",
+    "name": "Dumki",
+    "name_lang": "দুমকি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.2832457,90.5622027",
+    "name": "Dashmina",
+    "name_lang": "দশমিনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6499434,89.8802356",
+    "name": "Kachua",
+    "name_lang": "কচুয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6436608,88.846448",
+    "name": "Chuadanga",
+    "name_lang": "চুয়াডাঙ্গা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1238305,90.6781412",
+    "name": "Durgapur",
+    "name_lang": "দূর্গাপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6347382,90.2703307",
+    "name": "Nalchity",
+    "name_lang": "নলছিটি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8846959,90.9699944",
+    "name": "Nabinagar",
+    "name_lang": "নবীনগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.0344991,90.3017871",
+    "name": "Lakhipur",
+    "name_lang": "লক্ষীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3761885,91.0543359",
+    "name": "Barura",
+    "name_lang": "বরুড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.074247,92.0576236",
+    "name": "Satkania",
+    "name_lang": "সাতকানিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5743019,87.1853236",
+    "name": "Andal",
+    "name_lang": "অণ্ডাল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7549951,88.3416672",
+    "name": "Serampore",
+    "name_lang": "শ্রীরামপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.4180845,87.8807748",
+    "name": "Harishchandrapur",
+    "name_lang": "হরিশ্চন্দ্রপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5155013,91.6548554",
+    "name": "Amarpur",
+    "name_lang": "অমরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9496431,88.4378838",
+    "name": "Kanchrapara",
+    "name_lang": "কাঁচড়াপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.3927428,88.0084163",
+    "name": "Chanchal",
+    "name_lang": "চাঁচল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.3464801,88.6322125",
+    "name": "Rampur",
+    "name_lang": "রামপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8073229,88.9445447",
+    "name": "Naogaon",
+    "name_lang": "নওগাঁ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.8818268,88.2783637",
+    "name": "Kurseong",
+    "name_lang": "কার্শিয়াং"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.9681024,89.6895759",
+    "name": "Nageshwari",
+    "name_lang": "নাগেশ্বরী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7467153,91.145893",
+    "name": "Kasba",
+    "name_lang": "কসবা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9108925,88.0858685",
+    "name": "Sujapur",
+    "name_lang": "সুজাপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0615044,89.1659505",
+    "name": "Kalai",
+    "name_lang": "কালাই"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.1751976,88.4200808",
+    "name": "Jaynagar Majilpur",
+    "name_lang": "জয়নগর মজিলপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3016875,88.528461",
+    "name": "Badkulla",
+    "name_lang": "বাদকুল্লা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3428952,90.8916122",
+    "name": "Kochua",
+    "name_lang": "কচুয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7603958,88.2216864",
+    "name": "Gangadharpur",
+    "name_lang": "গঙ্গাধরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.9614331,88.2748994",
+    "name": "Sonada",
+    "name_lang": "সোনাদা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0282372,86.3626357",
+    "name": "Barabazar",
+    "name_lang": "বড়বাজার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.3956145,95.614868",
+    "name": "Digboi",
+    "name_lang": "দিগ্বই"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6860681,88.4446406",
+    "name": "New Barrackpore",
+    "name_lang": "নব ব্যারাকপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.3593107,87.5581979",
+    "name": "Balichak",
+    "name_lang": "বালিচক"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.8646911,88.6236454",
+    "name": "Odlabari",
+    "name_lang": "ওদলাবাড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6871297,86.9746587",
+    "name": "Asansol",
+    "name_lang": "আসানসোল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4538505,86.9949477",
+    "name": "Jhargram",
+    "name_lang": "ঝাড়গ্রাম",
+    "alt_name": "Jharagram"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4781769,89.9735137",
+    "name": "Ghatail",
+    "name_lang": "ঘাটাইল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5729062,90.3802202",
+    "name": "Sirajdikhan",
+    "name_lang": "সিরাজদীখান"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7482129,90.4099158",
+    "name": "Mymensingh",
+    "name_lang": "ময়মনসিংহ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.5048418,90.9667636",
+    "name": "Barpeta Road",
+    "name_lang": "বড়পেটা রোড"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2670804,92.1521831",
+    "name": "Panisagar",
+    "name_lang": "পানিসাগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8215475,92.1590067",
+    "name": "Beanibazar",
+    "name_lang": "বিয়ানীবাজার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8450539,88.3996194",
+    "name": "Enayetpur",
+    "name_lang": "এনায়েতপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5859414,88.9267299",
+    "name": "Taki",
+    "name_lang": "টাকি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2507461,89.9151479",
+    "name": "Tangail",
+    "name_lang": "টাঙ্গাইল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.8684566,92.298748",
+    "name": "Teknaf",
+    "name_lang": "টেকনাফ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.7967438,89.5446589",
+    "name": "Rajarhat",
+    "name_lang": "রাজারহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.96077,88.5674629",
+    "name": "Haringhata",
+    "name_lang": "হরিণঘাটা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6760983,89.8258528",
+    "name": "Tarakandi",
+    "name_lang": "তারাকান্দি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6873648,91.7902571",
+    "name": "Fatikchhari",
+    "name_lang": "ফটিকছড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7047521,90.370729",
+    "name": "Barishal",
+    "name_lang": "বরিশাল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4168127,90.5589509",
+    "name": "Bauphal",
+    "name_lang": "বাউফল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8400629,88.6630678",
+    "name": "Habra",
+    "name_lang": "হাবড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8387354,88.6245961",
+    "name": "Ashoknagar Kalyangarh",
+    "name_lang": "অশোকনগর কল্যাণগড়"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8178712,88.7497084",
+    "name": "Gangni",
+    "name_lang": "গাংনী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5893528,89.3189657",
+    "name": "Paikgacha",
+    "name_lang": "পাইকগাছা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3692537,91.223334",
+    "name": "Sarthebari",
+    "name_lang": "সার্থেবারী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4148462,91.0547625",
+    "name": "Mithamoin",
+    "name_lang": "মিঠামইন"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.810718,90.8606565",
+    "name": "Atpara",
+    "name_lang": "আটপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.5241586,88.7197513",
+    "name": "Jalpaiguri",
+    "name_lang": "জলপাইগুড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.5352682,89.8627782",
+    "name": "Mankachar",
+    "name_lang": "মানকাছার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.3589664,90.3310543",
+    "name": "Patuakhali",
+    "name_lang": "পটুয়াখালী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5102866,90.4659685",
+    "name": "Tongibari",
+    "name_lang": "টঙ্গীবাড়ী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5574515,90.483075",
+    "name": "Mirkadim",
+    "name_lang": "মিরকাদিম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7679434,89.1646503",
+    "name": "Patkelghata",
+    "name_lang": "পাটকেলঘাটা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9735528,89.4745659",
+    "name": "Phultala",
+    "name_lang": "ফুলতলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1047528,89.8252916",
+    "name": "Golakganj",
+    "name_lang": "গোলকগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.0856143,88.2764013",
+    "name": "Baliadangi",
+    "name_lang": "বালিয়াডাঙ্গী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6038492,89.5210646",
+    "name": "Chalna",
+    "name_lang": "চালনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.6870747,89.4220161",
+    "name": "Hamiltonganj",
+    "name_lang": "হ্যামিল্টনগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0398704,91.5148258",
+    "name": "Chagalnaiya",
+    "name_lang": "ছাগলনাইয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2146664,90.9523478",
+    "name": "Bajitpur",
+    "name_lang": "বাজিতপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.54923,90.8912914",
+    "name": "Tarail",
+    "name_lang": "তাড়াইল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1515066,90.9322312",
+    "name": "Kuliarchar",
+    "name_lang": "কুলিয়ারচর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1600453,91.6958086",
+    "name": "Maligaon",
+    "name_lang": "মালিগাঁও"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8196529,88.3241987",
+    "name": "Rohanpur",
+    "name_lang": "রহনপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1619656,91.0571579",
+    "name": "Monohorganj",
+    "name_lang": "মনোহরগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.3485711,89.2892679",
+    "name": "Koyra",
+    "name_lang": "কয়রা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6219732,88.0265808",
+    "name": "Aurangabad",
+    "name_lang": "ঔরঙ্গাবাদ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8407092,89.2962112",
+    "name": "Chuknagar",
+    "name_lang": "চুকনগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7334137,92.8903055",
+    "name": "Sonai",
+    "name_lang": "সোনাই"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5599949,92.6078313",
+    "name": "Lala",
+    "name_lang": "লালা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5664058,92.4617958",
+    "name": "Ramkrishna Nagar",
+    "name_lang": "রামকৃষ্ণ নগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4079255,89.1359615",
+    "name": "Kaliganj",
+    "name_lang": "কালীগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4859133,91.4675284",
+    "name": "Sandwip",
+    "name_lang": "সন্দ্বীপ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.513931,90.525509",
+    "name": "Kajalgaon",
+    "name_lang": "কাজলগাঁও"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.102675,90.8588216",
+    "name": "Ramganj",
+    "name_lang": "রামগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6912562,91.1411753",
+    "name": "Khaliajuri",
+    "name_lang": "খালিয়াজুরী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6108093,88.3843338",
+    "name": "Bethuadahari",
+    "name_lang": "বেথুয়াডহরী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.471495,89.7287965",
+    "name": "Kamakhyaguri",
+    "name_lang": "কামাখ্যাগুড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4757939,91.2653482",
+    "name": "Sonamura",
+    "name_lang": "সোনামুড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.957862,88.0422449",
+    "name": "Kandi",
+    "name_lang": "কান্দি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.0772645,87.7224826",
+    "name": "Mallarpur",
+    "name_lang": "মল্লারপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1494361,87.8438902",
+    "name": "Margram",
+    "name_lang": "মারগ্রাম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.76249,87.0209455",
+    "name": "Sarenga",
+    "name_lang": "সারেঙ্গা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.310373,88.6578971",
+    "name": "Canning",
+    "name_lang": "ক্যানিং"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4408748,88.4246368",
+    "name": "Rajpur Sonarpur",
+    "name_lang": "রাজপুর সোনারপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6362732,88.2198286",
+    "name": "Domjur",
+    "name_lang": "ডোমজুড়"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8086638,88.6025047",
+    "name": "Guma",
+    "name_lang": "গুমা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8992251,88.3921337",
+    "name": "Hugli-Chuchura",
+    "name_lang": "হুগলি-চুঁচুড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2119457,88.8886857",
+    "name": "Bagda",
+    "name_lang": "বাগদা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4828103,88.4477949",
+    "name": "Dhubalia",
+    "name_lang": "ধুবালিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3451783,88.9078861",
+    "name": "Mekhliganj",
+    "name_lang": "মেখলীগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2717515,90.4422855",
+    "name": "Chapar",
+    "name_lang": "চাপর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2676452,91.5734911",
+    "name": "Baikhora",
+    "name_lang": "বাইখোড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3086803,91.5652728",
+    "name": "Bagafa",
+    "name_lang": "বগাফা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3679529,89.2325129",
+    "name": "Gurudaspur",
+    "name_lang": "গুরুদাসপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.8130134,89.6430518",
+    "name": "Kurigram",
+    "name_lang": "কুড়িগ্রাম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9363038,88.997764",
+    "name": "Mirpur",
+    "name_lang": "মিরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4170245,89.8902054",
+    "name": "Nagarkanda",
+    "name_lang": "নগরকান্দা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3564755,88.9180011",
+    "name": "Maheshpur",
+    "name_lang": "মহেশপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1029164,89.1007153",
+    "name": "Jhikargacha",
+    "name_lang": "ঝিকরগাছা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.6405852,88.171244",
+    "name": "Panitanki",
+    "name_lang": "পানিট্যাঙ্কি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1695939,91.1981807",
+    "name": "Nangalkot",
+    "name_lang": "নাঙ্গলকোট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1048461,90.8520464",
+    "name": "Belabo",
+    "name_lang": "বেলাবো"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6071629,90.0289157",
+    "name": "Madhupur",
+    "name_lang": "মধুপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3351648,89.9252011",
+    "name": "Elenga",
+    "name_lang": "এলেঙ্গা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.333778,91.8344348",
+    "name": "Chattogram",
+    "name_lang": "চট্টগ্রাম",
+    "alt_name": "Chittagong"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4601371,88.1340191",
+    "name": "Pujali",
+    "name_lang": "পূজালী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.0702869,88.4723676",
+    "name": "Kalimpong",
+    "name_lang": "কালিম্পং"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3873346,89.9948451",
+    "name": "Kalihati",
+    "name_lang": "কালিহাতী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8090859,88.9850362",
+    "name": "Santahar",
+    "name_lang": "সান্তাহার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8774039,88.7643956",
+    "name": "Gobardanga",
+    "name_lang": "গোবরডাঙা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7764847,88.2834273",
+    "name": "Palashi",
+    "name_lang": "পলাশী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2211183,88.3591889",
+    "name": "Kalna",
+    "name_lang": "কালনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0073045,88.4885561",
+    "name": "Madanpur",
+    "name_lang": "মদনপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0658665,88.6526238",
+    "name": "Darappur",
+    "name_lang": "দারাপপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8534224,90.5014224",
+    "name": "Purbachal",
+    "name_lang": "পূর্বাচল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2613899,88.5376211",
+    "name": "Taherpur",
+    "name_lang": "তাহেরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7697267,88.5453683",
+    "name": "Duttapukur",
+    "name_lang": "দত্তপুকুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7005013,90.3826441",
+    "name": "Keraniganj",
+    "name_lang": "কেরানীগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.725525,90.5154069",
+    "name": "Tarabo",
+    "name_lang": "তারাবো"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.829627,90.55562",
+    "name": "Kanchon",
+    "name_lang": "কাঞ্চন"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.141983,90.697567",
+    "name": "Monohardi",
+    "name_lang": "মনোহরদী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6410494,90.9265989",
+    "name": "Muradnagar",
+    "name_lang": "মুরাদনগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3875279,91.412045",
+    "name": "Habiganj",
+    "name_lang": "হবিগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6309341,91.7939061",
+    "name": "Nazirhat",
+    "name_lang": "নাজিরহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.61804,91.6586606",
+    "name": "Sitakunda",
+    "name_lang": "সীতাকুণ্ড"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9215122,90.5652168",
+    "name": "Kaliganj",
+    "name_lang": "কালিগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1988756,90.478198",
+    "name": "Sreepur",
+    "name_lang": "শ্রীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9048756,89.7169634",
+    "name": "Madarganj",
+    "name_lang": "মাদারগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9810984,89.8282581",
+    "name": "Melandaha",
+    "name_lang": "মেলান্দহ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.0033281,88.8765104",
+    "name": "Doulatpur",
+    "name_lang": "দৌলতপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.61413,88.9767081",
+    "name": "Ahsanganj",
+    "name_lang": "আহসানগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5833398,88.8223481",
+    "name": "Bagmara",
+    "name_lang": "বাগমারা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.8313643,88.1297376",
+    "name": "Haripur",
+    "name_lang": "হরিপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1230452,89.1424957",
+    "name": "Hatibandha",
+    "name_lang": "হাতীবান্ধা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.5677701,89.2766893",
+    "name": "Mithapukur",
+    "name_lang": "মিঠাপুকুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.6583139,89.4058853",
+    "name": "Pirgachha",
+    "name_lang": "পীরগাছা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.8504877,89.2193252",
+    "name": "Gangachara",
+    "name_lang": "গংগাচড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1012321,88.8218059",
+    "name": "Domar",
+    "name_lang": "ডোমার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.4975321,88.9565402",
+    "name": "Fulbari",
+    "name_lang": "ফুলবাড়ী",
+    "alt_name": "Phulbari"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.6356353,88.5513765",
+    "name": "Birol",
+    "name_lang": "বিরল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.8623371,88.6532342",
+    "name": "Birganj",
+    "name_lang": "বীরগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.275702,89.3538529",
+    "name": "Palashbari",
+    "name_lang": "পলাশবাড়ী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.9487308,89.5539963",
+    "name": "Fulbari",
+    "name_lang": "ফুলবাড়ী",
+    "alt_name": "Phulbari"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8306548,89.2658609",
+    "name": "Kahalu",
+    "name_lang": "কাহালু"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6648673,89.4202556",
+    "name": "Sherpur",
+    "name_lang": "শেরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5269509,89.5384112",
+    "name": "Rayganj",
+    "name_lang": "রায়গঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6479487,89.6419389",
+    "name": "Kazipur",
+    "name_lang": "কাজীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3133121,89.5696836",
+    "name": "Ullapara",
+    "name_lang": "উল্লাপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2169449,89.3786772",
+    "name": "Bhangura",
+    "name_lang": "ভাঙ্গুড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3022901,88.9627251",
+    "name": "Bagatipara",
+    "name_lang": "বাগাতিপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3134108,89.1693092",
+    "name": "Boraigram",
+    "name_lang": "বড়াইগ্রাম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1143707,89.2432377",
+    "name": "Atghoria",
+    "name_lang": "আটঘরিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1606327,89.4427491",
+    "name": "Faridpur",
+    "name_lang": "ফরিদপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7200316,89.7589328",
+    "name": "Goalanda",
+    "name_lang": "গোয়ালন্দ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7495322,89.974537",
+    "name": "Harirampur",
+    "name_lang": "হরিরামপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4708388,90.0251427",
+    "name": "Sadarpur",
+    "name_lang": "সদরপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5644295,89.9929789",
+    "name": "Charbhadrasan",
+    "name_lang": "চরভদ্রাসন"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3848982,89.98028",
+    "name": "Bhanga",
+    "name_lang": "ভাঙ্গা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4003334,89.5974634",
+    "name": "Mohammadpur",
+    "name_lang": "মোহাম্মদপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3012737,89.3760285",
+    "name": "Shalikha",
+    "name_lang": "শালিখা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5921801,89.3958587",
+    "name": "Shreepur",
+    "name_lang": "শ্রীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0245568,89.2330377",
+    "name": "Monirampur",
+    "name_lang": "মণিরামপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9069712,89.2187094",
+    "name": "Keshabpur",
+    "name_lang": "কেশবপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5252506,89.1473966",
+    "name": "Ashashuni",
+    "name_lang": "আশাশুনি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5795306,88.9936813",
+    "name": "Debhata",
+    "name_lang": "দেবহাটা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8577537,89.0423272",
+    "name": "Kolaroa",
+    "name_lang": "কলারোয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4516472,89.8551246",
+    "name": "Morelganj",
+    "name_lang": "মোরেলগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5812669,89.672298",
+    "name": "Rampal",
+    "name_lang": "রামপাল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.3088463,90.0938178",
+    "name": "Bamna",
+    "name_lang": "বামনা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4019036,90.1228251",
+    "name": "Kathalia",
+    "name_lang": "কাঠালিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3062583,90.4068092",
+    "name": "Naria",
+    "name_lang": "নড়িয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.0987046,90.4521279",
+    "name": "Goshairhat",
+    "name_lang": "গোসাইরহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1393587,90.4404373",
+    "name": "Damudya",
+    "name_lang": "ডামুড্যা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1967596,90.4454058",
+    "name": "Bhedarganj",
+    "name_lang": "ভেদরগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9261218,90.5549469",
+    "name": "Hijla",
+    "name_lang": "হিজলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5409413,90.3330818",
+    "name": "Bakerganj",
+    "name_lang": "বাকেরগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.1330809,90.2306661",
+    "name": "Amtoli",
+    "name_lang": "আমতলী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.1670501,90.4093987",
+    "name": "Golachipa",
+    "name_lang": "গলাচিপা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4162429,90.8416885",
+    "name": "Tazumoddin",
+    "name_lang": "তজুমদ্দিন"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5903893,90.9954493",
+    "name": "Ramgati",
+    "name_lang": "রামগতি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8730538,91.2784499",
+    "name": "Basurhat",
+    "name_lang": "বসুরহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7766865,91.5733311",
+    "name": "Mirsharai",
+    "name_lang": "মীরসরাই"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4693402,92.0562412",
+    "name": "Rangunia",
+    "name_lang": "রাঙ্গুনিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5277056,91.9207616",
+    "name": "Raozan",
+    "name_lang": "রাউজান"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7955084,91.9099039",
+    "name": "Lakshmichhari",
+    "name_lang": "লক্ষীছড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1678107,92.1948335",
+    "name": "Baghaichari",
+    "name_lang": "বাঘাইছড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.852627,92.105132",
+    "name": "Naniarchar",
+    "name_lang": "নানিয়ারচর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6274266,92.0361334",
+    "name": "Kaukhali",
+    "name_lang": "কাউখালী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7257708,92.3743385",
+    "name": "Barkal",
+    "name_lang": "বরকল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5001158,92.2155989",
+    "name": "Kaptai",
+    "name_lang": "কাপ্তাই"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.2422792,92.0177206",
+    "name": "Chandanaish",
+    "name_lang": "চন্দনাইশ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.5398485,91.9553658",
+    "name": "Moheshkhali",
+    "name_lang": "মহেশখালী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.242147,92.1399022",
+    "name": "Ukhia",
+    "name_lang": "উখিয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.0775779,90.2097272",
+    "name": "Kaliakair",
+    "name_lang": "কালিয়াকৈর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2915449,89.7038992",
+    "name": "Alfadanga",
+    "name_lang": "আলফাডাঙ্গা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4224068,88.8213015",
+    "name": "Jibannagar",
+    "name_lang": "জীবননগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8961259,91.0087839",
+    "name": "Dharmapasha",
+    "name_lang": "ধর্মপাশা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7865337,91.3557322",
+    "name": "Dirai",
+    "name_lang": "দিরাই"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6714396,91.2702153",
+    "name": "Shalla",
+    "name_lang": "শাল্লা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0858866,91.7568226",
+    "name": "Companyganj",
+    "name_lang": "কোম্পানিগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0072745,92.2559206",
+    "name": "Kanaighat",
+    "name_lang": "কানাইঘাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.338615,91.5386282",
+    "name": "Bahubal",
+    "name_lang": "বাহুবল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1973193,91.5202411",
+    "name": "Chunarughat",
+    "name_lang": "চুনারুঘাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.074239,91.1122605",
+    "name": "Sarail",
+    "name_lang": "সরাইল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.224766,91.3134925",
+    "name": "Chauddagram",
+    "name_lang": "চৌদ্দগ্রাম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.835711,91.2033443",
+    "name": "Kabirhat",
+    "name_lang": "কবিরহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8642019,91.100142",
+    "name": "Noakhali",
+    "name_lang": "নোয়াখালী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6169828,90.5127954",
+    "name": "Bandar",
+    "name_lang": "বন্দর",
+    "alt_name": "Kadam Rasul"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9395851,90.6199765",
+    "name": "Ghorashal",
+    "name_lang": "ঘোড়াশাল"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4794581,91.118219",
+    "name": "Mainamati",
+    "name_lang": "ময়নামতি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3586957,91.1464512",
+    "name": "Lalmai",
+    "name_lang": "লালমাই"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.893673,91.534473",
+    "name": "Baraiyarhat",
+    "name_lang": "বারৈয়ারহাট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9248209,89.8252625",
+    "name": "Hazrabari",
+    "name_lang": "হাজরাবাড়ী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8517093,90.673661",
+    "name": "Madhabdi",
+    "name_lang": "মাধবদী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1042894,90.097894",
+    "name": "Mirzapur",
+    "name_lang": "মির্জাপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3193763,90.170991",
+    "name": "Shakhipur",
+    "name_lang": "সখীপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8026463,90.7137969",
+    "name": "Gopaldi",
+    "name_lang": "গোপালদী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.0387805,90.7372071",
+    "name": "Shibpur",
+    "name_lang": "শিবপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5973097,92.118766",
+    "name": "Juri",
+    "name_lang": "জুড়ী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2290335,90.950342",
+    "name": "Shahrasti",
+    "name_lang": "শাহরাস্তি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.6835908,89.5397284",
+    "name": "Dhunat",
+    "name_lang": "ধুনট"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9393029,88.6378742",
+    "name": "Nagarukhra",
+    "name_lang": "নগরউখড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1554703,91.4326469",
+    "name": "Fulgazi",
+    "name_lang": "ফুলগাজী",
+    "alt_name": "Phulgazi"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6341693,88.3710911",
+    "name": "Baranagar",
+    "name_lang": "বরাহনগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.8464418,88.3856781",
+    "name": "Bhatpara",
+    "name_lang": "ভাটপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6810246,88.3715343",
+    "name": "Kamarhati",
+    "name_lang": "কামারহাটি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6988821,88.4676873",
+    "name": "Madhyamgram",
+    "name_lang": "মধ্যমগ্রাম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.7229245,86.8932509",
+    "name": "Sitarampur",
+    "name_lang": "সীতারামপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4321612,90.618417",
+    "name": "Chengarchar",
+    "name_lang": "ছেংগারচর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.3713027,90.771299",
+    "name": "Narayanpur",
+    "name_lang": "নারায়ণপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7320451,88.2051515",
+    "name": "Jangalpara",
+    "name_lang": "জঙ্গলপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9600234,88.4053516",
+    "name": "Bansberia",
+    "name_lang": "বাঁশবেড়িয়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.469123,90.3357427",
+    "name": "Louhajang",
+    "name_lang": "লৌহজং"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9322475,88.4248587",
+    "name": "Halisahar",
+    "name_lang": "হালিশহর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7494881,88.5093006",
+    "name": "Bamangachi",
+    "name_lang": "বামনগাছী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.790496,88.570449",
+    "name": "Bira",
+    "name_lang": "বিড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.1609279,92.0660354",
+    "name": "Dohazari",
+    "name_lang": "দোহাজারি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6520597,88.4360417",
+    "name": "Dum Dum",
+    "name_lang": "দমদম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.238101,88.261914",
+    "name": "Jiaganj Azimganj",
+    "name_lang": "জিয়াগঞ্জ আজিমগঞ্জ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1179431,88.2808944",
+    "name": "Cossimbazar",
+    "name_lang": "কাশিম বাজার"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.220568,87.9228291",
+    "name": "Gangpur",
+    "name_lang": "গাঙপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6180871,88.412251",
+    "name": "South Dumdum",
+    "name_lang": "দক্ষিণ দমদম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.6660837,88.4211986",
+    "name": "North Dumdum",
+    "name_lang": "উত্তর দমদম"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2219647,87.9108494",
+    "name": "Gangpur",
+    "name_lang": "গাংপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8001795,91.4409328",
+    "name": "Khumulwng",
+    "name_lang": "খুমলুং"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6037511,91.8201876",
+    "name": "Gandacherra",
+    "name_lang": "গণ্ডাছড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5060294,88.2501665",
+    "name": "Maheshtala",
+    "name_lang": "মহেশতলা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5934411,88.4607565",
+    "name": "Ghuni",
+    "name_lang": "ঘুনী"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4674309,87.9689846",
+    "name": "Bagnan",
+    "name_lang": "বাগনান"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7565605,88.5287271",
+    "name": "Digha",
+    "name_lang": "দিঘা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7856874,88.5389563",
+    "name": "Gangapur",
+    "name_lang": "গঙ্গাপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7732659,88.5180546",
+    "name": "Shibalaya",
+    "name_lang": "শিবালয়"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.590425,88.41692",
+    "name": "Bidhannagar",
+    "name_lang": "বিধাননগর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.5889048,89.0069721",
+    "name": "Dhupguri",
+    "name_lang": "ধূপগুড়ি"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.917366,88.7517814",
+    "name": "Mohadevpur",
+    "name_lang": "মহাদেবপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0245527,88.4550777",
+    "name": "Porsha",
+    "name_lang": "পোরশা"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.8125759,89.3265415",
+    "name": "Haragachh",
+    "name_lang": "হারাগাছ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.7955868,89.3550464",
+    "name": "Nazirdaha",
+    "name_lang": "নাজিরদহ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.5384705,89.2830886",
+    "name": "Durgapur",
+    "name_lang": "দুর্গাপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.3808983,88.9923658",
+    "name": "Birampur",
+    "name_lang": "বিরামপুর"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.4440974,89.7947523",
+    "name": "Rajibpur",
+    "name_lang": "চর রাজিবপুর",
+    "alt_name": "Char Rajibpur"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1900484,89.5930764",
+    "name": "Fulchhari",
+    "name_lang": "ফুলছড়ি",
+    "alt_name": "Phulchhari"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1638136,89.5246264",
+    "name": "Bonarpara",
+    "name_lang": "বোনারপাড়া"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1076212,89.4893844",
+    "name": "Mahimaganj",
+    "name_lang": "মহিমাগঞ্জ"
+  }
+]
