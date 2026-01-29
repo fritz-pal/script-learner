@@ -1,0 +1,3291 @@
+[
+  {
+    "link": "https://www.google.com/maps/place/33.3061701,44.3872213",
+    "name": "Baghdad",
+    "name_lang": "بغداد",
+    "alt_name": "Bagdad"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.5945144,-7.6200284",
+    "name": "Casablanca",
+    "name_lang": "الدار البيضاء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.677874,-1.929306",
+    "name": "Oujda",
+    "name_lang": "وجدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.8984131,-5.5321582",
+    "name": "Meknes",
+    "name_lang": "مكناس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.2433309,-8.49884",
+    "name": "El Jadida",
+    "name_lang": "الجديدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.437553,-11.098664",
+    "name": "Tan-Tan",
+    "name_lang": "طانطان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.4963633,34.5145652",
+    "name": "Dahab",
+    "name_lang": "دهب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.222556,33.8307062",
+    "name": "Hurghada",
+    "name_lang": "الغردقة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.069992,34.893817",
+    "name": "Marsa Alam",
+    "name_lang": "مرسى علم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.104836,34.279764",
+    "name": "El Quseir",
+    "name_lang": "القصير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.7633325,33.9383817",
+    "name": "Safaga",
+    "name_lang": "سفاجا",
+    "alt_name": "Port Safaga"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3641642,6.6084281",
+    "name": "Constantine",
+    "name_lang": "قسنطينة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.974498,32.537086",
+    "name": "Suez",
+    "name_lang": "السويس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8002068,10.1857757",
+    "name": "Tunis",
+    "name_lang": "تونس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.263235,32.305505",
+    "name": "Port Said",
+    "name_lang": "بورسعيد"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.1991806,29.8951716",
+    "name": "Alexandria",
+    "name_lang": "الإسكندرية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.4205162,-9.5838532",
+    "name": "Agadir",
+    "name_lang": "أكادير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/11.5936903,43.1472724",
+    "name": "Djibouti",
+    "name_lang": "جيبوتي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7044415,-0.6502981",
+    "name": "Oran",
+    "name_lang": "وهران"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.5635972,32.5349123",
+    "name": "Khartoum",
+    "name_lang": "الخرطوم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.9870753,31.2118063",
+    "name": "Giza",
+    "name_lang": "الجيزة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.299424,-9.239533",
+    "name": "Safi",
+    "name_lang": "آسفي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.4624974,31.184063",
+    "name": "Banha",
+    "name_lang": "بنها"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1739922,-2.9281198",
+    "name": "Nador",
+    "name_lang": "الناظور"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.037566,31.38649",
+    "name": "El Mansura",
+    "name_lang": "المنصورة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.9723517,31.1683002",
+    "name": "El Mahalla El Kubra",
+    "name_lang": "محلة الكبرى"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.3039999,50.1960237",
+    "name": "Al Khobar",
+    "name_lang": "الخبر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.19924,37.1637253",
+    "name": "Aleppo",
+    "name_lang": "حلب",
+    "alt_name": "Halab"
+  },
+  {
+    "link": "https://www.google.com/maps/place/2.0349312,45.3419183",
+    "name": "Mogadishu",
+    "name_lang": "مقديشو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.52133,-5.531164",
+    "name": "Tinghir",
+    "name_lang": "تنغير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/3.119951,43.644462",
+    "name": "Baidoa",
+    "name_lang": "بيدوا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/4.1237042,43.8915563",
+    "name": "Hudur",
+    "name_lang": "حودور"
+  },
+  {
+    "link": "https://www.google.com/maps/place/1.7148358,44.7699326",
+    "name": "Merca",
+    "name_lang": "مركا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/2.7797296,45.5042168",
+    "name": "Jowhar",
+    "name_lang": "جوهر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/2.1460287,45.1190379",
+    "name": "Afgooye",
+    "name_lang": "أفجوي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/1.789663,44.530629",
+    "name": "Qoryooley",
+    "name_lang": "قوريولي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/-0.3602433,42.5409025",
+    "name": "Kismayo",
+    "name_lang": "كيسمايو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/2.3372449,42.2849308",
+    "name": "Bardera",
+    "name_lang": "بااردىرآ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/0.07222,42.75056",
+    "name": "Jamame",
+    "name_lang": "جمامة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/0.4941378,42.7758526",
+    "name": "Jilib",
+    "name_lang": "جيليب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/2.794785,44.0784549",
+    "name": "Buurhakaba",
+    "name_lang": "بورحكب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2235041,50.5822436",
+    "name": "Manama",
+    "name_lang": "المنامة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.0006968,49.6532161",
+    "name": "Al Jubayl",
+    "name_lang": "الجبيل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/11.27848,49.179952",
+    "name": "Bosaso",
+    "name_lang": "بوصاصو",
+    "alt_name": "Bender Qassim"
+  },
+  {
+    "link": "https://www.google.com/maps/place/4.7367735,45.2038881",
+    "name": "Beledweyne",
+    "name_lang": "بلد وين"
+  },
+  {
+    "link": "https://www.google.com/maps/place/1.2516825,42.5761364",
+    "name": "Bu'aale",
+    "name_lang": "بوأل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.769726,47.430826",
+    "name": "Galkayo",
+    "name_lang": "جالكعيو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.406143,48.483195",
+    "name": "Garoowe",
+    "name_lang": "غاروي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/10.61806,47.37",
+    "name": "Erigavo",
+    "name_lang": "عيرجابو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.830287,-6.072605",
+    "name": "Khemisset",
+    "name_lang": "الخميسات"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.230155,-4.010104",
+    "name": "Taza",
+    "name_lang": "تازة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.043988,30.95119",
+    "name": "Al Dabbah",
+    "name_lang": "الدبة",
+    "alt_name": "Ad Dabbah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.1728506,30.4731589",
+    "name": "Dongola",
+    "name_lang": "دنقلا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.2248697,55.7452211",
+    "name": "Al Ain",
+    "name_lang": "العين"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7859372,5.5291395",
+    "name": "Tamanrasset",
+    "name_lang": "تمنراست"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.1950331,2.4827921",
+    "name": "In Salah",
+    "name_lang": "عين صالح"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.6884963,33.432286",
+    "name": "Shendi",
+    "name_lang": "شندي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.7095897,33.3569934",
+    "name": "Al Matamma",
+    "name_lang": "المتمة",
+    "alt_name": "El Matama;Matammah;Al Matamma;Metemma;El Metemma;Al Matammah;Maṭammah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.690719,33.98073",
+    "name": "Atbara",
+    "name_lang": "عطبرة",
+    "alt_name": "Madent Atbara"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.7677692,33.3659991",
+    "name": "Rufaah",
+    "name_lang": "رفاعة",
+    "alt_name": "Rufa`a"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3415843,43.1291386",
+    "name": "Mosul",
+    "name_lang": "الموصل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8542598,42.9924528",
+    "name": "Duhok",
+    "name_lang": "دهوك",
+    "alt_name": "Nohadra"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.8005,31.350737",
+    "name": "Wadi Halfa",
+    "name_lang": "وادي حلفا",
+    "alt_name": "Wadi Halfa';Wadi Halfa';Wādī Ḩalfā’"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0495912,41.2306547",
+    "name": "Al-Qamishli",
+    "name_lang": "القامشلي",
+    "alt_name": "Qamishlo"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6470788,36.6777062",
+    "name": "Ma'arrat an-Nu'man",
+    "name_lang": "معرة النعمان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5200185,35.7781044",
+    "name": "Latakia",
+    "name_lang": "اللاذقية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.8936225,35.885167",
+    "name": "Tartus",
+    "name_lang": "طرطوس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.3532137,43.7875674",
+    "name": "Fallujah",
+    "name_lang": "الفلوجة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.3696585,49.5865224",
+    "name": "Al-Hofuf",
+    "name_lang": "الهفوف",
+    "alt_name": "Al-Hofuf"
+  },
+  {
+    "link": "https://www.google.com/maps/place/11.0085934,29.7155751",
+    "name": "Kadugli",
+    "name_lang": "كادوقلي",
+    "alt_name": "Kaduqli;Kadougli"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7081773,58.5409926",
+    "name": "Ibra",
+    "name_lang": "إبراء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.6230411,57.6340004",
+    "name": "Duqm",
+    "name_lang": "الدقم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.0174945,54.1010923",
+    "name": "Salalah",
+    "name_lang": "صلالة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6123628,58.5938134",
+    "name": "Muscat",
+    "name_lang": "مسقط"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.3917664,47.7027042",
+    "name": "Az Zubayr",
+    "name_lang": "الزبير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.5118281,-9.7620903",
+    "name": "Essaouira",
+    "name_lang": "الصويرة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.9114539,33.7459874",
+    "name": "Nekhel",
+    "name_lang": "نخل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5269242,37.9559288",
+    "name": "Manbij",
+    "name_lang": "منبج"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.9853304,44.9236266",
+    "name": "Ad Diwaniyah",
+    "name_lang": "الديوانية",
+    "alt_name": "Al Diwaniyah;Al Diwaniyah;Diwaniya;Diwaniyah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.4719308,44.3953896",
+    "name": "Kirkuk",
+    "name_lang": "كركوك"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.3078736,45.2826616",
+    "name": "As Samawah",
+    "name_lang": "السماوة",
+    "alt_name": "Samawah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.0439957,46.2399386",
+    "name": "Nasiriyah",
+    "name_lang": "الناصرية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.482245,44.4328131",
+    "name": "Al Hillah",
+    "name_lang": "الحلة",
+    "alt_name": "Hillah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.8497708,47.1496466",
+    "name": "Amarah",
+    "name_lang": "العمارة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.7447393,44.6328472",
+    "name": "Baqubah",
+    "name_lang": "بعقوبة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.1521864,32.6725113",
+    "name": "Kosti",
+    "name_lang": "كوستي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.0091979,31.8663916",
+    "name": "Tandalti",
+    "name_lang": "تندلتي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.905825,31.2147916",
+    "name": "Umm Ruwaba",
+    "name_lang": "أم روابة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.183366,30.222559",
+    "name": "El-Obeid",
+    "name_lang": "الأبيض",
+    "alt_name": "Al-Ubayyid"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.9127045,-17.0503094",
+    "name": "Nouadhibou",
+    "name_lang": "نواذيبو",
+    "alt_name": "Nuwadhibu;Nuadibu"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.0792379,-15.9780071",
+    "name": "Nouakchott",
+    "name_lang": "نواكشوط",
+    "alt_name": "Nuwakshut"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7590403,3.473102",
+    "name": "Boumerdes",
+    "name_lang": "بومرداس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7137843,4.0493919",
+    "name": "Tizi Ouzou",
+    "name_lang": "تيزي وزو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.470651,-8.877922",
+    "name": "Taroudant",
+    "name_lang": "تارودانت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.3791253,-10.1715632",
+    "name": "Sidi Ifni",
+    "name_lang": "سيدي إفني"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.698624,-9.7312815",
+    "name": "Tiznit",
+    "name_lang": "تزنيت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.3538569,44.2058841",
+    "name": "Sana'a",
+    "name_lang": "صنعاء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.4373616,35.8348551",
+    "name": "Tripoli",
+    "name_lang": "طرابلس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.5836683,2.8830889",
+    "name": "El Menia",
+    "name_lang": "المنيعة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.9741506,35.6200633",
+    "name": "Jounieh",
+    "name_lang": "جونيه"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9626299,10.1797167",
+    "name": "Ghat",
+    "name_lang": "غات"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.5909391,12.7695658",
+    "name": "Awbari",
+    "name_lang": "أوباري"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.5284969,13.0696338",
+    "name": "Germa",
+    "name_lang": "مدينة جرمة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.5258867,13.0099491",
+    "name": "Ghurayfah",
+    "name_lang": "الغريفة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.9140852,13.9197199",
+    "name": "Murzuq",
+    "name_lang": "مرزق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.0364864,14.4290398",
+    "name": "Sabha",
+    "name_lang": "سبها"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.4538352,54.3774014",
+    "name": "Abu Dhabi",
+    "name_lang": "أبو ظبي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.5696707,5.7725744",
+    "name": "In Guezzam",
+    "name_lang": "عين قزام"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.7737705,55.938232",
+    "name": "Ras Al Khaimah",
+    "name_lang": "رأس الخيمة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.3936557,55.4451432",
+    "name": "Ajman",
+    "name_lang": "عجمان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.3611531,6.8606693",
+    "name": "El Oued",
+    "name_lang": "الوادي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.1048574,6.0667276",
+    "name": "Touggourt",
+    "name_lang": "تقرت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.5752242,44.0215268",
+    "name": "Ta'izz",
+    "name_lang": "تعز"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.789585,45.028504",
+    "name": "Aden",
+    "name_lang": "عدن"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.4254103,5.0644342",
+    "name": "Ouled Djellal",
+    "name_lang": "أولاد جلال"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.8063451,2.8802635",
+    "name": "Laghouat",
+    "name_lang": "الأغواط"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.2605117,0.2285923",
+    "name": "Timimoun",
+    "name_lang": "تيميمون"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.9701578,44.1779446",
+    "name": "Ibb",
+    "name_lang": "إب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0791541,37.3728465",
+    "name": "As-Safira",
+    "name_lang": "السفيرة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.9301902,36.6352596",
+    "name": "Idlib",
+    "name_lang": "إدلب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0124684,37.0522912",
+    "name": "Salamiyah",
+    "name_lang": "سلمية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.5556091,35.8493023",
+    "name": "Irbid",
+    "name_lang": "إربد"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.3423619,36.2075282",
+    "name": "Al Mafraq",
+    "name_lang": "المفرق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.0443879,31.2357257",
+    "name": "Cairo",
+    "name_lang": "القاهرة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.2133123,4.1809702",
+    "name": "Bou Saada",
+    "name_lang": "بوسعادة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.1258404,9.4900658",
+    "name": "Ghadames",
+    "name_lang": "غدامس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.8637865,10.9827903",
+    "name": "Nalut",
+    "name_lang": "نالوت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.4345861,13.6350687",
+    "name": "Tarhuna",
+    "name_lang": "ترهونة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.652183,14.26801",
+    "name": "Khoms",
+    "name_lang": "الخمس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.7596665,12.7355967",
+    "name": "Al Zawiyah",
+    "name_lang": "الزاوية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.9327858,12.0806069",
+    "name": "Zuara",
+    "name_lang": "زوارة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.7549616,20.2233582",
+    "name": "Ajdabiya",
+    "name_lang": "إجدابيا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.0773764,23.9599988",
+    "name": "Tobruk",
+    "name_lang": "طبرق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.5132493,-15.8099665",
+    "name": "Rosso",
+    "name_lang": "روصو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.1523684,-13.5039868",
+    "name": "Kaédi",
+    "name_lang": "كيهيدي",
+    "alt_name": "Kayhaydi"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.7394361,10.7604024",
+    "name": "Sfax",
+    "name_lang": "صفاقس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4512897,10.7355915",
+    "name": "Nabeul",
+    "name_lang": "نابل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8288284,10.6405254",
+    "name": "Sousse",
+    "name_lang": "سوسة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.6710101,10.10062",
+    "name": "Kairouan",
+    "name_lang": "القيروان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.8878082,10.10044",
+    "name": "Gabes",
+    "name_lang": "قابس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.2720905,9.8708565",
+    "name": "Bizerte",
+    "name_lang": "بنزرت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.4224374,8.7843862",
+    "name": "Gafsa",
+    "name_lang": "قفصة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1687646,8.8365654",
+    "name": "Kasserine",
+    "name_lang": "القصرين"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7516855,10.2245072",
+    "name": "Ben Arous",
+    "name_lang": "بن عروس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7707582,10.8280511",
+    "name": "Monastir",
+    "name_lang": "المنستير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8587351,10.188232",
+    "name": "Ariana",
+    "name_lang": "أريانة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4006557,10.6190626",
+    "name": "Hammamet",
+    "name_lang": "الحمامات"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7236755,9.185382",
+    "name": "Béja",
+    "name_lang": "باجة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.503642,11.0682429",
+    "name": "Mahdia",
+    "name_lang": "المهدية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1784491,8.707347",
+    "name": "Al-Kaf",
+    "name_lang": "الكاف"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8456561,11.0935701",
+    "name": "Kelibia",
+    "name_lang": "قليبية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.4367824,50.1039991",
+    "name": "Dammam",
+    "name_lang": "الدمام"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7220068,3.1856291",
+    "name": "Bab Ezzouar",
+    "name_lang": "باب الزوار"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.265344,2.766957",
+    "name": "Medea",
+    "name_lang": "المدية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.4705658,2.8274937",
+    "name": "Blida",
+    "name_lang": "البليدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1352805,2.9172738",
+    "name": "Berrouaghia",
+    "name_lang": "البرواقية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8863227,2.750158",
+    "name": "Ksar El Boukhari",
+    "name_lang": "قصر البخاري"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.7609529,21.7577175",
+    "name": "Bayda",
+    "name_lang": "البيضاء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.7593795,22.6383195",
+    "name": "Darnah",
+    "name_lang": "درنة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.619217,37.211709",
+    "name": "Port Sudan",
+    "name_lang": "بورتسودان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.103071,37.331236",
+    "name": "Sawakin",
+    "name_lang": "سواكن"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.920193,-6.910923",
+    "name": "Ouarzazate",
+    "name_lang": "ورزازات"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.6721823,-8.1404163",
+    "name": "Tindouf",
+    "name_lang": "تندوف"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.894719,42.5579758",
+    "name": "Jizan",
+    "name_lang": "جيزان",
+    "alt_name": "Jazan, Gizan,Gazan"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.0346534,-5.0161926",
+    "name": "Fez",
+    "name_lang": "فاس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.8959203,35.47843",
+    "name": "Beirut",
+    "name_lang": "بيروت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.0505098,24.8795115",
+    "name": "Nyala",
+    "name_lang": "نيالا",
+    "alt_name": "Nyala;Nyāla"
+  },
+  {
+    "link": "https://www.google.com/maps/place/10.4386215,45.0134007",
+    "name": "Berbera",
+    "name_lang": "بربرة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0741121,4.7613476",
+    "name": "Bordj Bou Arreridjj",
+    "name_lang": "برج بوعريريج"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7511783,5.0643687",
+    "name": "Bejaia",
+    "name_lang": "بجاية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.040941,35.398832",
+    "name": "Al-Qadarif",
+    "name_lang": "القضارف",
+    "alt_name": "El-Gadarif"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.4167427,31.8213657",
+    "name": "Damietta",
+    "name_lang": "دمياط"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.0137941,41.4656378",
+    "name": "Al Bahah",
+    "name_lang": "الباحة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.2164282,42.5043596",
+    "name": "Abha",
+    "name_lang": "أبها"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.1061832,35.5639423",
+    "name": "Ash Shalatin",
+    "name_lang": "الشلاتين"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.542997,44.4000607",
+    "name": "Dhamar",
+    "name_lang": "ذمار"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.5277354,46.8453776",
+    "name": "`Ataq",
+    "name_lang": "عتق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.0323351,47.9214551",
+    "name": "Umm Qasr",
+    "name_lang": "أم قصر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.5290776,45.2109126",
+    "name": "Al-Rumaitha",
+    "name_lang": "الرميثة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.1488541,31.6295623",
+    "name": "El Shorouk",
+    "name_lang": "الشروق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.0218454,-6.8408929",
+    "name": "Rabat",
+    "name_lang": "الرباط"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.5853431,31.5035127",
+    "name": "Zagazig",
+    "name_lang": "الزقازيق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.0374982,30.4710625",
+    "name": "Damanhur",
+    "name_lang": "دمنهور"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1593097,32.7162855",
+    "name": "Qena",
+    "name_lang": "قنا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.9723458,30.9409205",
+    "name": "6th of October",
+    "name_lang": "السادس من أكتوبر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.5545106,31.0097923",
+    "name": "Shibin El Kawm",
+    "name_lang": "شبين الكوم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.3528567,27.2395262",
+    "name": "Marsa Matruh",
+    "name_lang": "مرسى مطروح"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.128233,30.646198",
+    "name": "Dusuq",
+    "name_lang": "دسوق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.7251843,31.6708722",
+    "name": "Abu Kabir",
+    "name_lang": "أبو كبير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.2059625,16.5836206",
+    "name": "Sirte",
+    "name_lang": "سرت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7729333,3.0588445",
+    "name": "Algiers",
+    "name_lang": "الجزائر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8982165,7.7549272",
+    "name": "Annaba",
+    "name_lang": "عنابة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5544613,6.176799",
+    "name": "Batna",
+    "name_lang": "باتنة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.164592,1.331499",
+    "name": "Chlef",
+    "name_lang": "الشلف"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.671359,3.254037",
+    "name": "Djelfa",
+    "name_lang": "الجلفة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1907399,-0.6341153",
+    "name": "Sidi Bel Abbes",
+    "name_lang": "سيدي بلعباس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.8508816,5.729074",
+    "name": "Biskra",
+    "name_lang": "بسكرة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.4035956,8.1212322",
+    "name": "Tebessa",
+    "name_lang": "تبسة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.3661448,1.3194687",
+    "name": "Tiaret",
+    "name_lang": "تيارت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8801317,6.9077363",
+    "name": "Skikda",
+    "name_lang": "سكيكدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.616312,-2.21841",
+    "name": "Bechar",
+    "name_lang": "بشار"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.282865,7.9537896",
+    "name": "Souk Ahras",
+    "name_lang": "سوق أهراس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.928808,0.089978",
+    "name": "Mostaganem",
+    "name_lang": "مستغانم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7087096,4.5371411",
+    "name": "M'Sila",
+    "name_lang": "المسيلة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.430154,7.145711",
+    "name": "Khenchela",
+    "name_lang": "خنشلة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.8302067,0.1502692",
+    "name": "Saida",
+    "name_lang": "سعيدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.465084,7.430647",
+    "name": "Guelma",
+    "name_lang": "قالمة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7381193,0.5547673",
+    "name": "Relizane",
+    "name_lang": "غليزان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.452011,36.3770699",
+    "name": "Kassala",
+    "name_lang": "كسلا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.3965781,33.5309561",
+    "name": "Wad Madanī",
+    "name_lang": "ود مدني",
+    "alt_name": "Wad Medani"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.6238244,25.3555559",
+    "name": "Al-Fashir",
+    "name_lang": "الفاشر",
+    "alt_name": "El Fasher"
+  },
+  {
+    "link": "https://www.google.com/maps/place/11.4611731,26.1310939",
+    "name": "Ad Da'ein",
+    "name_lang": "الضعين",
+    "alt_name": "Ed Da‘ein;Ed Da`ein;Ed Daein"
+  },
+  {
+    "link": "https://www.google.com/maps/place/11.8073636,34.3656298",
+    "name": "Ad-Damazin",
+    "name_lang": "الدمازين",
+    "alt_name": "Ed Damazin"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.5463197,-8.7602644",
+    "name": "Chichaoua",
+    "name_lang": "شيشاوة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.1914,31.450548",
+    "name": "Al-Obour",
+    "name_lang": "العبور"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6373657,2.769126",
+    "name": "Koléa",
+    "name_lang": "القليعة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.638916,46.7160104",
+    "name": "Riyadh",
+    "name_lang": "الرياض"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5322102,2.9918496",
+    "name": "Bouinan",
+    "name_lang": "بوعينان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.5424054,33.6103555",
+    "name": "Sennar",
+    "name_lang": "سنار"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.1844655,32.7398062",
+    "name": "Rabak",
+    "name_lang": "ربك"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.9134096,23.4738132",
+    "name": "Zalingei",
+    "name_lang": "زالنجي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/11.3305456,27.8095803",
+    "name": "Babanusah",
+    "name_lang": "بابنوسة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/11.0323699,27.7545176",
+    "name": "Muglad",
+    "name_lang": "المجلد"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.9409324,43.7630261",
+    "name": "Sa`dah",
+    "name_lang": "صعدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.2034664,25.5192273",
+    "name": "Siwa Oasis",
+    "name_lang": "واحة سيوة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.8320418,31.3647679",
+    "name": "Fifteenth Of May",
+    "name_lang": "الخامس عشر من مايو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.142806,31.742824",
+    "name": "Badr",
+    "name_lang": "بدر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.048347,30.9832235",
+    "name": "Sheikh Zayed",
+    "name_lang": "الشيخ زايد"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.6597742,-9.6178808",
+    "name": "Ayoun el Atrous",
+    "name_lang": "العيون",
+    "alt_name": "Al `Uyun"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.6161559,-11.4002038",
+    "name": "Kiffa",
+    "name_lang": "كيفة",
+    "alt_name": "Kifah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.0527177,-13.9152949",
+    "name": "Aleg",
+    "name_lang": "ألاك",
+    "alt_name": "Alak"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.595775,-14.2596029",
+    "name": "Bogué",
+    "name_lang": "بوغي",
+    "alt_name": "Buqah;Bogue"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.5181943,-13.0543928",
+    "name": "Atar",
+    "name_lang": "أطار"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.9337256,-11.6173738",
+    "name": "Ouadane",
+    "name_lang": "وادان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.4634336,-12.3664837",
+    "name": "Chinguetti",
+    "name_lang": "شنقيط"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.4522583,30.5416007",
+    "name": "Al Kharja Oases",
+    "name_lang": "الواحات الخارجة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/-11.7040306,43.251909",
+    "name": "Moroni",
+    "name_lang": "موروني"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.8685205,43.5038978",
+    "name": "Ar Rass",
+    "name_lang": "الرس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.5208716,41.6985992",
+    "name": "Ha'il",
+    "name_lang": "حائل",
+    "alt_name": "Hail, Ha'yel, Hayil"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.03444,44.4031125",
+    "name": "Al Kufa",
+    "name_lang": "الكوفة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.0010227,44.3299926",
+    "name": "Al-Najaf",
+    "name_lang": "النجف",
+    "alt_name": "Najaf;An-Najaf;Baniqia"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6940663,-15.9431274",
+    "name": "Dakhla",
+    "name_lang": "الداخلة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.9863852,-10.0574351",
+    "name": "Guelmim",
+    "name_lang": "كلميم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9023697,42.9150847",
+    "name": "Afif",
+    "name_lang": "عفيف"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7402065,-12.4664916",
+    "name": "Zouérat",
+    "name_lang": "الزويرات",
+    "alt_name": "الزويرات"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.0916925,31.6238026",
+    "name": "Madinaty",
+    "name_lang": "مدينتي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.7549766,12.5743485",
+    "name": "Surman",
+    "name_lang": "صرمان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.3279053,-5.8369957",
+    "name": "Zagora",
+    "name_lang": "زاكورة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.245114,-3.930186",
+    "name": "Al Hoceima",
+    "name_lang": "الحسيمة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9266755,-2.3294087",
+    "name": "Berkane",
+    "name_lang": "بركان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.2657178,1.9701347",
+    "name": "Ain Defla",
+    "name_lang": "عين الدفلى"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3739012,3.9007007",
+    "name": "Bouira",
+    "name_lang": "البويرة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.532903,-1.963231",
+    "name": "Bouarfa",
+    "name_lang": "بوعرفة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.115048,-1.230396",
+    "name": "Figuig",
+    "name_lang": "فكيك"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.929089,-4.4340807",
+    "name": "Errachidia",
+    "name_lang": "الرشيدية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.044889,-6.814017",
+    "name": "Salé",
+    "name_lang": "سلا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5918179,2.4482509",
+    "name": "Tipaza",
+    "name_lang": "تيبازة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8894679,14.5315003",
+    "name": "Qatrun",
+    "name_lang": "القطرون"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.570175,-5.3742776",
+    "name": "Tétouan",
+    "name_lang": "تطوان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.2647342,-0.3110393",
+    "name": "Naama",
+    "name_lang": "النعامة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.8787994,-12.3321238",
+    "name": "Moudjeria",
+    "name_lang": "مودجيريا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5080818,1.3078072",
+    "name": "Tenes",
+    "name_lang": "تنس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.7667186,8.3169418",
+    "name": "El Tarf",
+    "name_lang": "الطارف"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.8644422,34.295447",
+    "name": "Sharm El Sheikh",
+    "name_lang": "شرم الشيخ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.4952371,47.8090981",
+    "name": "Basra",
+    "name_lang": "بصرة",
+    "alt_name": "Al Basrah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.009653,36.2117096",
+    "name": "Baalbek",
+    "name_lang": "بعلبك"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.3302568,0.9540403",
+    "name": "Bordj Badji Mokhtar",
+    "name_lang": "برج باجي مختار"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.8498681,-1.7296796",
+    "name": "Maghnia",
+    "name_lang": "مغنية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8838359,3.7803723",
+    "name": "Sidi Aissa",
+    "name_lang": "سيدي عيسى"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8687758,7.1150645",
+    "name": "Oum El Bouaghi",
+    "name_lang": "أم البواقي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.604813,1.810476",
+    "name": "Tissemsilt",
+    "name_lang": "تسمسيلت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.3048421,-1.1457771",
+    "name": "Ain Temouchent",
+    "name_lang": "عين تموشنت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2966528,50.1202146",
+    "name": "Dhahran",
+    "name_lang": "الظهران"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.684319,1.0182453",
+    "name": "El Bayadh",
+    "name_lang": "البيض"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.451941,6.262331",
+    "name": "Mila",
+    "name_lang": "ميلة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.5128679,34.4581358",
+    "name": "Gaza",
+    "name_lang": "غزة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.579922,14.0417371",
+    "name": "Central Msallata",
+    "name_lang": "مسلاتة المركز"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.6258257,-7.9891608",
+    "name": "Marrakesh",
+    "name_lang": "مراكش"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.3796532,47.9734174",
+    "name": "Kuwait City",
+    "name_lang": "مدينة الكويت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0747536,3.0270488",
+    "name": "Hassi Bahbah",
+    "name_lang": "حاسي بحبح"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.5488614,-14.6964911",
+    "name": "Boutilimit",
+    "name_lang": "بوتلميت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.0382386,9.4865301",
+    "name": "Sidi Bouzid",
+    "name_lang": "سيدي بوزيد"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.8477069,35.9024955",
+    "name": "Zahle",
+    "name_lang": "زحلة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.5696629,36.4012933",
+    "name": "Duma",
+    "name_lang": "دوما"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.4724791,36.3048029",
+    "name": "Al-Yarmuk",
+    "name_lang": "اليرموك",
+    "alt_name": "Mukhayyam al-Yarmuk"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.4615876,36.1983105",
+    "name": "Mu'adammiyat ash-Sham",
+    "name_lang": "معضمية الشام"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.4587911,36.2388458",
+    "name": "Darayya",
+    "name_lang": "داريا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.1244369,35.8230108",
+    "name": "Al-Quneitra",
+    "name_lang": "القنيطرة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.7093878,36.5687496",
+    "name": "As-Suweida",
+    "name_lang": "السويداء",
+    "alt_name": "Sweida"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.7435827,-11.6645492",
+    "name": "Smara",
+    "name_lang": "السمارة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.949678,39.0089212",
+    "name": "Ar-Raqqa",
+    "name_lang": "الرقة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.7333334,36.7166667",
+    "name": "Homs",
+    "name_lang": "حمص"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.3611006,35.9235467",
+    "name": "Jable",
+    "name_lang": "جبلة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1343368,36.7496276",
+    "name": "Hama",
+    "name_lang": "حماة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.5013738,40.7469948",
+    "name": "Al-Hasaka",
+    "name_lang": "الحسكة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.3333335,40.1499999",
+    "name": "Deir ez-Zor",
+    "name_lang": "دير الزور"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.6227776,36.1067639",
+    "name": "Dar'a",
+    "name_lang": "درعا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.4863893,36.3482783",
+    "name": "Jaramana",
+    "name_lang": "جرمانا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.557736,36.3668183",
+    "name": "Harasta",
+    "name_lang": "حرستا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.5560155,38.2809746",
+    "name": "Tadmur",
+    "name_lang": "تدمر",
+    "alt_name": "Tadmur"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.0315831,29.6516649",
+    "name": "Dilling",
+    "name_lang": "الدانج"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1952327,-6.152913",
+    "name": "Larache",
+    "name_lang": "العرائش"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.1792062,45.9873683",
+    "name": "Halabja",
+    "name_lang": "حلبجة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1911744,44.0094145",
+    "name": "Erbil",
+    "name_lang": "أربيل",
+    "alt_name": "Arbil;Hawler"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.5010274,45.8296334",
+    "name": "Al-Kut",
+    "name_lang": "الكوت",
+    "alt_name": "Kut"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.6312629,45.3176622",
+    "name": "Kalar",
+    "name_lang": "كلار"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.9357718,-5.6696504",
+    "name": "Khenifra",
+    "name_lang": "خنيفرة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.5570501,45.4425963",
+    "name": "Sulaymaniyah",
+    "name_lang": "السليمانية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.4364503,31.678142",
+    "name": "New Damietta",
+    "name_lang": "دمياط الجديدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.833944,28.949268",
+    "name": "El Alamein",
+    "name_lang": "العلمين"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.0893325,30.7570623",
+    "name": "Al Minya",
+    "name_lang": "المنيا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.3074076,30.8399651",
+    "name": "Faiyum",
+    "name_lang": "الفيوم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.241667,33.623611",
+    "name": "At Tur",
+    "name_lang": "الطور",
+    "alt_name": "Et Tor;Al Tor;Al Tur;Thur"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.359444,33.077778",
+    "name": "Gharib Cape",
+    "name_lang": "رأس غارب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.0729812,31.0982562",
+    "name": "Beni Suef",
+    "name_lang": "بني سويف"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.1285988,31.242218",
+    "name": "Shubra al Khayma",
+    "name_lang": "شبرا الخيمة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.7263704,31.7983814",
+    "name": "Faqous",
+    "name_lang": "فاقوس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.6043775,32.2770825",
+    "name": "Al Ismailiya",
+    "name_lang": "الإسماعيلية",
+    "alt_name": "Al Ismā‘īlīya;Al Ismailiya"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.8550945,32.3096054",
+    "name": "Qantara West",
+    "name_lang": "القنطرة غرب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.8636259,32.3251656",
+    "name": "Qantara East",
+    "name_lang": "القنطرة شرق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.8500001,31.333333",
+    "name": "Helwan",
+    "name_lang": "حلوان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.035,34.661667",
+    "name": "Nueiba",
+    "name_lang": "نويبع"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.9651527,28.7432522",
+    "name": "Sidi Abdel Rahman",
+    "name_lang": "سيدى عبد الرحمن"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.4013811,30.418428",
+    "name": "Rosetta",
+    "name_lang": "رشيد"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.5266483,35.0075433",
+    "name": "Aqaba",
+    "name_lang": "العقبة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.7165941,35.7943856",
+    "name": "Madaba",
+    "name_lang": "مادبا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.588574,35.565163",
+    "name": "Munayshīr",
+    "name_lang": "منيشير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.2,35.7333329",
+    "name": "Maan",
+    "name_lang": "معان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.559167,36.006944",
+    "name": "Ar Ramtha",
+    "name_lang": "الرمثا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.0390779,35.7269843",
+    "name": "Al Salt",
+    "name_lang": "السلط"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.8786659,36.0043148",
+    "name": "Sahab",
+    "name_lang": "سحاب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.0174989,36.0434611",
+    "name": "Al-Ruseifa",
+    "name_lang": "الرصيفة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.2721211,35.1964023",
+    "name": "Tyre",
+    "name_lang": "صور"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.822645,-9.4161525",
+    "name": "Kubanni",
+    "name_lang": "كوباني"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.3461498,55.4210633",
+    "name": "Sharjah",
+    "name_lang": "الشارقة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.5520435,55.5474977",
+    "name": "Umm Al Quwain",
+    "name_lang": "أم القيوين"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.7989669,39.0335547",
+    "name": "Rabigh",
+    "name_lang": "رابغ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.5439809,44.2246817",
+    "name": "Najran",
+    "name_lang": "نجران",
+    "alt_name": "Najrān"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.0,42.6",
+    "name": "Bishah",
+    "name_lang": "بيشة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.0908582,43.9864354",
+    "name": "Unaizah",
+    "name_lang": "عنيزة",
+    "alt_name": "Onaizah, Onizah, Unayzah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.4328084,45.9627527",
+    "name": "Hafar Al-Batin",
+    "name_lang": "حفر الباطن"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.3,42.733333",
+    "name": "Khamis Mushayt",
+    "name_lang": "خميس مشيط"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.4225409,48.4927814",
+    "name": "Al Khafji",
+    "name_lang": "الخفجي",
+    "alt_name": "Ras Al Khafji"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.1264288,41.0788747",
+    "name": "Al Qunfudhah",
+    "name_lang": "القنفذة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.4874984,46.8787064",
+    "name": "Hotat Bani Tamim",
+    "name_lang": "حوطة بني تميم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.6324189,43.5178685",
+    "name": "Rafha",
+    "name_lang": "رفحاء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.491225,47.1126055",
+    "name": "Sharurah",
+    "name_lang": "شرورة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.796757,-5.578493",
+    "name": "Ouezzane",
+    "name_lang": "وزان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.5346572,3.608164",
+    "name": "Dayet Ben Dahoua",
+    "name_lang": "ضاية بن ضحوة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.3057473,30.2985965",
+    "name": "Idku",
+    "name_lang": "إدكو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.108297,-9.084263",
+    "name": "Sebt Gzoula",
+    "name_lang": "سبت گزولة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.226412,-5.711434",
+    "name": "Sidi Kacem",
+    "name_lang": "سيدي قاسم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.999218,-5.898724",
+    "name": "Ksar el-Kebir",
+    "name_lang": "القصر الكبير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.3562929,-9.5459347",
+    "name": "Inezgane",
+    "name_lang": "إنزگان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.3927088,-9.2132982",
+    "name": "Ouled-Teima",
+    "name_lang": "أولاد تايمة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.090786,30.8126461",
+    "name": "New Al Minya",
+    "name_lang": "المنيا الجديدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.5130695,36.3095814",
+    "name": "Damascus",
+    "name_lang": "دمشق",
+    "alt_name": "Dimashq"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.3812029,35.4825346",
+    "name": "Nabatieh",
+    "name_lang": "النبطية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.3387947,-9.5044701",
+    "name": "Aït Melloul",
+    "name_lang": "أيت ملول"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.0320603,31.1067656",
+    "name": "New Bani Sweif",
+    "name_lang": "بني سويف الجديدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8548083,10.3309924",
+    "name": "Carthage",
+    "name_lang": "قرطاج"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.002397,-7.619867",
+    "name": "Settat",
+    "name_lang": "سطات"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.4853167,20.832738",
+    "name": "Marj",
+    "name_lang": "المرج"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.0331149,21.5482209",
+    "name": "Jalu",
+    "name_lang": "جالو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.7599817,14.0173184",
+    "name": "Bani Walid",
+    "name_lang": "بني وليد"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.7577581,12.3773801",
+    "name": "Al Ajyaylat",
+    "name_lang": "العجيلات"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.8863864,11.9870728",
+    "name": "Riqdalin",
+    "name_lang": "رقدالين"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.9461461,11.866804",
+    "name": "Zulten",
+    "name_lang": "زلطن"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.467562,14.56564",
+    "name": "Zliten",
+    "name_lang": "زليتن"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.1245649,15.9402605",
+    "name": "Hun",
+    "name_lang": "هون"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.6780313,12.8725109",
+    "name": "Al-Zahra",
+    "name_lang": "الزهراء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.1613826,16.141311",
+    "name": "Waddan",
+    "name_lang": "ودان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.239034,-7.958131",
+    "name": "Ben Guerir",
+    "name_lang": "ابن جرير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.4578788,45.3230242",
+    "name": "Marib",
+    "name_lang": "مأرب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.7978677,42.9544872",
+    "name": "Hodeidah",
+    "name_lang": "حدیده",
+    "alt_name": "Al-Hudaydah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.2110173,52.1828352",
+    "name": "Al Ghaydah",
+    "name_lang": "الغيضة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.331667,43.971667",
+    "name": "Buraydah",
+    "name_lang": "بريدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.8596075,44.2209063",
+    "name": "Al Mithnab",
+    "name_lang": "المذنب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.903889,45.345556",
+    "name": "Al Majma'ah",
+    "name_lang": "المجمعة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.065056,45.284381",
+    "name": "Al Quway`iyah",
+    "name_lang": "القويعية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.2702801,40.4158308",
+    "name": "At Ta'if",
+    "name_lang": "الطائف"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.116667,42.133333",
+    "name": "An Nimas",
+    "name_lang": "النماص"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.546389,42.048889",
+    "name": "Muhayil",
+    "name_lang": "محايل عسير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.563336,41.9579697",
+    "name": "Sabt Al 'Alayah",
+    "name_lang": "سبت العلاية",
+    "alt_name": "Al 'Alayah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.494167,44.383333",
+    "name": "Ad Dawadimi",
+    "name_lang": "الدوادمي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.248333,45.252778",
+    "name": "Shaqra'",
+    "name_lang": "شقراء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.2929472,46.7171558",
+    "name": "Layla",
+    "name_lang": "ليلى"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.8059219,39.866726",
+    "name": "Dawmat al Jandal",
+    "name_lang": "دومة الجندل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.9784008,40.2047701",
+    "name": "Sakaka",
+    "name_lang": "سكاكا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.333333,37.341944",
+    "name": "Al Qurayyat",
+    "name_lang": "القريات",
+    "alt_name": "Gurayat"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.5006757,38.2165051",
+    "name": "Tubarjal",
+    "name_lang": "طبرجل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.6725877,38.6615532",
+    "name": "Turayf",
+    "name_lang": "طريف"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.9815531,41.0164788",
+    "name": "`Ar`ar",
+    "name_lang": "عرعر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.352083,35.6920727",
+    "name": "Duba",
+    "name_lang": "ضبا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2444191,36.4532774",
+    "name": "Al Wajh",
+    "name_lang": "الوجه"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.1451486,40.2701391",
+    "name": "Al Lith",
+    "name_lang": "الليث"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.334193,-6.353335",
+    "name": "Beni Mellal",
+    "name_lang": "بني ملال"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.3474636,47.6722054",
+    "name": "Al Jahra",
+    "name_lang": "الجهراء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/-12.168846,44.3942831",
+    "name": "Mutsamudu",
+    "name_lang": "موتسامودو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.1200168,20.0812174",
+    "name": "Benghazi",
+    "name_lang": "بنغازي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.9120153,55.776299",
+    "name": "Al Madam",
+    "name_lang": "المدام"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.2676746,-7.5811465",
+    "name": "Berrechid",
+    "name_lang": "برشيد"
+  },
+  {
+    "link": "https://www.google.com/maps/place/4.16358,42.076407",
+    "name": "Doolow دولو",
+    "name_lang": "دولو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.9552536,46.4095874",
+    "name": "Caynabo عينبة",
+    "name_lang": "Caynabo عينبة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/3.92761,41.874179",
+    "name": "Beled Hawa بولاهاوا",
+    "name_lang": "بولاهاوا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/3.8004466,42.5446099",
+    "name": "Luuq لوق",
+    "name_lang": "لوق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/2.7924838,41.0132864",
+    "name": "Ceelwaaq عيل واق",
+    "name_lang": "عيل واق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.9351416,46.6205772",
+    "name": "Oog أوغ",
+    "name_lang": "أوغ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.9386691,43.184119",
+    "name": "Borama",
+    "name_lang": "بوراما"
+  },
+  {
+    "link": "https://www.google.com/maps/place/3.3280189,42.219898",
+    "name": "Garbaharey",
+    "name_lang": "جربهاري"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.7435804,-14.3855238",
+    "name": "Akjoujt",
+    "name_lang": "أكجوجت",
+    "alt_name": "Akjujat"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.0668425,36.0885771",
+    "name": "Zarqa",
+    "name_lang": "الزرقاء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.1896453,20.5945086",
+    "name": "Al Abyar",
+    "name_lang": "الأبيار"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.0351904,12.8719462",
+    "name": "Asbi'a",
+    "name_lang": "الأصابعة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.1715873,13.0211451",
+    "name": "Gharyan",
+    "name_lang": "غريان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.6859736,13.1764996",
+    "name": "Qasr Bin Ghashir",
+    "name_lang": "قصر بن غشير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.1317426,-2.169031",
+    "name": "Bani Abbas",
+    "name_lang": "بني عباس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.4811972,31.8171688",
+    "name": "Merowe",
+    "name_lang": "مروي",
+    "alt_name": "Marawi"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.547748,31.699263",
+    "name": "Suhaj",
+    "name_lang": "سوهاج"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.9515694,35.9239625",
+    "name": "Amman",
+    "name_lang": "عمان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.091071,32.897306",
+    "name": "Aswan",
+    "name_lang": "أسوان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.702096,32.647186",
+    "name": "Luxor",
+    "name_lang": "الأقصر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.2856329,51.5264162",
+    "name": "Doha",
+    "name_lang": "الدوحة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.461928,-6.036545",
+    "name": "Asilah",
+    "name_lang": "أصيلة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.896672,13.1777923",
+    "name": "Tripoli",
+    "name_lang": "طرابلس"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.025547,59.3409271",
+    "name": "Ja'alan Bani Bu Ali",
+    "name_lang": "جعلان بني بو علي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.0892855,59.2926795",
+    "name": "Ja'alan Bani Bu Hasan",
+    "name_lang": "جعلان بني بو حسن"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.5694263,59.5297203",
+    "name": "Sur",
+    "name_lang": "صور"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1841297,56.2469789",
+    "name": "Khasab",
+    "name_lang": "خصب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.3419881,56.7298385",
+    "name": "Sohar",
+    "name_lang": "صحار"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6234298,58.5589057",
+    "name": "Matrah",
+    "name_lang": "مطرح",
+    "alt_name": "Al Matrah, Matruh, Mutrah, Muţraḩ, Muttrah, Al Matrah, Matruh, Mutrah, Mutrah, Muttrah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2650161,58.9186547",
+    "name": "Qurayyat",
+    "name_lang": "قريات",
+    "alt_name": "Qurayyāt;Quraiyāt;Qaryat al Kabīrah;Qurayyāt;Qurayāt;Quraiyat;Quryāt;Karyat al Kabira;Koriat;Kuryát;Al Qurayyat;Al Quraiyat;Qaryat al Kabirah;Qurayyat;Qurayat;Quraiyat;Quryat;Karyat al Kabira;Koriat;Kuryat;Quriyat"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5189312,58.5050572",
+    "name": "Al Amerat",
+    "name_lang": "العامرات"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.4338882,58.8005578",
+    "name": "Al Mintarib",
+    "name_lang": "المنترب",
+    "alt_name": "Al Mintirib, Al Muntarib, Mintirib, Muntarib, Al Mintirib, Al Muntarib, Mintirib, Muntarib"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.8243906,57.4238094",
+    "name": "As Suwaiq",
+    "name_lang": "السويق",
+    "alt_name": "As Suwayq"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9323884,57.5311",
+    "name": "Nizwa",
+    "name_lang": "نزوى"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.9984735,57.316806",
+    "name": "Bahlā",
+    "name_lang": "بهلاء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.388616,57.4264059",
+    "name": "Al-Rustaq",
+    "name_lang": "الرستاق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.5694283,58.4072717",
+    "name": "Bawshar",
+    "name_lang": "بوشر",
+    "alt_name": "Boshar, Boushar"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2959676,57.9569143",
+    "name": "Samail",
+    "name_lang": "سمائل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.4228888,51.5197163",
+    "name": "Lusail",
+    "name_lang": "لوسيل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.0890687,48.0610236",
+    "name": "Ahmadi",
+    "name_lang": "الأحمدي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.26457,-6.570169",
+    "name": "Kenitra",
+    "name_lang": "القنيطرة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.7696302,-5.8033522",
+    "name": "Tangier",
+    "name_lang": "طنجة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.259878,-5.927253",
+    "name": "Sidi Slimane",
+    "name_lang": "سيدي سليمان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.8856482,-6.908798",
+    "name": "Khouribga",
+    "name_lang": "خريبكة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.862504,-6.571054",
+    "name": "Oued Zem",
+    "name_lang": "وادي زم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.154512,-13.1953921",
+    "name": "Laayoune",
+    "name_lang": "العيون"
+  },
+  {
+    "link": "https://www.google.com/maps/place/11.4646721,31.2339838",
+    "name": "Abu Jibeha",
+    "name_lang": "أبو جبيهة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.5504432,39.1742363",
+    "name": "Jeddah",
+    "name_lang": "جدة",
+    "alt_name": "Jidda"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.6387394,42.8278537",
+    "name": "Hit",
+    "name_lang": "هيت‎",
+    "alt_name": "Heet"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.8167305,5.771494",
+    "name": "Jijel",
+    "name_lang": "جيجل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.917166,-6.923804",
+    "name": "Temara",
+    "name_lang": "تمارة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.456443,-7.650666",
+    "name": "Bouskoura",
+    "name_lang": "بوسكورة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.5215831,-7.8164369",
+    "name": "Dar Bouazza",
+    "name_lang": "دار بوعزة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.7930384,30.3406751",
+    "name": "Abri",
+    "name_lang": "عبري",
+    "alt_name": "`Abri"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.593098,30.4091017",
+    "name": "Kerma",
+    "name_lang": "كرمة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.997187,32.30946",
+    "name": "Ed Dueim",
+    "name_lang": "الدويم",
+    "alt_name": "Ad Diwem"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.6445536,32.4777311",
+    "name": "Omdurman",
+    "name_lang": "أم درمان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.2432075,-8.1643866",
+    "name": "Timbedra",
+    "name_lang": "تمبدغة",
+    "alt_name": "Timbedgha"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.5096217,29.8010117",
+    "name": "Dibebad",
+    "name_lang": "الدبيبات"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1263378,-14.4836537",
+    "name": "Boujdour",
+    "name_lang": "بوجدور"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.7797122,44.290267",
+    "name": "Al Musaiyib",
+    "name_lang": "المسيب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.920138,-15.2355732",
+    "name": "R' Kiz",
+    "name_lang": "اركيز"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.2467437,32.9858537",
+    "name": "Al Managil",
+    "name_lang": "المناقل",
+    "alt_name": "Al Manaqil"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.8649341,-5.9488454",
+    "name": "Bassiknou",
+    "name_lang": "باسكنو",
+    "alt_name": "Bassikounou"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.5538847,9.484194",
+    "name": "Djanet",
+    "name_lang": "جانت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.6173344,-7.2663798",
+    "name": "Néma",
+    "name_lang": "النعمة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.9297509,-11.5238602",
+    "name": "Kankossa",
+    "name_lang": "كنكوصه"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1544539,50.5273639",
+    "name": "A'ali",
+    "name_lang": "عالي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/11.9507788,30.0198347",
+    "name": "Habila",
+    "name_lang": "هبيلا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/10.6326436,30.3793795",
+    "name": "Talodi",
+    "name_lang": "تلودي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.1315261,50.5503431",
+    "name": "Riffa",
+    "name_lang": "الرفاع"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2465946,50.6164127",
+    "name": "Muharraq",
+    "name_lang": "المحرق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.296619,51.434626",
+    "name": "Al Rayyan",
+    "name_lang": "الريان",
+    "alt_name": "Ar Rayyan"
+  },
+  {
+    "link": "https://www.google.com/maps/place/-12.284054,43.742727",
+    "name": "Fomboni",
+    "name_lang": "فومبوني"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.25919,55.783763",
+    "name": "Al-Buraimi",
+    "name_lang": "البريمي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2163449,50.5407172",
+    "name": "Jid Hafs",
+    "name_lang": "جِدحفص"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.692159,28.422103",
+    "name": "En Nahud",
+    "name_lang": "النهود",
+    "alt_name": "An Nuhud"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.0930993,27.9432003",
+    "name": "Wad Banda",
+    "name_lang": "ود بندة",
+    "alt_name": "Wad Bandah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.6968325,30.3703697",
+    "name": "Barah",
+    "name_lang": "بارا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.444062,-9.493115",
+    "name": "Tichit",
+    "name_lang": "تيشيت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.3004736,-7.0258082",
+    "name": "Walatah",
+    "name_lang": "ولاتة",
+    "alt_name": "Oualata"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.0224777,-12.5797203",
+    "name": "Mbout",
+    "name_lang": "امبوت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.8047191,44.4905908",
+    "name": "Al Mishkhab",
+    "name_lang": "المشخاب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.4006548,44.6646848",
+    "name": "Al Midhatiya",
+    "name_lang": "المدحتية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.7151355,44.279276",
+    "name": "Saddat al Hindiyah",
+    "name_lang": "سدة الهندية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.615807,43.678606",
+    "name": "Tikrit",
+    "name_lang": "تكريت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.2,43.9",
+    "name": "Samarra",
+    "name_lang": "سامراء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.527107,44.343966",
+    "name": "Abu Gharaq",
+    "name_lang": "أبي غرق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.327116,44.9164965",
+    "name": "Ash Shawmalī",
+    "name_lang": "الشوملي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.1512878,44.9991846",
+    "name": "Sumar",
+    "name_lang": "سومر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.297993,44.682816",
+    "name": "Al Qasim",
+    "name_lang": "القاسم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.699016,44.4771069",
+    "name": "Al Qadisiyah",
+    "name_lang": "القادسية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.4098904,46.1755843",
+    "name": "Al-Shatrah",
+    "name_lang": "الشطرة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.0149241,47.4334886",
+    "name": "Al Qurna",
+    "name_lang": "القرنة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.5432123,44.2219808",
+    "name": "Hindiya",
+    "name_lang": "الهندية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.661381,44.408537",
+    "name": "Al Mahawil",
+    "name_lang": "المحاويل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.5412457,44.5458951",
+    "name": "An Nil",
+    "name_lang": "النيل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.0367407,40.2876459",
+    "name": "Ar Rutbah",
+    "name_lang": "الرطبة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.3957715,40.9943684",
+    "name": "Al-Qa'im",
+    "name_lang": "القائم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.1352594,42.3778367",
+    "name": "Haditha",
+    "name_lang": "حديثة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.9307,43.493107",
+    "name": "Baiji",
+    "name_lang": "بيجي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.9708646,57.0910976",
+    "name": "Al Khaburah",
+    "name_lang": "الخابورة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.6665754,57.8820597",
+    "name": "Barka",
+    "name_lang": "بركاء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.142469,56.8757899",
+    "name": "Saham",
+    "name_lang": "صحم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.5675077,33.9535607",
+    "name": "Saint Catherine",
+    "name_lang": "القديسة كاترين",
+    "alt_name": "Katrina"
+  },
+  {
+    "link": "https://www.google.com/maps/place/10.8616617,25.1583291",
+    "name": "Buram",
+    "name_lang": "بورام"
+  },
+  {
+    "link": "https://www.google.com/maps/place/11.4210555,33.385474",
+    "name": "But",
+    "name_lang": "بوط",
+    "alt_name": "Bout"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.6958383,-7.3893292",
+    "name": "Mohammedia",
+    "name_lang": "المحمدية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.4602516,44.799553",
+    "name": "Wadi Ad Dawasir",
+    "name_lang": "وادي الدواسر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.1579884,-12.1847821",
+    "name": "Sélibabi سيليبابي",
+    "name_lang": "سيليبابي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.5545158,-11.4325834",
+    "name": "Tidjikja تجكجة",
+    "name_lang": "تجكجة",
+    "alt_name": "Tijikjah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.2724838,33.5408281",
+    "name": "Al Mazmūm",
+    "name_lang": "المزموم",
+    "alt_name": "Al Mazmum"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.1159815,33.8163017",
+    "name": "Garabin",
+    "name_lang": "القرابين",
+    "alt_name": "Al Qarabin"
+  },
+  {
+    "link": "https://www.google.com/maps/place/11.8056389,34.0754246",
+    "name": "Agadi",
+    "name_lang": "اقدي",
+    "alt_name": "Aqadi"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.5120622,29.2581601",
+    "name": "El Dakhla Oases",
+    "name_lang": "الواحات الداخلة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.413438,-2.893825",
+    "name": "Taourirt",
+    "name_lang": "تاوريرت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.7833666,30.9982536",
+    "name": "Tanta",
+    "name_lang": "طنطا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.4420205,22.4459786",
+    "name": "El Geneina",
+    "name_lang": "الجنينة",
+    "alt_name": "Al-Junaynah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.6490341,56.2562342",
+    "name": "Dibba",
+    "name_lang": "دبا",
+    "alt_name": "Dibbā Al Bī'ah, Dibā Al Bī'ah, Dibba Oman, Dibba"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.0846651,9.3743733",
+    "name": "Siliana",
+    "name_lang": "سليانة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.65478,58.2058419",
+    "name": "Seeb",
+    "name_lang": "السيب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.9267897,33.422566",
+    "name": "Tambool",
+    "name_lang": "تمبول",
+    "alt_name": "Tambul"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.7329051,32.7658152",
+    "name": "New Thebes",
+    "name_lang": "طيبة الجديدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.8379764,36.8364825",
+    "name": "Sinkāt",
+    "name_lang": "سنكات",
+    "alt_name": "Sinkat"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.9496809,5.921089",
+    "name": "El M'Ghair ⵍⴻⵎⵖⵉⵔ المغير",
+    "name_lang": "المغير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/23.2161642,56.5153547",
+    "name": "Ibri",
+    "name_lang": "عبري"
+  },
+  {
+    "link": "https://www.google.com/maps/place/34.881789,-1.316699",
+    "name": "Tlemcen",
+    "name_lang": "تلمسان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.4176259,34.6336766",
+    "name": "El Hawata",
+    "name_lang": "الحواتة",
+    "alt_name": "Al Hawatah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.5101724,-12.8502902",
+    "name": "Maghama مغامة",
+    "name_lang": "مغامة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.089019,38.0687076",
+    "name": "Yanbu`",
+    "name_lang": "ينبع"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.2605169,3.6259116",
+    "name": "Metlili Chaamba",
+    "name_lang": "متليلي الشعانبة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.0285355,30.7130664",
+    "name": "Shubra Khit",
+    "name_lang": "شبراخيت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.5330923,13.0176242",
+    "name": "Al Aziziya",
+    "name_lang": "العزيزية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.3246176,33.8904559",
+    "name": "El Suki",
+    "name_lang": "السوكي",
+    "alt_name": "As Suki"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.1440522,33.9283527",
+    "name": "Singa",
+    "name_lang": "سنجة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.513909,34.1123314",
+    "name": "Wad an Nail",
+    "name_lang": "ود النيل",
+    "alt_name": "Wad an Nayyal"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.3342503,34.0869653",
+    "name": "Al Quwaysi",
+    "name_lang": "الدندر القويسي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.504191,8.479926",
+    "name": "Illizi",
+    "name_lang": "إليزي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.485588,3.6771496",
+    "name": "Ghardaia",
+    "name_lang": "غرداية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.6663888,30.0765751",
+    "name": "Al Nubaria",
+    "name_lang": "النوبارية الجديدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.0260444,-13.0547635",
+    "name": "Aoujeft",
+    "name_lang": "اوجفت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.731215,35.282671",
+    "name": "Ar Rāshidīyah",
+    "name_lang": "الراشدية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.9444998,5.3217813",
+    "name": "Ouargla",
+    "name_lang": "ورقلة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.4487268,2.9073269",
+    "name": "Ain Oussara",
+    "name_lang": "عين وسارة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3711098,37.5143955",
+    "name": "Al-Bab",
+    "name_lang": "الباب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.8311397,38.5438685",
+    "name": "Al-Tabqah",
+    "name_lang": "الطبقة",
+    "alt_name": "At-Tabaqa"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.4464897,36.3362488",
+    "name": "As-Sayyida Zeinab",
+    "name_lang": "السيدة زينب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.866116,33.4133374",
+    "name": "Ad Dali",
+    "name_lang": "الدالي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.5949867,32.8088318",
+    "name": "Al Jabalayn",
+    "name_lang": "الجبلين",
+    "alt_name": "Aj Jabalen"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.873203,-0.2876021",
+    "name": "Adrar",
+    "name_lang": "أدرار"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.4565281,36.3048058",
+    "name": "Al-Hajar al-Aswad",
+    "name_lang": "الحجر الأسود"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.4401384,36.2805258",
+    "name": "As-Sabina",
+    "name_lang": "السبينة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.375281,-9.528495",
+    "name": "Dcheira El Jihadia",
+    "name_lang": "الدشيرة الجهادية",
+    "alt_name": "Dcheira"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.5046499,30.6330833",
+    "name": "Al Goled",
+    "name_lang": "القولد",
+    "alt_name": "Al Qulayd Bahri"
+  },
+  {
+    "link": "https://www.google.com/maps/place/-11.8129215,43.2810122",
+    "name": "Mitsoudjé ميتسودجي",
+    "name_lang": "ميتسودجي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.8836726,11.8986142",
+    "name": "Rahibat",
+    "name_lang": "الرحيبات"
+  },
+  {
+    "link": "https://www.google.com/maps/place/-11.8362673,43.3131564",
+    "name": "M'djoiezi Hambou مدجويزي هامبو",
+    "name_lang": "مدجويزي هامبو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.5424624,49.1231345",
+    "name": "Mukalla",
+    "name_lang": "المكلا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.561733,44.061803",
+    "name": "Hargeisa",
+    "name_lang": "هرجيسا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.1893494,5.4046876",
+    "name": "Setif",
+    "name_lang": "سطيف"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.420847,39.826869",
+    "name": "Mecca",
+    "name_lang": "مكة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.1244604,56.3355085",
+    "name": "Fujairah",
+    "name_lang": "الفجيرة",
+    "alt_name": "Fujeira"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.3954331,-10.1673276",
+    "name": "Tintane",
+    "name_lang": "طينطان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.9659462,-15.5187897",
+    "name": "Wadi an-Naqa",
+    "name_lang": "وادي الناقة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.8300923,-11.8387565",
+    "name": "Guerou",
+    "name_lang": "كرو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.2449381,-10.6693431",
+    "name": "Tamchekett",
+    "name_lang": "تامشكط"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.7334621,-8.6657412",
+    "name": "Djiguenni",
+    "name_lang": "جيكني",
+    "alt_name": "Djigeni"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.471153,39.6111216",
+    "name": "Medina",
+    "name_lang": "المدينة المنورة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.4122976,29.1026158",
+    "name": "Sawdiri",
+    "name_lang": "سودري"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.2844022,35.8085641",
+    "name": "Sakib",
+    "name_lang": "ساكب"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.564733,35.374978",
+    "name": "Sidon",
+    "name_lang": "صيدا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.8082697,35.6061181",
+    "name": "Aley",
+    "name_lang": "عاليه"
+  },
+  {
+    "link": "https://www.google.com/maps/place/35.394081,0.1379568",
+    "name": "Mascara",
+    "name_lang": "معسكر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.4012536,36.567049",
+    "name": "Tabuk",
+    "name_lang": "تبوك"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.3745923,15.0905803",
+    "name": "Misrata",
+    "name_lang": "مصراتة",
+    "alt_name": "Misurata;Misratah"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.1075532,34.091813",
+    "name": "Al Fao",
+    "name_lang": "الفاو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.1045549,30.6424526",
+    "name": "El Rahmaniya",
+    "name_lang": "الرحمانية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.035673,56.0979187",
+    "name": "Al Jeer",
+    "name_lang": "الجير"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.9440811,48.7925786",
+    "name": "Say'un",
+    "name_lang": "سيئون"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.2693562,31.2972204",
+    "name": "New Asyut",
+    "name_lang": "أسيوط الجديدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/11.7104852,28.3448982",
+    "name": "Al-Fula",
+    "name_lang": "الفولة",
+    "alt_name": "El Fula"
+  },
+  {
+    "link": "https://www.google.com/maps/place/37.0065806,6.5690345",
+    "name": "Collo",
+    "name_lang": "القل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.0453315,30.9797507",
+    "name": "Ash Sheikh Zayed",
+    "name_lang": "الشيخ زايد"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.3740434,42.4434793",
+    "name": "Tal Afar",
+    "name_lang": "تلعفر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.6628336,43.942995",
+    "name": "'Amran",
+    "name_lang": "عمران"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.0358207,31.5536475",
+    "name": "Tanah",
+    "name_lang": "طناح"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.4259859,43.2999218",
+    "name": "Ramadi",
+    "name_lang": "الرمادي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.1832822,31.1853836",
+    "name": "Asyut",
+    "name_lang": "أسيوط"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.3756272,42.5372249",
+    "name": "Baysh",
+    "name_lang": "بيش"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.5070109,49.0872145",
+    "name": "Qardho",
+    "name_lang": "قرضو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.1089385,30.9426981",
+    "name": "Kafr Al Sheikh",
+    "name_lang": "كفر الشيخ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.9724064,44.9276018",
+    "name": "Miqdadiyah",
+    "name_lang": "المقدادية",
+    "alt_name": "Miqdadiya"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.5930475,35.8678483",
+    "name": "Almansora",
+    "name_lang": "المنصورة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.023829,31.7549459",
+    "name": "New Administrative Capital",
+    "name_lang": "العاصمة الإدارية الجديدة",
+    "alt_name": "New Administrative Capital of Egypt"
+  },
+  {
+    "link": "https://www.google.com/maps/place/36.6890667,2.8540752",
+    "name": "Sidi Abdellah سيدي عبد الله",
+    "name_lang": "سيدي عبد الله"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.0277688,31.4756825",
+    "name": "New Cairo",
+    "name_lang": "القاهرة الجديدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.4636999,-11.3405202",
+    "name": "Boumdeid",
+    "name_lang": "بومديد"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.7975573,56.1206383",
+    "name": "Hatta",
+    "name_lang": "حتا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.2760561,56.3605496",
+    "name": "Mirbah",
+    "name_lang": "مربح"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.3491721,56.3478105",
+    "name": "Khor Fakkan",
+    "name_lang": "خورفكان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.5977225,56.2842464",
+    "name": "Dibba",
+    "name_lang": "دبا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.151651,47.3101974",
+    "name": "Al-Saih",
+    "name_lang": "السيح"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.0058861,35.2027014",
+    "name": "Neom",
+    "name_lang": "نيوم"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.3877578,49.5626628",
+    "name": "Al Ahsa",
+    "name_lang": "الأحساء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.9661387,42.8380784",
+    "name": "Abu `Arish",
+    "name_lang": "أبو عريش"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.0512959,56.3542189",
+    "name": "Kalba",
+    "name_lang": "كلباء"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.6153314,56.2672918",
+    "name": "Dibba Al Hisn",
+    "name_lang": "دبا الحصن"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.6478476,32.5345797",
+    "name": "Bahri",
+    "name_lang": "بحري",
+    "alt_name": "Khartoum North"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.6210436,32.6361298",
+    "name": "East Nile",
+    "name_lang": "شرق النيل"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.602261,56.3070733",
+    "name": "Dibba Al Fujairah",
+    "name_lang": "دبا الفجيرة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8866899,54.8846184",
+    "name": "Gantout",
+    "name_lang": "غنتوت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.2461515,46.2251544",
+    "name": "Abudwak",
+    "name_lang": "Caabudwaaq عابدؤاغ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.3154491,31.7392776",
+    "name": "Tenth Of Ramadan",
+    "name_lang": "العاشر من رمضان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.4342875,46.4604442",
+    "name": "Dhabad ضابط",
+    "name_lang": "ضابط"
+  },
+  {
+    "link": "https://www.google.com/maps/place/5.7669406,45.7659615",
+    "name": "Balanbale بالانبالي",
+    "name_lang": "بالانبالي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.4388272,31.5442336",
+    "name": "Gamasa",
+    "name_lang": "جمصة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.8695204,29.6002667",
+    "name": "New Borj El Arab",
+    "name_lang": "برج العرب الجديدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.6076446,49.5649495",
+    "name": "Al Oyun",
+    "name_lang": "العيون"
+  },
+  {
+    "link": "https://www.google.com/maps/place/30.3652517,30.5075715",
+    "name": "Sadat",
+    "name_lang": "السادات"
+  },
+  {
+    "link": "https://www.google.com/maps/place/13.4281858,22.4771523",
+    "name": "Krinding",
+    "name_lang": "كريندق"
+  },
+  {
+    "link": "https://www.google.com/maps/place/31.123641,33.7983521",
+    "name": "El Arish",
+    "name_lang": "العريش"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.4480431,31.6649431",
+    "name": "New Suhaj",
+    "name_lang": "سوهاج الجديدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/27.7589356,30.6878343",
+    "name": "New Mallawi City",
+    "name_lang": "مدينة ملوي الجديدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/29.7690506,32.3746331",
+    "name": "New Suez",
+    "name_lang": "السويس الجديدة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/-11.7348485,43.2659827",
+    "name": "Mzaki مزاكي",
+    "name_lang": "مزاكي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.5277268,45.538018",
+    "name": "Burao",
+    "name_lang": "برعو"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.8154269,56.0971043",
+    "name": "Masfut",
+    "name_lang": "مصفوت"
+  },
+  {
+    "link": "https://www.google.com/maps/place/24.1697648,52.628207",
+    "name": "Al Dhannah",
+    "name_lang": "الظنة"
+  },
+  {
+    "link": "https://www.google.com/maps/place/28.3550819,28.8972235",
+    "name": "Northern Oases",
+    "name_lang": "الواحات البحرية"
+  },
+  {
+    "link": "https://www.google.com/maps/place/32.5984057,44.0157931",
+    "name": "Karbala",
+    "name_lang": "كربلاء",
+    "alt_name": "Kerbela"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.180678,59.2244209",
+    "name": "al Kamil wal Wafi",
+    "name_lang": "الكامل و الوافي"
+  },
+  {
+    "link": "https://www.google.com/maps/place/26.2331502,50.4540717",
+    "name": "Northern City",
+    "name_lang": "المدينة الشمالية",
+    "alt_name": "Salman City"
+  },
+  {
+    "link": "https://www.google.com/maps/place/33.4892916,-4.0352263",
+    "name": "Ait Hassan",
+    "name_lang": "آيت حسان"
+  },
+  {
+    "link": "https://www.google.com/maps/place/25.2296341,55.289585",
+    "name": "Dubai",
+    "name_lang": "دبي",
+    "alt_name": "Dubayy"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.4321953,36.4167274",
+    "name": "Kassala",
+    "name_lang": "كسلا"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.0161125,33.9897466",
+    "name": "Barbar",
+    "name_lang": "بربر"
+  },
+  {
+    "link": "https://www.google.com/maps/place/12.0474628,29.6564076",
+    "name": "Dilling",
+    "name_lang": "الدلنج"
+  }
+]

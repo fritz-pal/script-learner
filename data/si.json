@@ -1,0 +1,533 @@
+[
+  {
+    "link": "https://www.google.com/maps/place/6.9738863,80.767127",
+    "name": "Nuwara Eliya",
+    "name_lang": "නුවරඑළිය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.2532006,80.3454132",
+    "name": "Kegalle",
+    "name_lang": "කෑගල්ල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9388614,79.8542005",
+    "name": "Colombo",
+    "name_lang": "කොළඹ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.0219509,80.7959935",
+    "name": "Tangalle",
+    "name_lang": "තංගල්ල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.0019661,79.9512673",
+    "name": "Kadawatha",
+    "name_lang": "කඩවත"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.7746821,79.8826095",
+    "name": "Moratuwa",
+    "name_lang": "මොරටුව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/5.9281039,80.5893555",
+    "name": "Dondra",
+    "name_lang": "දෙවුන්දර තුඩුව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.7145129,79.9889673",
+    "name": "Bandaragama",
+    "name_lang": "බණ්ඩාරගම"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.8512785,79.8659769",
+    "name": "Dehiwala",
+    "name_lang": "දෙහිවල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.8699688,79.8882835",
+    "name": "Nugegoda",
+    "name_lang": "නුගේගොඩ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.8916333,80.5984591",
+    "name": "Hatton",
+    "name_lang": "හැටන්"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9380776,80.661471",
+    "name": "Talawakele",
+    "name_lang": "තලවාකැලේ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.1249126,81.1242563",
+    "name": "Hambantota",
+    "name_lang": "හම්බන්තොට"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.8410598,79.9017028",
+    "name": "Boralesgamuwa",
+    "name_lang": "බොරලැස්ගමුව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.0793775,79.8907632",
+    "name": "Ja-ela",
+    "name_lang": "ජා-ඇල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9021809,79.9195776",
+    "name": "Battaramulla",
+    "name_lang": "බත්තරමුල්ල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.8742031,80.6510917",
+    "name": "Dambulla",
+    "name_lang": "දඹුල්ල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.9395357,81.0003387",
+    "name": "Polonnaruwa",
+    "name_lang": "පොළොන්නරුව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.1311776,79.8762627",
+    "name": "Seeduwa",
+    "name_lang": "සීදුව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.2649211,79.8590371",
+    "name": "Kochchikade",
+    "name_lang": "කොච්චිකඩේ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.0301856,79.8286583",
+    "name": "Puttalam",
+    "name_lang": "පුත්තලම"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.576425,81.2344952",
+    "name": "Trincomalee",
+    "name_lang": "තිරිකුණාමළය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.1055245,79.7307431",
+    "name": "Talaimannar",
+    "name_lang": "තලෙයිමන්නාරම"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.8772464,79.9899292",
+    "name": "Athurugiriya",
+    "name_lang": "අතුරුගිරිය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.334985,80.4106096",
+    "name": "Anuradhapura",
+    "name_lang": "අනුරාධපුරය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9357027,79.9843311",
+    "name": "Kaduwela",
+    "name_lang": "කඩුවෙල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9780598,79.9273908",
+    "name": "Kiribathgoda",
+    "name_lang": "කිරිබත්ගොඩ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.2698532,80.8145347",
+    "name": "Mullaitivu",
+    "name_lang": "මුලතිවු"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.7593517,80.5000778",
+    "name": "Vavuniya",
+    "name_lang": "වවුනියාව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.3137049,80.696277",
+    "name": "Puthukkudiyirippu",
+    "name_lang": "පුදුකුඩිරිප්පු"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.3840068,80.4087224",
+    "name": "Kilinochchi",
+    "name_lang": "කිළිනොච්චි"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.0263493,79.9236484",
+    "name": "Ragama",
+    "name_lang": "රාගම"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.6803691,80.4022975",
+    "name": "Ratnapura",
+    "name_lang": "රත්නපුර"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.2245446,80.0193654",
+    "name": "Divulapitiya",
+    "name_lang": "දිවුලපිටිය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9361356,79.9159756",
+    "name": "Kotikawatte",
+    "name_lang": "කොටිකාවත්ත"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9360192,79.9257199",
+    "name": "Angoda",
+    "name_lang": "අංගොඩ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9272771,79.9405074",
+    "name": "Mulleriyawa",
+    "name_lang": "මුල්ලේරියාව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9372438,79.8962142",
+    "name": "Wellampitiya",
+    "name_lang": "වැල්ලම්පිටිය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.8241007,80.2361837",
+    "name": "Point Pedro",
+    "name_lang": "පේදුරු තුඩුව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.4135586,81.3324423",
+    "name": "Kataragama",
+    "name_lang": "කතරගම"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.8725497,81.3507069",
+    "name": "Monaragala",
+    "name_lang": "මොනරාගල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.5716162,80.2489255",
+    "name": "Bamunaakotuwa",
+    "name_lang": "බමුණාකොටුව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.6579014,80.1643076",
+    "name": "Chavakachcheri",
+    "name_lang": "චාවකච්චේරිය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.5765074,79.7956755",
+    "name": "Chilaw",
+    "name_lang": "හලාවත"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.6427647,80.5093145",
+    "name": "Melsiripura",
+    "name_lang": "මැල්සිරිපුර",
+    "alt_name": "Malsiripura"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.4215276,79.9978544",
+    "name": "Bentota",
+    "name_lang": "බෙන්තොට"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.5339401,80.5931448",
+    "name": "Madampe",
+    "name_lang": "මාදම්පෙ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.5496687,80.8321271",
+    "name": "Horowpotana",
+    "name_lang": "හොරොව්පොතාන"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.8441085,80.0460308",
+    "name": "Meegoda",
+    "name_lang": "මීගොඩ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.5835219,79.9612508",
+    "name": "Kalutara",
+    "name_lang": "කළුතර"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.4755855,79.9834066",
+    "name": "Beruwala",
+    "name_lang": "බේරුවල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.1636487,80.5702744",
+    "name": "Gampola",
+    "name_lang": "ගම්පොල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.822013,80.1695508",
+    "name": "Valvettithurai",
+    "name_lang": "වෙල්වෙටිතුරේ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.5248985,80.4055256",
+    "name": "Elephant Pass",
+    "name_lang": "අලිමංකඩ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9898705,79.8927094",
+    "name": "Wattala",
+    "name_lang": "වත්තල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.7567345,81.8046843",
+    "name": "Panama",
+    "name_lang": "පානම"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.2140576,81.8482489",
+    "name": "Akkaraipattu",
+    "name_lang": "අක්කරේපත්තුව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.8732418,81.8300476",
+    "name": "Pottuvil",
+    "name_lang": "පොතුවිල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.2978118,81.6790194",
+    "name": "Ampara",
+    "name_lang": "අම්පාර"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.0407932,80.5970669",
+    "name": "Kekirawa",
+    "name_lang": "කැකිරාව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.9090822,81.5331218",
+    "name": "Valaichchenai",
+    "name_lang": "වාලච්චේන"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.6408406,80.6698267",
+    "name": "Kebitigollewa",
+    "name_lang": "කැඹිතිගොල්ලෑව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.8339506,80.7709729",
+    "name": "Padaviya",
+    "name_lang": "පදවිය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.9812896,79.9043942",
+    "name": "Mannar",
+    "name_lang": "මන්නාරම"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.0478487,79.8970556",
+    "name": "Kandana",
+    "name_lang": "කඳාන"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9501246,79.9172715",
+    "name": "Kelaniya",
+    "name_lang": "කැලණිය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9900353,81.0570315",
+    "name": "Badulla",
+    "name_lang": "බදුල්ල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.0558938,80.5350145",
+    "name": "Nawalapitiya",
+    "name_lang": "නාවලපිටිය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.0911507,80.7990298",
+    "name": "Padiyapelella",
+    "name_lang": "පදියපැලැල්ල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.665093,80.0093029",
+    "name": "Jaffna",
+    "name_lang": "යාපනය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.2094282,79.833117",
+    "name": "Negombo",
+    "name_lang": "මීගමුව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9326254,79.8903143",
+    "name": "Kolonnawa",
+    "name_lang": "කොලොන්නාව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9409797,80.7442077",
+    "name": "Nanu Oya",
+    "name_lang": "නානුඔය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.4870464,80.364908",
+    "name": "Kurunegala",
+    "name_lang": "කුරුණෑගල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.2931208,80.6350358",
+    "name": "Kandy",
+    "name_lang": "මහනුවර"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.53362,80.1875737",
+    "name": "Katupotha",
+    "name_lang": "කටුපොත"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9522325,80.2125947",
+    "name": "Avissawella",
+    "name_lang": "අවිස්සාවේල්ල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9040723,79.9546189",
+    "name": "Malabe",
+    "name_lang": "මාළබේ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.8883219,79.9187415",
+    "name": "Sri Jayewardenepura Kotte",
+    "name_lang": "ශ්‍රී ජයවර්ධනපුර කෝට්ටේ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.0925595,79.9951396",
+    "name": "Gampaha",
+    "name_lang": "ගම්පහ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.4131557,81.8269327",
+    "name": "Kalmunai",
+    "name_lang": "කල්මුණේ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.929658,79.9060604",
+    "name": "Gothatuwa",
+    "name_lang": "ගොතටුව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.7596614,80.5710966",
+    "name": "Galewela",
+    "name_lang": "ගලේවෙල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/5.947822,80.5482919",
+    "name": "Matara",
+    "name_lang": "මාතර"
+  },
+  {
+    "link": "https://www.google.com/maps/place/5.9754333,80.4295612",
+    "name": "Weligama",
+    "name_lang": "වැලිගම"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.0328139,80.214955",
+    "name": "Galle",
+    "name_lang": "ගාල්ල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.7356027,81.6941956",
+    "name": "Batticaloa",
+    "name_lang": "මඩකලපුව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.9058393,80.9098123",
+    "name": "Welimada",
+    "name_lang": "වැලිමඩ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.1612966,80.300096",
+    "name": "Thambuttegama",
+    "name_lang": "තඹුත්තේගම"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.0354832,80.4802068",
+    "name": "Galnewa",
+    "name_lang": "ගල්නෑව නගරය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.0443453,80.4449147",
+    "name": "Bulnewa",
+    "name_lang": "බුල්නෑව නගරය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.7899132,80.0757877",
+    "name": "Palaly",
+    "name_lang": "පලාලි"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.2389059,80.0541466",
+    "name": "Ambalangoda",
+    "name_lang": "අම්බලන්ගොඩ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.8472783,79.9266082",
+    "name": "Maharagama",
+    "name_lang": "මහරගම"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.3843332,80.5477313",
+    "name": "Visuvamadu",
+    "name_lang": "විශ්වමඩු"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.8412384,80.0034457",
+    "name": "Homagama",
+    "name_lang": "හෝමාගම"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.1461251,80.4113907",
+    "name": "Eppawala",
+    "name_lang": "එප්පාවල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.1692723,79.9484613",
+    "name": "Minuwangoda",
+    "name_lang": "මිනුවන්ගොඩ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.4918762,80.2008605",
+    "name": "Pemaduwa",
+    "name_lang": "පේමඩුව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/9.0848413,79.8208927",
+    "name": "Pesalai",
+    "name_lang": "පේසාල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.9674251,80.7813763",
+    "name": "Welioya",
+    "name_lang": "වැලිඔය"
+  },
+  {
+    "link": "https://www.google.com/maps/place/8.6745575,80.9562027",
+    "name": "Gomarankadawala",
+    "name_lang": "ගෝමරන්කඩවල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.7957403,79.940848",
+    "name": "Kesbewa",
+    "name_lang": "කැස්බැව"
+  },
+  {
+    "link": "https://www.google.com/maps/place/7.6198122,80.2461164",
+    "name": "Wariyapola",
+    "name_lang": "වාරියපොල"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.1346571,80.254981",
+    "name": "Wanduramba",
+    "name_lang": "වඳුරඹ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/6.140753,80.1028181",
+    "name": "Hikkaduwa",
+    "name_lang": "හික්කඩුව"
+  }
+]

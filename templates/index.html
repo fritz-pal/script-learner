@@ -4,19 +4,24 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Learn Bengali</title>
+    <title>Learn ...</title>
     <link rel="stylesheet" href="/static/style.css" />
 </head>
 
 <body>
     <main class="container">
-        <h1>Learn Bengali</h1>
+        <h1>Learn ...</h1>
 
         <div class="options">
             <label for="langSelect">Language:</label>
             <select id="langSelect" name="langSelect">
                 <option value="ru">Cyrillic</option>
                 <option value="el">Greek</option>
+                <option value="ar">Arabic</option>
+                <option value="ko">Korean</option>
+                <option value="ja">Japanese</option>
+                <option value="ja-Hira">Japanese (Hiragana)</option>
+                <option value="zh">Chinese</option>
                 <option value="bn">Bengali</option>
                 <option value="hi">Devanagari</option>
                 <option value="ta">Tamil</option>
@@ -30,9 +35,6 @@
                 <option value="th">Thai</option>
                 <option value="km">Khmer</option>
                 <option value="lo">Lao</option>
-                <option value="ko">Korean</option>
-                <option value="ja">Japanese</option>
-                <option value="zh">Chinese</option>
             </select>
         </div>
 
@@ -56,7 +58,7 @@
     <script>
         const select = document.getElementById('langSelect');
         const stored = localStorage.getItem('lang') || '';
-        select.value = stored || 'bn';
+        select.value = stored || 'ru';
 
         let lang = select.value;
 

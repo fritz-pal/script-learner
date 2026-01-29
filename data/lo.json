@@ -1,0 +1,573 @@
+[
+  {
+    "link": "https://www.google.com/maps/place/19.8887438,102.135898",
+    "name": "Luang Prabang",
+    "name_lang": "ຫຼວງພະບາງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.4399279,102.4265708",
+    "name": "Phoukhoun",
+    "name_lang": "ພູຄູນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.3923993,103.6592885",
+    "name": "Pakxan",
+    "name_lang": "ປາກຊັນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.9640988,102.6133707",
+    "name": "Vientiane",
+    "name_lang": "ວຽງຈັນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.6930134,101.9853678",
+    "name": "Muang Xay",
+    "name_lang": "ເມືອງໄຊ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.0072205,101.4076361",
+    "name": "Luang Namtha",
+    "name_lang": "ຫຼວງນ້ຳທາ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.6834928,102.1056616",
+    "name": "Phongsali",
+    "name_lang": "ຜົ້ງສາລີ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.1201461,105.8043971",
+    "name": "Pakse",
+    "name_lang": "ປາກເຊ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.3484551,106.7220009",
+    "name": "Xekong",
+    "name_lang": "ເຊກອງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.4152534,105.1950585",
+    "name": "Mahaxay",
+    "name_lang": "ມະຫາໄຊ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.3946183,104.8064526",
+    "name": "Thakhek",
+    "name_lang": "ທ່າແຂກ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.9862285,103.6058384",
+    "name": "Thathom",
+    "name_lang": "ທ່າໂທມ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.2301656,102.2530773",
+    "name": "Kasi",
+    "name_lang": "ກາສີ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.45189,103.206607",
+    "name": "Phonsavan",
+    "name_lang": "ໂພນສະຫວັນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.6997449,106.2082439",
+    "name": "Xepon",
+    "name_lang": "ເຊໂປນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.8122882,106.8278077",
+    "name": "Attapeu",
+    "name_lang": "ອັດຕະປື"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.6370913,105.7882452",
+    "name": "Soukhouma",
+    "name_lang": "ສຸຂຸມາ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.118838,105.855192",
+    "name": "Muang Khong",
+    "name_lang": "ໂຂງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.9633104,100.8209453",
+    "name": "Muang Long",
+    "name_lang": "ລອງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.1888866,101.1485711",
+    "name": "Muang Sing",
+    "name_lang": "ເມືອງສິງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.0885595,103.3716122",
+    "name": "Viangthong",
+    "name_lang": "ວຽງທອງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.4151514,104.047364",
+    "name": "Xam Neua",
+    "name_lang": "ຊຳເໜືອ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.2793074,100.4122174",
+    "name": "Houayxay",
+    "name_lang": "ຫ້ວຍຊາຍ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.450144,102.8764991",
+    "name": "Vieng Kham",
+    "name_lang": "ວຽງຄຳ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.1665946,102.6676467",
+    "name": "Muang Pakxeng",
+    "name_lang": "ເມືອງປາກແຊງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.639151,102.3279347",
+    "name": "Hinheup",
+    "name_lang": "ຫິນເຫີບ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.8872885,105.8765804",
+    "name": "Bassac",
+    "name_lang": "ຈຳປາສັກ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.2653107,101.7059229",
+    "name": "Sayaboury",
+    "name_lang": "ໄຊຍະບູລີ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.5007177,102.4166072",
+    "name": "Phonhong",
+    "name_lang": "ໂພນໂຮງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.5207579,102.5069834",
+    "name": "Thinkeo",
+    "name_lang": "ຖິ່ນແກ້ວ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.3609072,102.5737809",
+    "name": "Ban Keun",
+    "name_lang": "ເກີນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.4204684,105.254114",
+    "name": "Taleo Kao",
+    "name_lang": "ຕາແຫຼວເກົ່າ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.410941,104.2277162",
+    "name": "Vieng Xai",
+    "name_lang": "ວຽງໄຊ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.8147444,104.1459353",
+    "name": "Xiangkho",
+    "name_lang": "ຊຽງຄໍ້"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.6790272,104.9641129",
+    "name": "Seno",
+    "name_lang": "ເຊໂນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.3736483,103.1980347",
+    "name": "Thabok",
+    "name_lang": "ທ່າບົກ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.1305996,102.6235696",
+    "name": "Thangon",
+    "name_lang": "ທ່າງອນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.8944894,101.1363375",
+    "name": "Pakbeng",
+    "name_lang": "ປາກແບ່ງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.2224826,101.409824",
+    "name": "Paklay",
+    "name_lang": "ປາກລາຍ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.1799147,106.2279755",
+    "name": "Paksong",
+    "name_lang": "ປາກຊ່ອງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.1841821,101.6725976",
+    "name": "Boten",
+    "name_lang": "ບໍ່ເຕັນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.6071487,105.1720658",
+    "name": "Gnommalat",
+    "name_lang": "ຍົມມະລາດ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.7991472,105.9346098",
+    "name": "Pathoumphon",
+    "name_lang": "ປະທຸມພອນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.1699357,103.0580628",
+    "name": "Hai",
+    "name_lang": "ໄຮ່"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.4940813,101.8792661",
+    "name": "Muang Nan",
+    "name_lang": "ເມືອງນານ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.3338299,103.3667834",
+    "name": "Muang Khoun",
+    "name_lang": "ເມືອງຄູນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.6338517,103.5594094",
+    "name": "Muang Kham",
+    "name_lang": "ເມືອງຄຳ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.0324036,103.7164802",
+    "name": "Nam Neun",
+    "name_lang": "ນຳ້ເນີນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.7580305,102.1831298",
+    "name": "Xieng Ngeun",
+    "name_lang": "ຊຽງເງິນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.7155388,105.1486752",
+    "name": "Nakay",
+    "name_lang": "ນາກາຍ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.9145768,101.6804175",
+    "name": "Xanakham",
+    "name_lang": "ຊະນະຄາມ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/17.7313169,101.394235",
+    "name": "Kenthao",
+    "name_lang": "ແກ່ນທ້າວ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.4008167,101.1786961",
+    "name": "Thongmixai",
+    "name_lang": "ທົ່ງມີໄຊ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.9486294,102.54488",
+    "name": "Muang Phonxai",
+    "name_lang": "ເມືອງໂພນໄຊ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.054237,102.2149095",
+    "name": "Muang Pak Ou",
+    "name_lang": "ເມືອງປາກອູ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.6307572,102.462369",
+    "name": "Muang Nambak",
+    "name_lang": "ເມືອງນ້ຳບາກ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.9121619,102.117032",
+    "name": "Muang Chomphet",
+    "name_lang": "ເມືອງຈອມເພັດ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.5423052,102.9004782",
+    "name": "Phoukout",
+    "name_lang": "ພູກູດ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/22.1248203,101.7906479",
+    "name": "Gnot-Ou",
+    "name_lang": "ຍອດອູ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.6356702,101.9046302",
+    "name": "Bounneua",
+    "name_lang": "ບູນເໜືອ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.3885969,101.9732747",
+    "name": "Bountai",
+    "name_lang": "ບູນໃຕ້"
+  },
+  {
+    "link": "https://www.google.com/maps/place/21.1718308,102.7232947",
+    "name": "Muang Mai",
+    "name_lang": "ເມືອງໃໝ່"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.5322736,101.4471808",
+    "name": "Muang Nale",
+    "name_lang": "ເມືອງນາແລ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.6779314,101.0612304",
+    "name": "Vieng Phouka",
+    "name_lang": "ວຽງພູຄາ",
+    "alt_name": "Vieng Phoukha"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.8686497,102.1196803",
+    "name": "Muang La",
+    "name_lang": "ເມືອງຫລາ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.2986352,101.639979",
+    "name": "Beng",
+    "name_lang": "ແບງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.9140732,101.7623125",
+    "name": "Namor",
+    "name_lang": "ນາໝໍ້"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.1469318,101.4603741",
+    "name": "Houn",
+    "name_lang": "ຮູນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.1045535,100.5980369",
+    "name": "Paktha",
+    "name_lang": "ປາກທາ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.0866135,100.8245915",
+    "name": "Pha-Oudom",
+    "name_lang": "ຜາອຸດົມ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.7302519,100.4587184",
+    "name": "Meung",
+    "name_lang": "ເມິງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.2915321,100.1018746",
+    "name": "Tonpheung",
+    "name_lang": "ຕົ້ນເຜິ້ງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.7113682,104.3829441",
+    "name": "Sopbao",
+    "name_lang": "ສົບເບົາ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.9987144,104.6385597",
+    "name": "Xamtai",
+    "name_lang": "ຊຳໃຕ້"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.8203924,104.0057814",
+    "name": "Muang Et",
+    "name_lang": "ເມືອງແອດ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.1979714,103.8852827",
+    "name": "Houamuang",
+    "name_lang": "ຫົວເມືອງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.4978695,103.9856014",
+    "name": "Nonghet",
+    "name_lang": "ໜອງແຮດ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.2700338,103.092336",
+    "name": "Phaxai",
+    "name_lang": "ຜາໄຊ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.7068104,101.3408219",
+    "name": "Hongsa",
+    "name_lang": "ຫົງສາ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.6295232,100.8149978",
+    "name": "Xianghon",
+    "name_lang": "ຊຽງຮ່ອນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.6176376,101.1124241",
+    "name": "Ngeune",
+    "name_lang": "ເງິນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.6954138,100.5511547",
+    "name": "Khop",
+    "name_lang": "ຄອບ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.0427276,101.5089249",
+    "name": "Phiang",
+    "name_lang": "ພຽງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.9194213,102.4477333",
+    "name": "Vang Vieng",
+    "name_lang": "ວັງວຽງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.4322111,102.5342054",
+    "name": "Mueangkao",
+    "name_lang": "ເມືອງເກົ່າ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.5355517,106.0206608",
+    "name": "Muang Phin",
+    "name_lang": "ເມືອງ ພີນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.9723049,105.9492817",
+    "name": "Vilabouly",
+    "name_lang": "ວີລະບຸລີ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.2792356,101.9757884",
+    "name": "Muang Nga",
+    "name_lang": "ເມືອງງາ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.8976936,103.0924793",
+    "name": "Anouvong",
+    "name_lang": "ອະນຸວົງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.5179852,104.4452839",
+    "name": "Viengthong",
+    "name_lang": "ວຽງທອງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.235826,105.201733",
+    "name": "Pakxong",
+    "name_lang": "ປາກຊ່ອງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.2706716,105.2668116",
+    "name": "Lahanam-Thong",
+    "name_lang": "ລະຫານ້ຳທົ່ງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.6798923,102.1248054",
+    "name": "Don",
+    "name_lang": "ດອນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.6845866,106.5793568",
+    "name": "Sanamxai",
+    "name_lang": "ສະໜາມໄຊ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.786935,105.8097774",
+    "name": "Dontalat",
+    "name_lang": "ດອນຕະລາດ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.3261258,103.9934771",
+    "name": "Pakkading",
+    "name_lang": "ປາກກະດິງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.4409727,105.1997916",
+    "name": "Muang Champhon",
+    "name_lang": "ເມືອງຈຳພອນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.1941289,104.9704073",
+    "name": "Lak Sao",
+    "name_lang": "ຫລັກ ໒໐"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.3752632,106.4982927",
+    "name": "Muang Nong",
+    "name_lang": "ເມືອງ ນອງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.9940061,105.7451094",
+    "name": "Muang Thapangthong",
+    "name_lang": "ເມືອງ ທ່າປາງທອງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.9928192,106.1940983",
+    "name": "Toumlane",
+    "name_lang": "ຕຸ້ມລານ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.4659164,107.2685008",
+    "name": "Dakching",
+    "name_lang": "ດັກຈືງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.1017474,105.653363",
+    "name": "Phonethong",
+    "name_lang": "ໂພນທອງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.463196,106.1650062",
+    "name": "Lao Kham",
+    "name_lang": "ເລົ່າຄໍ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.2548318,105.3037962",
+    "name": "Dongsavang",
+    "name_lang": "ດົງສະຫວ່າງ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.6665553,105.9077627",
+    "name": "Vapy",
+    "name_lang": "ວາປີ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.5743092,105.8032404",
+    "name": "Khongxedone",
+    "name_lang": "ເມືອງຄົງເຊໂດນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.5618092,103.7266034",
+    "name": "Borikham",
+    "name_lang": "ບໍລິຄັນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/18.5776535,104.9946428",
+    "name": "Xaichamphone",
+    "name_lang": "ໄຊຈຳພອນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/14.8174338,106.9373999",
+    "name": "Saisetha",
+    "name_lang": "ໄຊເສດຖາ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/15.7172058,106.4230585",
+    "name": "Salavan",
+    "name_lang": "ສາລະວັນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/19.8302923,104.5372134",
+    "name": "Meung Quan",
+    "name_lang": "ເມືອງ ກ້ວນ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/16.5636044,104.7509856",
+    "name": "Savannakhet",
+    "name_lang": "ສະຫວັນນະເຂດ"
+  },
+  {
+    "link": "https://www.google.com/maps/place/20.3402597,100.1052489",
+    "name": "Golden Triangle",
+    "name_lang": "ສາມຫຼ່ຽມຄຳ"
+  }
+]
